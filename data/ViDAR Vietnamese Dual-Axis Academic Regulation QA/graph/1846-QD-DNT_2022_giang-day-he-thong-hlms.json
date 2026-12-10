@@ -1,0 +1,881 @@
+{
+  "doc_id": "1846-QD-DNT_2022_giang-day-he-thong-hlms",
+  "source_file": "1846-QD-DNT_2022_giang-day-he-thong-hlms.pdf",
+  "page_count": 11,
+  "pages_with_error": [],
+  "document": {
+    "document_number": "1846/QĐ-ĐNT",
+    "issued_date": "2022-12-30",
+    "title": "Ban hành Quy định về giảng dạy trên hệ thống HLMS",
+    "issuing_body": "Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh",
+    "legal_basis": [
+      {
+        "document_number": "616/TTg",
+        "date": "1994-10-26",
+        "content": "cho phép thành lập trường Đại học Ngoại ngữ - Tin học TP. Hồ Chí Minh"
+      },
+      {
+        "document_number": "99/2019/NĐ-CP",
+        "date": "2019-12-30",
+        "content": "về việc Quy định chi tiết và hướng dẫn thi hành một số điều của Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học"
+      },
+      {
+        "document_number": "08/2022/TT-BGDĐT",
+        "date": "2022-06-06",
+        "content": "về việc ban hành Quy chế tuyển sinh đại học, tuyển sinh cao đẳng ngành giáo dục Mầm non"
+      },
+      {
+        "document_number": "01/QĐ-HĐT",
+        "date": "2021-01-05",
+        "content": "về Quy chế tổ chức và hoạt động của Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "chapter": null,
+      "number": 1,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Ban hành kèm theo Quyết định này Quy định về giảng dạy trên hệ thống HLMS của Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 2,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Quyết định này có hiệu lực kể từ ngày ký và thay thế những văn bản trước đây trái với quy định này.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 3,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Trưởng các đơn vị và các cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương I QUY ĐỊNH CHUNG",
+      "number": 1,
+      "number_suffix": null,
+      "title": "Phạm vi và đối tượng áp dụng",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Văn bản này quy định về hình thức, nội dung trang HLMS của lớp học; thời gian, số tiết giảng dạy trên HLMS; các vấn đề kỹ thuật trình bày bài giảng trên HLMS; quy định về trách nhiệm của khoa, trách nhiệm của giảng viên, sinh viên và các phòng liên quan đến hoạt động quản lý, giám sát công tác đào tạo.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Quy định này áp dụng đối giảng viên và các cá nhân, đơn vị thuộc trường liên quan đến việc tổ chức, quản lý hoạt động đào tạo bậc đại học.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương I QUY ĐỊNH CHUNG",
+      "number": 2,
+      "number_suffix": null,
+      "title": "Giải thích từ ngữ",
+      "clauses": [
+        {
+          "number": null,
+          "content": "Trong quy định này các từ ngữ sau đây được hiểu như sau:",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "1",
+          "content": "HLMS: là một hệ thống quản lý học tập kết hợp hình thức trực tiếp và trực tuyến trên không gian mạng của nhà trường (Hybrid Learning Management System - HLMS).",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Dạy học trực tuyến: là hoạt động giảng dạy trên không gian mạng bao gồm giảng dạy trực tiếp trên nền tảng Ms Team hoặc Zoom hoặc Google Meet hoặc các nền tảng khác được nhà trường ký hợp đồng sử dụng; và dạy học trên HLMS.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Dạy học trên HLMS: là các hoạt động của giảng viên trên HLMS gồm hướng dẫn, cung cấp tài liệu, đặt các câu hỏi, cho bài tập, bài tiểu luận; và tương tác trực tuyến với sinh viên nhằm giúp sinh viên đạt được mục tiêu của bài học.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Thời gian dạy trên HLMS: là thời gian giảng viên biên soạn các tài liệu hướng dẫn học tập trên HLMS và thời gian tương tác trực tiếp với sinh viên trên HLMS.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Ca học: là thời gian học của mỗi lớp học phần trong một ngày tương ứng với số tiết là 2 tiết hoặc 3 tiết hoặc 3,5 tiết tùy từng môn học, học phần.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "6",
+          "content": "Buổi học: là đơn vị thời gian tương đương với một hoặc một số ca học được sắp xếp theo thứ tự từ buổi 1 đến buổi cuối cùng khi kết thúc môn học.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "7",
+          "content": "Số tiết được tính vào giảng dạy và học trên HLMS: là số tiết được tính theo tỷ lệ phần trăm của tổng số tiết môn học, học phần (gọi tắt là môn học) do nhà trường quy định theo từng giai đoạn nhưng không quá 30%.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "8",
+          "content": "Diễn đàn (Forum): là công cụ được thiết kế trên trang HLMS để sinh viên và giảng viên tương tác với nhau trong thời gian dạy học trên HLMS.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "9",
+          "content": "Tương tác trực tiếp trên HLMS: là việc sinh viên và giảng viên hỏi, đáp qua lại bằng cách sử dụng các công cụ gồm: Ms Team, Zoom, Google Meet hoặc Forum, Chat, BigBlueButton, Feedback, Workshop và các nền tảng khác trên HLMS.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "10",
+          "content": "Post bài làm: là việc sinh viên gửi bài kiểm tra, bài tiểu luận, bài thuyết trình hoặc các bài làm khác bằng cách đăng trên trang HLMS của lớp theo thông báo của giảng viên.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương I QUY ĐỊNH CHUNG",
+      "number": 3,
+      "number_suffix": null,
+      "title": "Một số nguyên tắc trong hoạt động giảng dạy trên HLMS",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Các hoạt động giảng dạy phải tuân theo triết lý giáo dục của nhà trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Phải đặt sinh viên làm trung tâm cho mọi hoạt động trên HLMS.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Việc giảng dạy trên HLMS phải đảm bảo chất lượng tương đương như giảng dạy trực tiếp trên lớp và đảm bảo sinh viên đạt được mục tiêu của môn học.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Hình thức trang HLMS của mỗi môn học đảm bảo thiết kế hài hòa các bố cục, màu sắc và tính logic của các đề mục.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Trong mỗi đề mục phải có các nội dung, các file, video hoặc đường link liên quan đến bài học của sinh viên. Tuyệt đối không để các đề mục rỗng trên trang HLMS.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "6",
+          "content": "Việc kiểm tra, đánh giá điểm quá trình của sinh viên trên HLMS phải phù hợp với đề cương chi tiết môn học, học phần và được phép thực hiện trên hệ thống HLMS.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "7",
+          "content": "Mọi hoạt động trên HLMS, giảng viên phải tuân theo các chuẩn mực, đạo đức nhà giáo; và không vi phạm các điều cấm của Luật an ninh mạng.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương I QUY ĐỊNH CHUNG",
+      "number": 4,
+      "number_suffix": null,
+      "title": "Các nền tảng giảng dạy, học tập trên HLMS",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Moodle (Modular Object-Oriented Dynamic Learning Environment): áp dụng chính thức từ học kỳ I năm học 2023-2024.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": {
+            "scope_text": "Moodle (Modular Object-Oriented Dynamic Learning Environment): áp dụng chính thức từ học kỳ I năm học 2023-2024.",
+            "applies_from": "học kỳ I năm học 2023-2024",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": []
+          }
+        },
+        {
+          "number": "2",
+          "content": "Trường hợp thay thế phần mềm khác hoặc kết hợp với phần mềm khác thì nhà trường sẽ hướng dẫn và thông báo cụ thể trước khi bắt đầu năm học.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương II HÌNH THỨC, NỘI DUNG TRANG HLMS, THỜI GIAN, SỐ TIẾT GIẢNG DẠY TRÊN HLMS VÀ CÁC VẤN ĐỀ VỀ KỸ THUẬT THIẾT KẾ, TRÌNH BÀY TRANG HLMS",
+      "number": 5,
+      "number_suffix": null,
+      "title": "Hình thức và nội dung trang HLMS của lớp học",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Giao diện trang HLMS của lớp học",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Giao diện trang HLMS của mỗi lớp học gồm các đề mục sau: ○ Tên môn học; ○ Thông tin giảng viên; ○ Nội dung, mục tiêu bài học, phương pháp học các buổi học; ○ Kiểm tra, đánh giá môn học; ○ Hướng dẫn các buổi học trên HLMS; ○ Thông báo chung; ○ Câu hỏi và bài tập"
+            },
+            {
+              "letter": "b",
+              "content": "Các đề mục trên được sắp xếp theo cột (chiều ngang) hoặc theo dòng (chiều dọc) và đảm bảo phù hợp nội dung khoản 4 Điều 3 Quy định này."
+            }
+          ],
+          "references": [
+            "khoản 4 Điều 3 Quy định này"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Nội dung các đề mục",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Tên môn học\nTên môn học phải có các nội dung cơ bản sau và phù hợp với đề cương chi tiết môn học:\n▪ Tên môn học\n▪ Mục tiêu môn học\n▪ Giáo trình chính và tài liệu tham khảo\n▪ Số tiết học trực tiếp trên lớp\n▪ Số tiết học trên HLMS"
+            },
+            {
+              "letter": "b",
+              "content": "Thông tin giảng viên\n▪ Ảnh (Avatar)\n▪ Họ và tên\n▪ Số điện thoại\n▪ Email\n▪ Chuyên ngành giảng dạy\n▪ Học hàm, học vị cao nhất\n▪ Giảng viên cơ hữu/thỉnh giảng"
+            },
+            {
+              "letter": "c",
+              "content": "Nội dung, mục tiêu bài học và phương pháp học ở các buổi\nTrong mục (Section) từng buổi học (Buổi 1, Buổi 2…) phải có đầy đủ các phần cơ bản sau, trừ các buổi dạy trên HLMS áp dụng theo điểm e khoản này.\n▪ Nội dung bài học (nêu tóm tắt bài học)\n▪ Mục tiêu bài học\n▪ Phương pháp dạy và học\n▪ Nội dung sinh viên tự học"
+            },
+            {
+              "letter": "d",
+              "content": "Kiểm tra và đánh giá môn học\nĐề mục này phải có các nội dung cơ bản sau:\n▪ Phương thức đánh giá và cho điểm quá trình hình thành nên điểm giữa kỳ.\n▪ Bảng điểm giữa kỳ: giảng viên post lên không trễ hơn thời gian buổi cuối giảng dạy trực tiếp trên lớp.\n▪ Hình thức thi và nội dung ôn tập kiểm tra cuối kỳ."
+            },
+            {
+              "letter": "e",
+              "content": "Hướng dẫn các buổi học trên HLMS\nTrong Section mỗi buổi học trên HLMS (Buổi 1, Buổi 2, Buổi 3, …) phải đảm bảo đầy đủ các nội dung cơ bản sau:\n▪ Nội dung bài học (nêu tóm tắt bài học)\n▪ Mục tiêu bài học\n▪ Phương pháp học\n▪ Tài liệu tham khảo, file bài giảng."
+            },
+            {
+              "letter": "f",
+              "content": "Thông báo chung: trong đề mục này, giảng viên thông báo những thông tin quan trọng cho sinh viên biết để thực hiện, gồm:\n▪ Thời gian hướng dẫn, tương tác trực tiếp trên HLMS\n▪ Các nội dung ôn tập kiểm tra\n▪ Thời gian post bài kiểm tra\n▪ Các thông báo quan trọng khác"
+            },
+            {
+              "letter": "g",
+              "content": "Câu hỏi, bài tập\nTrong đề mục này tạo các mục sau:\n○ Câu hỏi, đề tài tiểu luận, đề tài thuyết trình, đề tài thực nghiệm, trải nghiệm\n○ Bài tập, bài tập tình huống\n○ Mục dành cho sinh viên Post bài, trong đó có phần cách thức làm bài, post bài và thời hạn.\n○ Forum (dành cho hỏi đáp và tương tác)"
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Việc thiết kế, biên soạn bài giảng trên trang HLMS chung cho môn học có nhiều lớp hoặc/và có nhiều giảng viên giảng dạy thực hiện theo Điều 6 và Điều 7 Quy định này theo thông báo của nhà trường khi nền tảng kỹ thuật HLMS của nhà trường được hoàn thiện.",
+          "points": [],
+          "references": [
+            "Điều 6",
+            "Điều 7 Quy định này"
+          ],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương II HÌNH THỨC, NỘI DUNG TRANG HLMS, THỜI GIAN, SỐ TIẾT GIẢNG DẠY TRÊN HLMS VÀ CÁC VẤN ĐỀ VỀ KỸ THUẬT THIẾT KẾ, TRÌNH BÀY TRANG HLMS",
+      "number": 6,
+      "number_suffix": null,
+      "title": "Hình thức và nội dung trang HLMS của môn học có từ 2 lớp trở lên do cùng một giảng viên dạy",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Giao diện trang HLMS của môn học\nGiảng viên dạy từ 2 lớp trở lên của cùng một môn học thì giao diện chung của môn học gồm các đề mục sau:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Tên môn học"
+            },
+            {
+              "letter": "b",
+              "content": "Thông tin giảng viên"
+            },
+            {
+              "letter": "c",
+              "content": "Nội dung, mục tiêu bài học, phương pháp học các buổi học"
+            },
+            {
+              "letter": "d",
+              "content": "Kiểm tra, đánh giá môn học"
+            },
+            {
+              "letter": "e",
+              "content": "Hướng dẫn các buổi học trên HLMS"
+            },
+            {
+              "letter": "f",
+              "content": "Thông báo chung"
+            },
+            {
+              "letter": "g",
+              "content": "Câu hỏi và bài tập (chung cho các lớp)"
+            },
+            {
+              "letter": "h",
+              "content": "Thông tin dành riêng cho mỗi lớp"
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Nội dung các đề mục",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Các đề mục từ (a) đến (f) khoản 1 Điều này áp dụng như khoản 2 Điều 4."
+            },
+            {
+              "letter": "b",
+              "content": "Đề mục (g) khoản 1: gồm các câu hỏi, bài tập, bài tập tình huống, đề tài tiểu luận, đề tài thuyết trình, đề tài thực nghiệm, trải nghiệm cho tất cả các lớp. Những câu hỏi, bài tập dành riêng của từng lớp thì đưa vào đề điểm (h) nếu ở điểm c khoản này."
+            },
+            {
+              "letter": "c",
+              "content": "Đề mục (h) khoản 1 gồm các mục (mã của từng lớp) và trong mỗi lớp có các phần cơ bản sau:\n○ Câu hỏi và bài tập\n○ Mục dành cho sinh viên Post bài, trong đó có phần cách thức làm bài, post bài và thời hạn post bài.\n○ Forum (dành cho hỏi đáp và tương tác)\n○ Thông báo"
+            }
+          ],
+          "references": [
+            "khoản 1 Điều này",
+            "khoản 2 Điều 4"
+          ],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương II HÌNH THỨC, NỘI DUNG TRANG HLMS, THỜI GIAN, SỐ TIẾT GIẢNG DẠY TRÊN HLMS VÀ CÁC VẤN ĐỀ VỀ KỸ THUẬT THIẾT KẾ, TRÌNH BÀY TRANG HLMS",
+      "number": 7,
+      "number_suffix": null,
+      "title": "Hình thức và nội dung trang HLMS của môn học chung có từ 2 giảng viên dạy",
+      "clauses": [
+        {
+          "number": null,
+          "content": "Đối với môn học có từ giảng viên dạy trở lên và áp dụng đề thi cuối kỳ chung cho tất cả các lớp học thì trưởng bộ môn phân công cho các giảng viên dạy thống nhất thiết kế, biên soạn trang HLMS phần chung như khoản 1 và khoản 2 Điều 6. Còn phần thông tin dành riêng cho mỗi lớp thì mỗi giảng viên dạy có trách nhiệm thiết kế và biên soạn các nội dung theo điểm c khoản 2 Điều 6.",
+          "points": [],
+          "references": [
+            "khoản 1",
+            "khoản 2 Điều 6",
+            "điểm c khoản 2 Điều 6"
+          ],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương II HÌNH THỨC, NỘI DUNG TRANG HLMS, THỜI GIAN, SỐ TIẾT GIẢNG DẠY TRÊN HLMS VÀ CÁC VẤN ĐỀ VỀ KỸ THUẬT THIẾT KẾ, TRÌNH BÀY TRANG HLMS",
+      "number": 8,
+      "number_suffix": null,
+      "title": "Thời gian hướng dẫn, giảng dạy trực tiếp trên HLMS và số tiết học trên HLMS",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Thời gian tối thiểu để giảng viên hướng dẫn, tương tác trực tiếp trên HLMS ít nhất 60 phút/lớp theo thời khóa biểu của nhà trường. Trường hợp chưa có thời khóa biểu kết hợp giữa giảng dạy trực tiếp và giảng dạy trên HLMS thì giảng viên có trách nhiệm sắp xếp thời gian hợp lý để tương tác sau khi sinh viên đã học trực tiếp trên lớp hơn 50% khối lượng kiến thức của môn học và thông báo cụ thể cho sinh viên biết trong mục Thông báo trên HLMS.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Số tiết sinh viên học trên HLMS của mỗi môn học là 20% số tiết của môn học theo hướng dẫn của giảng viên trên hệ thống HLMS. Trường hợp áp dụng số tiết học trên HLMS nhiều hơn 20% thì Nhà trường sẽ hướng dẫn và thông báo áp dụng vào đầu mỗi năm học.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương II HÌNH THỨC, NỘI DUNG TRANG HLMS, THỜI GIAN, SỐ TIẾT GIẢNG DẠY TRÊN HLMS VÀ CÁC VẤN ĐỀ VỀ KỸ THUẬT THIẾT KẾ, TRÌNH BÀY TRANG HLMS",
+      "number": 9,
+      "number_suffix": null,
+      "title": "Kỹ thuật thiết kế, trình bày trên trang HLMS",
+      "clauses": [
+        {
+          "number": null,
+          "content": "Kỹ thuật thiết kế, trình bày trên trang HLMS thực hiện theo khóa học E-learning cơ bản và E-learning nâng cao tại website của Viện Đào tạo và Nghiên cứu Ứng dụng.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III TRÁCH NHIỆM CỦA CÁC ĐƠN VỊ THUỘC TRƯỜNG, TRÁCH NHIỆM CỦA GIẢNG VIÊN, SINH VIÊN VÀ KHEN THƯỞNG, XỬ LÝ VI PHẠM",
+      "number": 10,
+      "number_suffix": null,
+      "title": "Trách nhiệm của các phòng, trung tâm liên quan",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Phòng đào tạo đại học",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Phối hợp với Trung tâm CNTT-DL tạo mã từng lớp học trên hệ thống HLMS trước khi bắt đầu vào học kỳ;"
+            },
+            {
+              "letter": "b",
+              "content": "Sắp xếp thời khóa biểu giảng dạy trực tiếp kết hợp với giảng dạy trực tuyến trên HLMS khi hoàn thiện hệ thống phần mềm."
+            },
+            {
+              "letter": "c",
+              "content": "Thống kê các trường hợp giảng viên không thực hiện hoặc thực hiện không đầy đủ các nội dung trên trang HLMS theo quy định này."
+            },
+            {
+              "letter": "d",
+              "content": "Tham mưu nhà trường thông báo áp dụng Điều 6 và Điều 7 quy định này khi đủ điều kiện về kỹ thuật;"
+            }
+          ],
+          "references": [
+            "Điều 6",
+            "Điều 7 quy định này"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Trung tâm CNTT-DL",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Phối hợp với Phòng ĐTĐH thực hiện tạo mã lớp theo điểm a khoản 1 Điều này;"
+            },
+            {
+              "letter": "b",
+              "content": "Quản trị hệ thống, tạo và cấp phát tài khoản cho giảng viên, hỗ trợ kỹ thuật cho giảng viên, sinh viên trong quá trình giảng dạy, học tập; cung cấp tài khoản và hỗ trợ bộ phận chức năng thực hiện nhiệm vụ thanh tra, kiểm tra, giám sát hoạt động giảng dạy trực tuyến;"
+            },
+            {
+              "letter": "c",
+              "content": "Lưu trữ, bảo mật cơ sở dữ liệu và nội dung bài giảng của giảng viên, kết quả kiểm tra đánh giá của người học; lưu trữ toàn bộ quá trình tổ chức dạy học;"
+            },
+            {
+              "letter": "d",
+              "content": "Kiến nghị nhà trường ngăn chặn và xóa các nội dung vi phạm khoản 7 Điều 3 quy định này."
+            },
+            {
+              "letter": "e",
+              "content": "Đảm bảo hệ thống HLMS hoạt động liên tục trừ các trường hợp khách quan ngoài tầm kiểm soát."
+            }
+          ],
+          "references": [
+            "điểm a khoản 1 Điều này",
+            "khoản 7 Điều 3 quy định này"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Viện đào tạo và Nghiên cứu ứng dụng",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Hướng dẫn về mặt kỹ thuật thiết kế, trang trí trang HLMS cho giảng viên trường trong một số trường hợp cấp thiết."
+            },
+            {
+              "letter": "b",
+              "content": "Hướng dẫn trực tiếp hoặc trực tuyến hoặc cung cấp file, đường link hướng dẫn cho giảng viên mới tuyển của trường chưa sử dụng tốt hệ thống HLMS."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Phòng Thanh tra - Pháp chế",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Thường xuyên kiểm tra hoạt động giảng dạy trên HLMS của giảng viên bắt đầu từ giữa học kỳ đến khi kết thúc học kỳ."
+            },
+            {
+              "letter": "b",
+              "content": "Thông báo, nhắc nhở các khoa về tình hình giảng viên không thực hiện nghiêm túc việc giảng dạy trên HLMS để khoa có biện pháp nhắc nhở, cảnh báo kịp thời;"
+            },
+            {
+              "letter": "c",
+              "content": "Báo cáo và kiến nghị nhà trường xử lý các trường hợp vi phạm trong thời hạn không quá 30 ngày kể từ ngày kết thúc học kỳ."
+            },
+            {
+              "letter": "d",
+              "content": "Kiến nghị nhà trường xử lý kỷ luật các trường hợp vi phạm theo Điều 15 của Quy định này."
+            }
+          ],
+          "references": [
+            "Điều 15 của Quy định này"
+          ],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III TRÁCH NHIỆM CỦA CÁC ĐƠN VỊ THUỘC TRƯỜNG, TRÁCH NHIỆM CỦA GIẢNG VIÊN, SINH VIÊN VÀ KHEN THƯỞNG, XỬ LÝ VI PHẠM",
+      "number": 11,
+      "number_suffix": null,
+      "title": "Trách nhiệm của các khoa",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Nhắc nhở giảng viên chuẩn bị đầy đủ các nội dung trên trang HLMS và chủ động sắp xếp thời gian để tương tác với sinh viên trên HLMS trong trường hợp chưa có thời khóa biểu giảng dạy kết hợp trực tiếp và trực tuyến.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Phân công cho trưởng bộ môn kiểm tra nội dung trang HLMS của từng giảng viên thuộc phạm vi quản lý của bộ môn mình ít nhất 01 lần trong một học kỳ.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Kiểm tra và nhắc nhở, cảnh báo các trường hợp không thực hiện nghiêm túc quy định theo thông báo của Phòng TTPC.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Nhắc nhở giảng viên mới tuyển tìm hiểu, nghiên cứu để giảng dạy tốt trên hệ thống HLMS của trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 12,
+      "number_suffix": null,
+      "title": "Trách nhiệm của giảng viên",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Thực hiện nghiêm túc việc giảng dạy trên hệ thống HLMS theo quy định này. Khuyến khích giảng viên thiết kế thêm các nội dung, đề mục trên trang HLMS nhằm thu hút sinh viên tham gia học tập tích cực;",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Thường xuyên cập nhật thông tin bài giảng trên HLMS để đảm bảo bài giảng thêm sinh động và phù hợp với đề cương chi tiết của môn học;",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Đảm bảo thông báo kịp thời thông tin đến sinh viên liên quan đến kiểm tra, đánh giá môn học, thời gian tương tác;",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Công bố và lưu trữ bảng điểm giữa kỳ, điểm quá trình trên hệ thống theo quy định.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 13,
+      "number_suffix": null,
+      "title": "Trách nhiệm của sinh viên",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Từng bước nâng cao ý thức và khả năng tự học trên không gian mạng của nhà trường;",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Thực hiện nghiêm túc theo các thông báo của giảng viên trên HLMS;",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Phản ánh với nhà trường những trường hợp giảng viên không giảng dạy trên Moodle hoặc thiếu trách nhiệm với sinh viên trong việc tương tác, hướng dẫn sinh viên học tập.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Không được cung cấp tài khoản cá nhân của mình cho người khác để đăng nhập vào hệ thống HLMS trường;",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Không vi phạm những điều cấm của Luật an ninh mạng.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 14,
+      "number_suffix": null,
+      "title": "Khen thưởng",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Trong một năm học, giảng viên được nhà trường xem xét khen thưởng trong các trường hợp sau đây:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Thiết kế bài giảng trên HLMS đẹp, hợp lý, có nhiều nội dung tích cực so với quy định này và có lượng tương tác với sinh viên cao."
+            },
+            {
+              "letter": "b",
+              "content": "Thiết kế bài giảng trên HLMS có tính sáng tạo và hiện đại, có lượng tương tác với sinh viên cao."
+            },
+            {
+              "letter": "c",
+              "content": "Thiết kế bài giảng trên Moodle được Hội đồng thi đua khen thưởng cấp khoa đánh giá chất lượng tương đương bài giảng trực tiếp trên lớp."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Số lượng giảng viên đề nghị khen thưởng do tập thể khoa bình chọn với tỷ lệ đồng ý từ 70% trở lên; và không vượt quá 15% tổng số giảng viên cơ hữu của khoa.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 15,
+      "number_suffix": null,
+      "title": "Xử lý vi phạm",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Giảng viên không thực hiện hoặc thực hiện không đầy đủ bài giảng trên HLMS của ít nhất một lớp học theo quy định này thì đều được đánh giá là không hoàn thành nhiệm vụ giảng dạy trên HLMS. Trong năm học có từ 2 lớp không hoàn thành nhiệm vụ giảng dạy trên HLMS thì được đánh giá là không hoàn thành nhiệm vụ của năm học đó.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Trường hợp trong một năm học, giảng viên hoàn toàn không giảng dạy trên Moodle theo kế hoạch giảng dạy hoặc thiết kế bài giảng mang tính chất đối phó từ 2 lớp trở lên thì được xem là vi phạm kỷ luật nhà trường và bị xử lý kỷ luật lao động, đồng thời chịu trách nhiệm vật chất theo quy định Nội qui lao động.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Trường hợp giảng viên vi phạm khoản 7 Điều 3 Quy định này thì sẽ bị xử lý kỷ luật từ hình thức kéo dài thời hạn nâng lương không quá 6 tháng đến hình thức sa thải.",
+          "points": [],
+          "references": [
+            "khoản 7 Điều 3 Quy định này"
+          ],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương IV ĐIỀU KHOẢN THI HÀNH",
+      "number": 16,
+      "number_suffix": null,
+      "title": "Triển khai thực hiện",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Phòng đào tạo đại học phối hợp Viện đào tạo và NCUĐ triển khai, hướng dẫn thực hiện quy định này.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Các khoa có trách nhiệm triển khai đến giảng viên và thông báo cho sinh viên biết để sắp xếp chủ động học tập.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 17,
+      "number_suffix": null,
+      "title": "Điều khoản sửa đổi, bổ sung.",
+      "clauses": [
+        {
+          "number": null,
+          "content": "Trong quá trình thực hiện, nếu phát hiện những vấn đề chưa hợp lý, các đơn vị báo cáo với Phòng Đào tạo đại học để nghiên cứu và đề nghị Hiệu trưởng xem xét, điều chỉnh cho phù hợp với các quy định pháp luật và điều kiện thực tế của Trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 18,
+      "number_suffix": null,
+      "title": "Hiệu lực áp dụng",
+      "clauses": [
+        {
+          "number": null,
+          "content": "Quy định này áp dụng từ học kỳ 1 năm học 2023-2024 và áp dụng đối với sinh viên các khóa đào tạo từ năm 2021. Các thông báo, hướng dẫn trước đây về giảng dạy trên Moodle không còn hiệu lực kể từ ngày ký ban hành Quy định này./.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": {
+            "scope_text": "Quy định này áp dụng từ học kỳ 1 năm học 2023-2024 và áp dụng đối với sinh viên các khóa đào tạo từ năm 2021.",
+            "applies_from": "học kỳ 1 năm học 2023-2024; sinh viên các khóa đào tạo từ năm 2021",
+            "applies_until": null,
+            "applies_from_year": 2021,
+            "applies_until_year": null,
+            "majors": []
+          }
+        }
+      ]
+    }
+  ]
+}

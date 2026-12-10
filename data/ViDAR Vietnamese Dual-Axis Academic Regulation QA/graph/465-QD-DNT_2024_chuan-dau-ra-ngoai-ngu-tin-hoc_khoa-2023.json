@@ -1,0 +1,430 @@
+{
+  "doc_id": "465-QD-DNT_2024_chuan-dau-ra-ngoai-ngu-tin-hoc_khoa-2023",
+  "source_file": "465-QD-DNT_2024_chuan-dau-ra-ngoai-ngu-tin-hoc_khoa-2023.pdf",
+  "page_count": 3,
+  "pages_with_error": [],
+  "document": {
+    "document_number": "465/QĐ-ĐNT",
+    "issued_date": "2024-02-29",
+    "title": "Về việc ban hành Chuẩn đầu ra về ngoại ngữ, tin học đối với chương trình đào tạo đại học hệ chính quy Trường ĐH Ngoại ngữ - Tin học TP. Hồ Chí Minh (áp dụng từ khóa 2023 trở đi)",
+    "issuing_body": "TRƯỜNG ĐẠI HỌC NGOẠI NGỮ - TIN HỌC THÀNH PHỐ HỒ CHÍ MINH",
+    "legal_basis": [
+      {
+        "document_number": "616/TTg",
+        "date": "1994-10-26",
+        "content": "về việc thành lập Trường Đại học Ngoại ngữ - Tin học TP. Hồ Chí Minh"
+      },
+      {
+        "document_number": "99/2019/NĐ-CP",
+        "date": "2019-12-30",
+        "content": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học"
+      },
+      {
+        "document_number": "476/QĐ-ĐNT",
+        "date": "2021-12-30",
+        "content": "về việc ban hành Quy chế đào tạo trình độ đại học theo hệ thống tín chỉ Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh"
+      },
+      {
+        "document_number": "1605/QĐ-ĐNT",
+        "date": "2023-10-30",
+        "content": "về việc ban hành chương trình đào tạo đại học hệ chính quy (áp dụng từ khóa 2023 trở đi)"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "chapter": null,
+      "number": 1,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Ban hành Chuẩn đầu ra về ngoại ngữ, tin học đối với chương trình đào tạo đại học hệ chính quy Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh (bảng quy định kèm theo).",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 2,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Quyết định có hiệu lực kể từ ngày ký, được áp từ khóa 2023 trở đi và những quy định trước đây trái với quyết định này không còn hiệu lực.",
+          "points": [],
+          "references": [],
+          "supersedes": [
+            {
+              "action": "supersedes_for_cohort",
+              "target_document_number": "730/QĐ-ĐNT",
+              "target_date": "2022-06-24",
+              "target_scope": null,
+              "cohort_boundary": "Áp dụng từ khóa 2023 trở đi; sinh viên khóa 2019-2022 tiếp tục áp dụng theo 730/QĐ-ĐNT (chưa hết hiệu lực cho nhóm khóa này)."
+            }
+          ],
+          "applicability": {
+            "scope_text": "Quyết định có hiệu lực kể từ ngày ký, được áp từ khóa 2023 trở đi và những quy định trước đây trái với quyết định này không còn hiệu lực.",
+            "applies_from": "từ khóa 2023 trở đi",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": []
+          }
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 3,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Các Ông/Bà Trưởng Khoa, Trưởng Phòng, Trưởng các đơn vị có liên quan và sinh viên chịu trách nhiệm thi hành Quyết định này.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 4,
+      "number_suffix": null,
+      "title": "Quy định chuẩn đầu ra về ngoại ngữ, tin học đối với chương trình đào tạo đại học hệ chính quy áp dụng từ khóa 2023 (kèm theo Quyết định số 465/QĐ-ĐNT)",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Ngành: Công nghệ thông tin. Yêu cầu chuẩn đầu ra: TOEIC 450, IELTS 4.0, TOEFL ITP/iBT 450/45, Cambridge English 140, APTIS B1. Tin học: không yêu cầu chứng chỉ quốc tế riêng.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Công nghệ thông tin. Yêu cầu chuẩn đầu ra: TOEIC 450, IELTS 4.0, TOEFL ITP/iBT 450/45, Cambridge English 140, APTIS B1. Tin học: không yêu cầu chứng chỉ quốc tế riêng.",
+            "applies_from": "áp dụng từ khóa 2023",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": [
+              "Công nghệ thông tin"
+            ]
+          }
+        },
+        {
+          "number": "2",
+          "content": "Ngành: Thương mại điện tử. Yêu cầu chuẩn đầu ra: TOEIC 500, IELTS 4.5, TOEFL ITP/iBT 450/45, Cambridge English 140, APTIS B1. Tin học: không yêu cầu chứng chỉ quốc tế riêng.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Thương mại điện tử. Yêu cầu chuẩn đầu ra: TOEIC 500, IELTS 4.5, TOEFL ITP/iBT 450/45, Cambridge English 140, APTIS B1. Tin học: không yêu cầu chứng chỉ quốc tế riêng.",
+            "applies_from": "áp dụng từ khóa 2023",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": [
+              "Thương mại điện tử"
+            ]
+          }
+        },
+        {
+          "number": "3",
+          "content": "Ngành: Quản trị kinh doanh. Yêu cầu chuẩn đầu ra: TOEIC 600, IELTS 5.5, TOEFL ITP/iBT 500/61, Cambridge English 160, APTIS B2. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Quản trị kinh doanh. Yêu cầu chuẩn đầu ra: TOEIC 600, IELTS 5.5, TOEFL ITP/iBT 500/61, Cambridge English 160, APTIS B2. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+            "applies_from": "áp dụng từ khóa 2023",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": [
+              "Quản trị kinh doanh"
+            ]
+          }
+        },
+        {
+          "number": "4",
+          "content": "Ngành: Kinh doanh quốc tế. Yêu cầu chuẩn đầu ra: TOEIC 600, IELTS 5.5, TOEFL ITP/iBT 500/61, Cambridge English 160, APTIS B2. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Kinh doanh quốc tế. Yêu cầu chuẩn đầu ra: TOEIC 600, IELTS 5.5, TOEFL ITP/iBT 500/61, Cambridge English 160, APTIS B2. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+            "applies_from": "áp dụng từ khóa 2023",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": [
+              "Kinh doanh quốc tế"
+            ]
+          }
+        },
+        {
+          "number": "5",
+          "content": "Ngành: Logistics và quản lý chuỗi cung ứng. Yêu cầu chuẩn đầu ra: TOEIC 600, IELTS 5.5, TOEFL ITP/iBT 500/61, Cambridge English 160, APTIS B2. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Logistics và quản lý chuỗi cung ứng. Yêu cầu chuẩn đầu ra: TOEIC 600, IELTS 5.5, TOEFL ITP/iBT 500/61, Cambridge English 160, APTIS B2. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+            "applies_from": "áp dụng từ khóa 2023",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": [
+              "Logistics và Quản lý chuỗi cung ứng"
+            ]
+          }
+        },
+        {
+          "number": "6",
+          "content": "Ngành: Quan hệ quốc tế. Yêu cầu chuẩn đầu ra: TOEIC 550, IELTS 5.5, TOEFL ITP/iBT 500/61, Cambridge English 160, APTIS B2. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Quan hệ quốc tế. Yêu cầu chuẩn đầu ra: TOEIC 550, IELTS 5.5, TOEFL ITP/iBT 500/61, Cambridge English 160, APTIS B2. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+            "applies_from": "áp dụng từ khóa 2023",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": [
+              "Quan hệ quốc tế"
+            ]
+          }
+        },
+        {
+          "number": "7",
+          "content": "Ngành: Quan hệ công chúng. Yêu cầu chuẩn đầu ra: TOEIC 550, IELTS 5.5, TOEFL ITP/iBT 500/61, Cambridge English 160, APTIS B2. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Quan hệ công chúng. Yêu cầu chuẩn đầu ra: TOEIC 550, IELTS 5.5, TOEFL ITP/iBT 500/61, Cambridge English 160, APTIS B2. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+            "applies_from": "áp dụng từ khóa 2023",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": [
+              "Quan hệ công chúng"
+            ]
+          }
+        },
+        {
+          "number": "8",
+          "content": "Ngành: Quản trị dịch vụ du lịch và lữ hành. Yêu cầu chuẩn đầu ra: TOEIC 550, IELTS 5.5, TOEFL ITP/iBT 500/61, Cambridge English 160, APTIS B2. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Quản trị dịch vụ du lịch và lữ hành. Yêu cầu chuẩn đầu ra: TOEIC 550, IELTS 5.5, TOEFL ITP/iBT 500/61, Cambridge English 160, APTIS B2. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+            "applies_from": "áp dụng từ khóa 2023",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": [
+              "Quản trị dịch vụ du lịch và lữ hành"
+            ]
+          }
+        },
+        {
+          "number": "9",
+          "content": "Ngành: Quản trị khách sạn. Yêu cầu chuẩn đầu ra: TOEIC 550, IELTS 5.5, TOEFL ITP/iBT 500/61, Cambridge English 160, APTIS B2. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Quản trị khách sạn. Yêu cầu chuẩn đầu ra: TOEIC 550, IELTS 5.5, TOEFL ITP/iBT 500/61, Cambridge English 160, APTIS B2. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+            "applies_from": "áp dụng từ khóa 2023",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": [
+              "Quản trị khách sạn"
+            ]
+          }
+        },
+        {
+          "number": "10",
+          "content": "Ngành: Luật. Yêu cầu chuẩn đầu ra: TOEIC 520, IELTS 4.5, TOEFL ITP/iBT 450/45, Cambridge English 140, APTIS B1. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Luật. Yêu cầu chuẩn đầu ra: TOEIC 520, IELTS 4.5, TOEFL ITP/iBT 450/45, Cambridge English 140, APTIS B1. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+            "applies_from": "áp dụng từ khóa 2023",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": [
+              "Luật"
+            ]
+          }
+        },
+        {
+          "number": "11",
+          "content": "Ngành: Luật kinh tế. Yêu cầu chuẩn đầu ra: TOEIC 520, IELTS 4.5, TOEFL ITP/iBT 450/45, Cambridge English 140, APTIS B1. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Luật kinh tế. Yêu cầu chuẩn đầu ra: TOEIC 520, IELTS 4.5, TOEFL ITP/iBT 450/45, Cambridge English 140, APTIS B1. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+            "applies_from": "áp dụng từ khóa 2023",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": [
+              "Luật kinh tế"
+            ]
+          }
+        },
+        {
+          "number": "12",
+          "content": "Ngành: Tài chính - Ngân hàng. Yêu cầu chuẩn đầu ra: TOEIC 500, IELTS 4.5, TOEFL ITP/iBT 450/45, Cambridge English 140, APTIS B1. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Tài chính - Ngân hàng. Yêu cầu chuẩn đầu ra: TOEIC 500, IELTS 4.5, TOEFL ITP/iBT 450/45, Cambridge English 140, APTIS B1. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+            "applies_from": "áp dụng từ khóa 2023",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": [
+              "Tài chính - Ngân hàng"
+            ]
+          }
+        },
+        {
+          "number": "13",
+          "content": "Ngành: Kế toán. Yêu cầu chuẩn đầu ra: TOEIC 500, IELTS 4.5, TOEFL ITP/iBT 450/45, Cambridge English 140, APTIS B1. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Kế toán. Yêu cầu chuẩn đầu ra: TOEIC 500, IELTS 4.5, TOEFL ITP/iBT 450/45, Cambridge English 140, APTIS B1. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+            "applies_from": "áp dụng từ khóa 2023",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": [
+              "Kế toán"
+            ]
+          }
+        },
+        {
+          "number": "14",
+          "content": "Ngành: Kiểm toán. Yêu cầu chuẩn đầu ra: TOEIC 500, IELTS 4.5, TOEFL ITP/iBT 450/45, Cambridge English 140, APTIS B1. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Kiểm toán. Yêu cầu chuẩn đầu ra: TOEIC 500, IELTS 4.5, TOEFL ITP/iBT 450/45, Cambridge English 140, APTIS B1. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+            "applies_from": "áp dụng từ khóa 2023",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": [
+              "Kiểm toán"
+            ]
+          }
+        },
+        {
+          "number": "15",
+          "content": "Ngành: Ngôn ngữ Anh. Yêu cầu chuẩn đầu ra: TOEIC 780, IELTS 7.0, TOEFL ITP/iBT 550/80, Cambridge English 180, APTIS C1. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Ngôn ngữ Anh. Yêu cầu chuẩn đầu ra: TOEIC 780, IELTS 7.0, TOEFL ITP/iBT 550/80, Cambridge English 180, APTIS C1. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+            "applies_from": "áp dụng từ khóa 2023",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": [
+              "Ngôn ngữ Anh"
+            ]
+          }
+        },
+        {
+          "number": "16",
+          "content": "Ngành: Ngôn ngữ Trung Quốc. Yêu cầu chuẩn đầu ra: Tiếng Trung HSK cấp độ 5, hoặc TOCFL cấp độ 5. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Ngôn ngữ Trung Quốc. Yêu cầu chuẩn đầu ra: Tiếng Trung HSK cấp độ 5, hoặc TOCFL cấp độ 5. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+            "applies_from": "áp dụng từ khóa 2023",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": [
+              "Ngôn ngữ Trung Quốc"
+            ]
+          }
+        },
+        {
+          "number": "17",
+          "content": "Ngành: Ngôn ngữ Hàn Quốc. Yêu cầu chuẩn đầu ra: Tiếng Hàn TOPIK cấp 4. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Ngôn ngữ Hàn Quốc. Yêu cầu chuẩn đầu ra: Tiếng Hàn TOPIK cấp 4. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+            "applies_from": "áp dụng từ khóa 2023",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": [
+              "Ngôn ngữ Hàn Quốc"
+            ]
+          }
+        },
+        {
+          "number": "18",
+          "content": "Ngành: Đông Phương học — Hàn Quốc học. Yêu cầu chuẩn đầu ra: Tiếng Hàn TOPIK cấp 4, hoặc KLAT cấp độ 4. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Đông Phương học — Hàn Quốc học. Yêu cầu chuẩn đầu ra: Tiếng Hàn TOPIK cấp 4, hoặc KLAT cấp độ 4. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+            "applies_from": "áp dụng từ khóa 2023",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": [
+              "Đông phương học"
+            ]
+          }
+        },
+        {
+          "number": "19",
+          "content": "Ngành: Đông Phương học — Nhật Bản học. Yêu cầu chuẩn đầu ra: Tiếng Nhật JLPT N2, hoặc J-Test cấp độ C. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Đông Phương học — Nhật Bản học. Yêu cầu chuẩn đầu ra: Tiếng Nhật JLPT N2, hoặc J-Test cấp độ C. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+            "applies_from": "áp dụng từ khóa 2023",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": [
+              "Đông phương học"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

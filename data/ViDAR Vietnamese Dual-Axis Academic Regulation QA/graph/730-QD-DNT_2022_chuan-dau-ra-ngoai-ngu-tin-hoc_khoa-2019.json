@@ -1,0 +1,330 @@
+{
+  "doc_id": "730-QD-DNT_2022_chuan-dau-ra-ngoai-ngu-tin-hoc_khoa-2019",
+  "source_file": "730-QD-DNT_2022_chuan-dau-ra-ngoai-ngu-tin-hoc_khoa-2019.pdf",
+  "page_count": 3,
+  "pages_with_error": [],
+  "document": {
+    "document_number": "730/QĐ-ĐNT",
+    "issued_date": "2022-06-24",
+    "title": "Về việc ban hành Chuẩn đầu ra về ngoại ngữ, tin học đối với chương trình đào tạo đại học hệ chính quy Trường ĐH Ngoại ngữ - Tin học TP. Hồ Chí Minh (áp dụng từ khóa 2019 trở đi)",
+    "issuing_body": "HIỆU TRƯỞNG TRƯỜNG ĐẠI HỌC NGOẠI NGỮ - TIN HỌC TP. HỒ CHÍ MINH",
+    "legal_basis": [
+      {
+        "document_number": "616/TTg",
+        "date": "26/10/1994",
+        "content": "về việc thành lập Trường Đại học Ngoại ngữ - Tin học TP. Hồ Chí Minh"
+      },
+      {
+        "document_number": "99/2019/NĐ-CP",
+        "date": "30/12/2019",
+        "content": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học"
+      },
+      {
+        "document_number": "06/QyĐ-ĐNT-ĐT",
+        "date": "28/08/2013",
+        "content": "về đào tạo cao đẳng, đại học chính quy theo hệ thống tín chỉ"
+      },
+      {
+        "document_number": "476/QĐ-ĐNT",
+        "date": "30/12/2021",
+        "content": "về việc ban hành Quy chế đào tạo trình độ đại học theo hệ thống tín chỉ Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh"
+      },
+      {
+        "document_number": "407/QĐ-ĐNT",
+        "date": "23/12/2019",
+        "content": "về việc ban hành chương trình đào tạo đại học hệ chính quy (áp dụng từ khóa 2019 trở đi)"
+      },
+      {
+        "document_number": "432/QĐ-ĐNT đến 443/QĐ-ĐNT",
+        "date": "30/11/2021",
+        "content": "về việc ban hành chương trình đào tạo đại học hệ chính quy của 12 ngành học tại Trường (áp dụng từ khóa 2021 trở đi)"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "chapter": null,
+      "number": 1,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Ban hành Chuẩn đầu ra về ngoại ngữ, tin học đối với chương trình đào tạo đại học hệ chính quy Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh (bảng quy định kèm theo).",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 2,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Quyết định có hiệu lực kể từ ngày ký, được áp từ khóa 2019 trở đi và thay thế cho các Quyết định về Chuẩn đầu ra về ngoại ngữ, tin học đối với chương trình đào tạo đại học hệ chính quy đã được ban hành trước đó.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": {
+            "scope_text": "Quyết định có hiệu lực kể từ ngày ký, được áp từ khóa 2019 trở đi",
+            "applies_from": "khóa 2019 trở đi",
+            "applies_until": null,
+            "applies_from_year": 2019,
+            "applies_until_year": null,
+            "majors": []
+          }
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 3,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Các Ông/Bà Trưởng Khoa, Trưởng Phòng, Trưởng các đơn vị có liên quan và sinh viên chịu trách nhiệm thi hành Quyết định này.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 4,
+      "number_suffix": null,
+      "title": "Quy định chuẩn đầu ra về ngoại ngữ, tin học đối với chương trình đào tạo đại học hệ chính quy áp dụng từ khóa 2019 (kèm theo Quyết định số 730/QĐ-ĐNT)",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Ngành: Công nghệ thông tin. Yêu cầu chuẩn đầu ra: Khung CEFR: B1. Ngoại ngữ: TOEIC 450, hoặc IELTS 4.0, hoặc TOEFL ITP/CBT/iBT 450/133/45, hoặc Cambridge English 140, hoặc APTIS B1. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Công nghệ thông tin.",
+            "applies_from": "khóa 2019 (theo phạm vi áp dụng của Điều 4)",
+            "applies_until": null,
+            "applies_from_year": 2019,
+            "applies_until_year": null,
+            "majors": [
+              "Công nghệ thông tin"
+            ]
+          }
+        },
+        {
+          "number": "2",
+          "content": "Ngành: Ngôn ngữ Anh. Yêu cầu chuẩn đầu ra: Khung CEFR: C1. Ngoại ngữ: TOEIC 780, hoặc IELTS 7.0, hoặc TOEFL ITP/CBT/iBT 550/213/80, hoặc Cambridge English 180, hoặc APTIS C1. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Ngôn ngữ Anh.",
+            "applies_from": "khóa 2019 (theo phạm vi áp dụng của Điều 4)",
+            "applies_until": null,
+            "applies_from_year": 2019,
+            "applies_until_year": null,
+            "majors": [
+              "Ngôn ngữ Anh"
+            ]
+          }
+        },
+        {
+          "number": "3",
+          "content": "Ngành: Quản trị kinh doanh. Yêu cầu chuẩn đầu ra: Khung CEFR: B2. Ngoại ngữ: TOEIC 600, hoặc IELTS 5.5, hoặc TOEFL ITP/CBT/iBT 500/173/61, hoặc Cambridge English 160, hoặc APTIS B2. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Quản trị kinh doanh.",
+            "applies_from": "khóa 2019 (theo phạm vi áp dụng của Điều 4)",
+            "applies_until": null,
+            "applies_from_year": 2019,
+            "applies_until_year": null,
+            "majors": [
+              "Quản trị kinh doanh"
+            ]
+          }
+        },
+        {
+          "number": "4",
+          "content": "Ngành: Kinh doanh quốc tế. Yêu cầu chuẩn đầu ra: Khung CEFR: B2. Ngoại ngữ: TOEIC 600, hoặc IELTS 5.5, hoặc TOEFL ITP/CBT/iBT 500/173/61, hoặc Cambridge English 160, hoặc APTIS B2. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Kinh doanh quốc tế.",
+            "applies_from": "khóa 2019 (theo phạm vi áp dụng của Điều 4)",
+            "applies_until": null,
+            "applies_from_year": 2019,
+            "applies_until_year": null,
+            "majors": [
+              "Kinh doanh quốc tế"
+            ]
+          }
+        },
+        {
+          "number": "5",
+          "content": "Ngành: Quan hệ quốc tế. Yêu cầu chuẩn đầu ra: Khung CEFR: B2. Ngoại ngữ: TOEIC 550, hoặc IELTS 5.5, hoặc TOEFL ITP/CBT/iBT 500/173/61, hoặc Cambridge English 160, hoặc APTIS B2. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Quan hệ quốc tế.",
+            "applies_from": "khóa 2019 (theo phạm vi áp dụng của Điều 4)",
+            "applies_until": null,
+            "applies_from_year": 2019,
+            "applies_until_year": null,
+            "majors": [
+              "Quan hệ quốc tế"
+            ]
+          }
+        },
+        {
+          "number": "6",
+          "content": "Ngành: Quản trị dịch vụ du lịch và lữ hành. Yêu cầu chuẩn đầu ra: Khung CEFR: B2. Ngoại ngữ: TOEIC 550, hoặc IELTS 5.5, hoặc TOEFL ITP/CBT/iBT 500/173/61, hoặc Cambridge English 160, hoặc APTIS B2. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Quản trị dịch vụ du lịch và lữ hành.",
+            "applies_from": "khóa 2019 (theo phạm vi áp dụng của Điều 4)",
+            "applies_until": null,
+            "applies_from_year": 2019,
+            "applies_until_year": null,
+            "majors": [
+              "Quản trị dịch vụ du lịch và lữ hành"
+            ]
+          }
+        },
+        {
+          "number": "7",
+          "content": "Ngành: Quản trị khách sạn. Yêu cầu chuẩn đầu ra: Khung CEFR: B2. Ngoại ngữ: TOEIC 550, hoặc IELTS 5.5, hoặc TOEFL ITP/CBT/iBT 500/173/61, hoặc Cambridge English 160, hoặc APTIS B2. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Quản trị khách sạn.",
+            "applies_from": "khóa 2019 (theo phạm vi áp dụng của Điều 4)",
+            "applies_until": null,
+            "applies_from_year": 2019,
+            "applies_until_year": null,
+            "majors": [
+              "Quản trị khách sạn"
+            ]
+          }
+        },
+        {
+          "number": "8",
+          "content": "Ngành: Luật kinh tế. Yêu cầu chuẩn đầu ra: Khung CEFR: B1. Ngoại ngữ: TOEIC 500 (năm 2019, 2020) hoặc 520 (từ 2021 trở đi), IELTS 4.5, TOEFL ITP/CBT/iBT 450/133/45, Cambridge English 140, APTIS B1. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Luật kinh tế. TOEIC 500 (năm 2019, 2020) hoặc 520 (từ 2021 trở đi).",
+            "applies_from": "khóa 2019; riêng mức TOEIC 520 áp dụng từ năm 2021 trở đi",
+            "applies_until": null,
+            "applies_from_year": 2019,
+            "applies_until_year": null,
+            "majors": [
+              "Luật kinh tế"
+            ]
+          }
+        },
+        {
+          "number": "9",
+          "content": "Ngành: Tài chính - Ngân hàng. Yêu cầu chuẩn đầu ra: Khung CEFR: B1. Ngoại ngữ: TOEIC 500, IELTS 4.5, TOEFL ITP/CBT/iBT 450/133/45, Cambridge English 140, APTIS B1. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Tài chính - Ngân hàng.",
+            "applies_from": "khóa 2019 (theo phạm vi áp dụng của Điều 4)",
+            "applies_until": null,
+            "applies_from_year": 2019,
+            "applies_until_year": null,
+            "majors": [
+              "Tài chính - Ngân hàng"
+            ]
+          }
+        },
+        {
+          "number": "10",
+          "content": "Ngành: Kế toán. Yêu cầu chuẩn đầu ra: Khung CEFR: B1. Ngoại ngữ: TOEIC 500, IELTS 4.5, TOEFL ITP/CBT/iBT 450/133/45, Cambridge English 140, APTIS B1. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Kế toán.",
+            "applies_from": "khóa 2019 (theo phạm vi áp dụng của Điều 4)",
+            "applies_until": null,
+            "applies_from_year": 2019,
+            "applies_until_year": null,
+            "majors": [
+              "Kế toán"
+            ]
+          }
+        },
+        {
+          "number": "11",
+          "content": "Ngành: Đông Phương học — Hàn Quốc học. Yêu cầu chuẩn đầu ra: Ngoại ngữ: Tiếng Hàn TOPIK cấp 4, hoặc KLAT cấp độ 4. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Đông Phương học — Hàn Quốc học.",
+            "applies_from": "khóa 2019 (theo phạm vi áp dụng của Điều 4)",
+            "applies_until": null,
+            "applies_from_year": 2019,
+            "applies_until_year": null,
+            "majors": [
+              "Đông phương học"
+            ]
+          }
+        },
+        {
+          "number": "12",
+          "content": "Ngành: Đông Phương học — Nhật Bản học. Yêu cầu chuẩn đầu ra: Ngoại ngữ: Tiếng Nhật JLPT N2, hoặc J-Test cấp độ C. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Đông Phương học — Nhật Bản học.",
+            "applies_from": "khóa 2019 (theo phạm vi áp dụng của Điều 4)",
+            "applies_until": null,
+            "applies_from_year": 2019,
+            "applies_until_year": null,
+            "majors": [
+              "Đông phương học"
+            ]
+          }
+        },
+        {
+          "number": "13",
+          "content": "Ngành: Ngôn ngữ Trung Quốc. Yêu cầu chuẩn đầu ra: Ngoại ngữ: Tiếng Trung HSK cấp độ 5, hoặc TOCFL cấp độ 5. Tin học: MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Ngôn ngữ Trung Quốc.",
+            "applies_from": "khóa 2019 (theo phạm vi áp dụng của Điều 4)",
+            "applies_until": null,
+            "applies_from_year": 2019,
+            "applies_until_year": null,
+            "majors": [
+              "Ngôn ngữ Trung Quốc"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

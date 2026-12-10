@@ -1,0 +1,1120 @@
+{
+  "doc_id": "1563-QD-DNT_hoc-bong",
+  "source_file": "1563-QD-DNT_hoc-bong.pdf",
+  "page_count": 15,
+  "pages_with_error": [],
+  "document": {
+    "document_number": "1563/QĐ-ĐNT",
+    "issued_date": "2023-10-12",
+    "title": "Về việc ban hành Quy định xét, cấp học bổng dành cho sinh viên hệ chính quy đang học tập tại Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh",
+    "issuing_body": "HIỆU TRƯỞNG TRƯỜNG ĐẠI HỌC NGOẠI NGỮ - TIN HỌC THÀNH PHỐ HỒ CHÍ MINH",
+    "legal_basis": [
+      {
+        "document_number": "616/TTg",
+        "date": "1994-10-26",
+        "content": "về việc thành lập trường Đại học Ngoại ngữ - Tin học TP. Hồ Chí Minh của Thủ tướng Chính phủ"
+      },
+      {
+        "document_number": "70/2014/QĐ-TTg",
+        "date": "2014-12-10",
+        "content": "Điều lệ trường đại học ban hành kèm theo Quyết định số 70/2014/QĐ-TTg ngày 10 tháng 12 năm 2014 của Thủ tướng Chính phủ"
+      },
+      {
+        "document_number": "1083/QĐ-ĐNT",
+        "date": "2022-09-06",
+        "content": "Quy chế công tác sinh viên hệ chính quy Trường Đại học Ngoại ngữ - Tin học TP. Hồ Chí Minh ban hành kèm theo Quyết định số 1083/QĐ-ĐNT ngày 06/9/2022 của Trường Đại học Ngoại ngữ - Tin học TP. Hồ Chí Minh"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "chapter": null,
+      "number": 1,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Ban hành kèm theo Quyết định này là Quy định về việc xét, cấp học bổng dành cho sinh viên hệ chính quy đang học tập tại Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 2,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Quyết định này có hiệu lực kể từ ngày ký và thay thế Quyết định số 381/QĐ-ĐNT ngày 13 tháng 11 năm 2019 về việc ban hành Quy định xét học bổng chính sách dành cho sinh viên hệ chính quy đang học tập tại Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh.",
+          "points": [],
+          "references": [],
+          "supersedes": [
+            {
+              "action": "replaces",
+              "target_document_number": "381/QĐ-ĐNT",
+              "target_date": "2019-11-13",
+              "target_scope": null
+            }
+          ],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 3,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Trưởng các đơn vị trực thuộc Trường và sinh viên toàn Trường chịu trách nhiệm thi hành Quyết định này./.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương I QUY ĐỊNH CHUNG",
+      "number": 1,
+      "number_suffix": null,
+      "title": "Phạm vi điều chỉnh và Đối tượng áp dụng",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Quy định này quy định việc xét, cấp học bổng cho sinh viên hệ chính quy văn bằng 1 đang theo học tại Trường Đại học Ngoại ngữ - Tin học TP. Hồ Chí Minh. Bao gồm: Học bổng chính sách HUFLIT; Học bổng sinh viên HUFLIT tài năng, nỗ lực; Học bổng Tân sinh viên; Học bổng Thanh Sơn (Nhà giáo Huỳnh Thế Cuộc – Người sáng lập HUFLIT thành lập); Học bổng tài trợ.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Quy định này áp dụng đối với sinh viên hệ chính quy văn bằng 1 và các đơn vị, cá nhân có liên quan.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": null,
+          "content": "Những trường hợp sinh viên được hưởng các chế độ, chính sách của Nhà nước về miễn giảm học phí, ưu đãi trong giáo dục cần liên hệ Phòng Lao động - Thương binh xã hội tại địa phương để nắm rõ các quy định, Nhà trường hỗ trợ hoàn thành thủ tục để nhận phần ưu đãi tại địa phương.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương I QUY ĐỊNH CHUNG",
+      "number": 2,
+      "number_suffix": null,
+      "title": "Nguyên tắc xét, cấp học bổng",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Đúng chế độ, chính sách, quy định của Nhà nước và Nhà trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Đúng đối tượng.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Tự nguyện, dân chủ, công bằng, công khai, minh bạch.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Sinh viên đủ điều kiện, tiêu chuẩn được nhận học bổng phải nộp đủ hồ sơ đúng thời hạn quy định theo Thông báo của Trường.",
+          "points": [],
+          "references": [
+            "Thông báo của Trường"
+          ],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương II HỌC BỔNG HUFLIT - Mục 1 HỌC BỔNG CHÍNH SÁCH HUFLIT",
+      "number": 3,
+      "number_suffix": null,
+      "title": "Điều kiện xét học bổng chính sách HUFLIT",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Sinh viên thuộc diện đủ điều kiện được xét học bổng, đáp ứng một trong các điều kiện sau:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Sinh viên là con ruột hoặc con nuôi có giấy tờ hợp pháp hoặc anh/chị/em ruột của cán bộ, giảng viên, chuyên viên, nhân viên cơ hữu của trường (đã ký hợp đồng làm việc chính thức)."
+            },
+            {
+              "letter": "b",
+              "content": "Sinh viên có anh/chị/em ruột đang cùng học tại trường."
+            },
+            {
+              "letter": "c",
+              "content": "Sinh viên khuyết tật (tùy theo mức độ sẽ cấp mức học bổng tương ứng)."
+            },
+            {
+              "letter": "d",
+              "content": "Sinh viên mắc bệnh hiểm nghèo."
+            },
+            {
+              "letter": "e",
+              "content": "Sinh viên mồ côi cha lẫn mẹ."
+            },
+            {
+              "letter": "f",
+              "content": "Sinh viên là con thương binh, liệt sĩ đồng thời có hoàn cảnh khó khăn được địa phương (nơi thường trú được ghi trên căn cước công dân (CCCD)) xác nhận hoặc mồ côi cha hoặc mẹ."
+            },
+            {
+              "letter": "g",
+              "content": "Gia đình thuộc hộ nghèo, hộ cận nghèo hoặc có hoàn cảnh đặc biệt khó khăn được địa phương (nơi thường trú được ghi trên CCCD) cấp sổ hoặc mã số, xác nhận, được Khoa xác minh và đề xuất."
+            },
+            {
+              "letter": "h",
+              "content": "Sinh viên được nhận học bổng chính sách HUFLIT cho năm học tiếp theo phải có kết quả học tập, rèn luyện tương ứng với từng đối tượng xét học bổng tại Điều 4 theo quy định này."
+            },
+            {
+              "letter": "i",
+              "content": "Nếu sinh viên thuộc nhiều đối tượng (diện) được xét cấp học bổng chính sách HUFLIT, sinh viên chỉ nộp hồ sơ đề nghị xét học bổng cho một diện có mức học bổng cao nhất."
+            }
+          ],
+          "references": [
+            "Điều 4"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Sinh viên không đủ điều kiện xét học bổng năm học: d) Sinh viên vượt quá thời gian học tập theo kế hoạch học tập chuẩn toàn khóa (trừ SV du học, SV học chuyển tiếp mà kéo dài thời gian).\n\nTrường hợp sinh viên đạt tiêu chuẩn nhận Học bổng chính sách HUFLIT, đồng thời đạt tiêu chuẩn nhận Học bổng sinh viên HUFLIT tài năng, nỗ lực hoặc Học bổng duy trì của Thủ khoa trường/Thủ khoa ngành, thì sinh viên chỉ nhận mức học bổng cao nhất trong năm học đó.",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Sinh viên năm II, III, IV có xếp loại học tập Yếu/Kém hoặc xếp loại rèn luyện Yếu/Kém trong năm học liền kề trước thời điểm xét."
+            },
+            {
+              "letter": "b",
+              "content": "Sinh viên đang trong thời gian chịu hình thức kỷ luật từ mức khiển trách trở lên."
+            },
+            {
+              "letter": "c",
+              "content": "Sinh viên vi phạm quy chế, quy định, nội quy của Nhà trường tính đến thời điểm xét học bổng."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG II HỌC BỔNG HUFLIT",
+      "number": 4,
+      "number_suffix": null,
+      "title": "Mức học bổng chính sách HUFLIT",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Đối với sinh viên năm I\n\nSTT | ĐỐI TƯỢNG | MỨC HỌC BỔNG (Mức giảm theo tỷ lệ % học phí năm học/ mỗi SV)\n1 | Sinh viên là con ruột hoặc con nuôi có giấy tờ hợp pháp hoặc anh/chị/em ruột của cán bộ, giảng viên, chuyên viên, nhân viên cơ hữu của trường (đã ký hợp đồng làm việc chính thức) | 50%\n2 | Sinh viên có anh/chị/em ruột đang cùng học tại trường | 13%\n3 | Sinh viên khuyết tật mức độ nặng | 30%\n4 | Sinh viên khuyết tật mức độ nhẹ | 20%\n5 | Sinh viên mắc bệnh hiểm nghèo. Sinh viên mồ côi cha lẫn mẹ. Sinh viên là con thương binh, liệt sĩ đồng thời có hoàn cảnh khó khăn được địa phương (nơi thường trú được ghi trên CCCD) xác nhận hoặc mồ côi cha hoặc mẹ. Gia đình thuộc hộ nghèo, hộ cận nghèo hoặc có hoàn cảnh đặc biệt khó khăn được địa phương (nơi thường trú được ghi trên CCCD) cấp sổ hoặc mã số, xác nhận, được Khoa xác minh và đề xuất. | 20%",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Đối với sinh viên năm II, III, IV\n\nSTT | ĐỐI TƯỢNG | XẾP LOẠI HỌC TẬP – RÈN LUYỆN | MỨC HỌC BỔNG (Mức giảm theo tỷ lệ % học phí năm học/ mỗi SV)\n1 | Sinh viên là con ruột hoặc con nuôi có giấy tờ hợp pháp hoặc anh/chị/em ruột của cán bộ, giảng viên, chuyên viên, nhân viên cơ hữu của trường (đã ký hợp đồng làm việc chính thức) | Giỏi trở lên: 40%; Khá trở lên: 30%; Trung bình: 20%\n2 | Sinh viên có anh/chị/em ruột đang cùng học tại trường | Giỏi trở lên: 20%; Khá trở lên: 10%; Trung bình: 8%\n3 | Sinh viên khuyết tật mức độ nặng | Giỏi trở lên: 50%; Khá trở lên: 30%; Trung bình: 20%\n4 | Sinh viên khuyết tật mức độ nhẹ | Giỏi trở lên: 30%; Trung bình: 10%\n5 | Sinh viên mắc bệnh hiểm nghèo. Sinh viên mồ côi cha lẫn mẹ. Sinh viên là con thương binh, liệt sĩ đồng thời có hoàn cảnh khó khăn được địa phương (nơi thường trú được ghi trên CCCD) xác nhận hoặc mồ côi cha hoặc mẹ. Gia đình thuộc hộ nghèo, hộ cận nghèo hoặc có hoàn cảnh đặc biệt khó khăn được địa phương (nơi thường trú được ghi trên CCCD) cấp sổ hoặc mã số, xác nhận, được Khoa xác minh và đề xuất. | Giỏi trở lên: 30%; Khá trở lên: 20%; Trung bình: 10%",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG II HỌC BỔNG HUFLIT",
+      "number": 5,
+      "number_suffix": null,
+      "title": "Quy trình xét, cấp học bổng chính sách HUFLIT",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Thông báo xét học bổng chính sách HUFLIT",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Phòng Tuyển sinh: thông báo cho thí sinh về điều kiện xét học bổng chính sách HUFLIT dựa trên Quy định xét học bổng cho sinh viên hệ chính quy."
+            },
+            {
+              "letter": "b",
+              "content": "Phòng Chính trị - Công tác sinh viên (CT-CTSV): tham mưu Hiệu trưởng và ban hành Thông báo xét học bổng chính sách HUFLIT vào đầu năm học."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Nộp hồ sơ xét học bổng chính sách HUFLIT",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Sinh viên nộp hồ sơ xét học bổng chính sách HUFLIT tại Văn phòng Khoa hiện đang theo học. Đối với diện anh/chị/em ruột đang cùng học tại Trường, chỉ cần một sinh viên đại diện nộp hồ sơ."
+            },
+            {
+              "letter": "b",
+              "content": "Thời gian nộp hồ sơ: theo Thông báo xét học bổng chính sách HUFLIT hằng năm."
+            },
+            {
+              "letter": "c",
+              "content": "Hồ sơ xét cấp học bổng chính sách HUFLIT, bao gồm: Đơn xin cấp học bổng chính sách theo Thông báo hằng năm; Giấy tờ minh chứng hoàn cảnh cá nhân, gia đình theo Phụ lục đính kèm."
+            }
+          ],
+          "references": [
+            "Phụ lục đính kèm"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Nhận hồ sơ xét học bổng chính sách HUFLIT",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Các khoa nhận hồ sơ xét học bổng chính sách HUFLIT, căn cứ vào Quy định để kiểm tra hồ sơ, đề nghị sinh viên bổ sung hồ sơ nếu cần thiết; sau đó tổng hợp hồ sơ gửi về Phòng CT-CTSV."
+            },
+            {
+              "letter": "b",
+              "content": "Thời gian các Khoa kiểm tra hồ sơ và cho sinh viên bổ sung hồ sơ: trong vòng 15 ngày kể từ khi kết thúc thời gian sinh viên nộp hồ sơ."
+            },
+            {
+              "letter": "c",
+              "content": "Các khoa nộp toàn bộ hồ sơ xét học bổng chính sách HUFLIT về Phòng CT-CTSV. Phòng tổng hợp danh sách và tiến hành xét hồ sơ, sau đó báo cáo và xin ý kiến của Hội đồng xét học bổng cấp trường về danh sách thông qua."
+            },
+            {
+              "letter": "d",
+              "content": "Thời gian Phòng CT-CTSV kiểm tra hồ sơ về các giấy tờ minh chứng; xếp loại học tập, rèn luyện của sinh viên; mức học bổng dự kiến: Trong vòng 15 ngày kể từ khi kết thúc thời gian các Khoa nộp hồ sơ."
+            }
+          ],
+          "references": [
+            "Quy định",
+            "Hội đồng xét học bổng cấp trường"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Hội đồng xét học bổng căn cứ vào Báo cáo và hồ sơ theo đề xuất của phòng CT-CTSV, xem xét, biểu quyết.",
+          "points": [],
+          "references": [
+            "Báo cáo",
+            "hồ sơ",
+            "Hội đồng xét học bổng"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Dựa trên biên bản họp Hội đồng xét học bổng chính sách HUFLIT, Phòng CT-CTSV trình Hội đồng Trường duyệt mức cấp học bổng chính sách HUFLIT năm học.",
+          "points": [],
+          "references": [
+            "biên bản họp Hội đồng xét học bổng chính sách HUFLIT",
+            "Hội đồng Trường"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "6",
+          "content": "Phòng CT-CTSV tham mưu Hiệu trưởng ban hành Quyết định cấp học bổng chính sách HUFLIT.",
+          "points": [],
+          "references": [
+            "Quyết định cấp học bổng chính sách HUFLIT"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "7",
+          "content": "Sau khi được phê duyệt, Phòng CT-CTSV đăng thông báo trên website trường, cổng thông tin đào tạo về danh sách sinh viên được cấp học bổng chính sách HUFLIT.",
+          "points": [],
+          "references": [
+            "website trường",
+            "cổng thông tin đào tạo"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "8",
+          "content": "Phòng Kế hoạch - Tài chính (KH-TC) căn cứ vào Quyết định cấp học bổng chính sách HUFLIT đã được phê duyệt để tiến hành thủ tục khấu trừ số tiền học bổng sinh viên được nhận vào học phí học kỳ 2 và học kỳ 3 (nếu có) của năm học đó.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG II HỌC BỔNG HUFLIT",
+      "number": 6,
+      "number_suffix": null,
+      "title": "Điều kiện xét học bổng sinh viên HUFLIT tài năng, nỗ lực",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Sinh viên thuộc diện đủ điều kiện được xét học bổng, đáp ứng các điều kiện sau:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Sinh viên đạt danh hiệu sinh viên xuất sắc, đứng đầu ngành học, khóa học của năm học."
+            },
+            {
+              "letter": "b",
+              "content": "Sinh viên đạt danh hiệu sinh viên xuất sắc, sinh viên giỏi ngành học, khóa học của năm học (xếp từ thứ hai trở đi, số lượng theo phân bổ từng năm học)."
+            },
+            {
+              "letter": "c",
+              "content": "Sinh viên đạt danh hiệu sinh viên giỏi năm học trở lên (có điểm trung bình học tập năm học từ 8,0 trở lên (theo thang điểm 10 đối với khóa 2020 trở về trước) hoặc từ 3,2 trở lên (theo thang điểm 4 đối với khóa 2021 về sau) và có điểm rèn luyện năm học từ 80 điểm trở lên)."
+            },
+            {
+              "letter": "d",
+              "content": "Số lượng tín chỉ tối thiểu sinh viên tích lũy trong các học kỳ chính không thấp hơn số lượng tín chỉ quy định trong Chương trình đào tạo."
+            },
+            {
+              "letter": "e",
+              "content": "Điểm trung bình học tập để xét học bổng, khen thưởng năm học chỉ tính theo kết quả thi kết thúc học phần ở lần thi thứ nhất của mỗi học kỳ."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Sinh viên thuộc diện không đủ điều kiện được xét học bổng:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Sinh viên bị rớt bất kỳ học phần nào trong năm học, bị nợ môn trong năm học."
+            },
+            {
+              "letter": "b",
+              "content": "Sinh viên vi phạm quy chế, quy định, nội quy của Nhà trường trong năm học (bao gồm cả học kỳ 3)."
+            },
+            {
+              "letter": "c",
+              "content": "Sinh viên vượt quá thời gian học tập theo kế hoạch học tập chuẩn toàn khóa (trừ SV học chuyển tiếp mà kéo dài thời gian)."
+            },
+            {
+              "letter": "d",
+              "content": "Sinh viên đang trong thời gian chịu hình thức kỷ luật từ mức khiển trách trở lên."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG II HỌC BỔNG HUFLIT",
+      "number": 7,
+      "number_suffix": null,
+      "title": "Mức học bổng sinh viên HUFLIT tài năng, nỗ lực",
+      "clauses": [
+        {
+          "number": null,
+          "content": "STT | ĐỐI TƯỢNG | MỨC HỌC BỔNG\n1 | Học bổng Sinh viên HUFLIT tài năng | Suất học bổng trị giá tương ứng 60% học phí của năm học.\n2 | Học bổng Sinh viên HUFLIT nỗ lực | Suất học bổng trị giá tương ứng 30% học phí của năm học.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG II HỌC BỔNG HUFLIT",
+      "number": 8,
+      "number_suffix": null,
+      "title": "Quy trình xét, cấp học bổng sinh viên HUFLIT tài năng, nỗ lực",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Sau mỗi học kỳ, các đơn vị có liên quan nếu có xử lý các trường hợp sinh viên vi phạm quy chế, quy định, nội quy nhà trường trong học kỳ (kể cả vi phạm quy chế thi) gửi danh sách, biên bản xử lý sinh viên vi phạm về Phòng CT-CTSV để cập nhật hồ sơ quản lý sinh viên.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Cuối mỗi năm học, các Khoa căn cứ theo tiêu chuẩn trên, tổ chức xem xét và gửi danh sách đề nghị xét học bổng sinh viên HUFLIT tài năng, nỗ lực về Phòng CT-CTSV để tổng hợp và báo cáo Hội đồng khen thưởng và kỷ luật sinh viên trường; sau đó trình Hội đồng trường xem xét và phê duyệt.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Thực hiện như mục 4, 5, 6, 7, 8 Điều 5 của Quy định này.",
+          "points": [],
+          "references": [
+            "mục 4, 5, 6, 7, 8 Điều 5 của Quy định này"
+          ],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG II HỌC BỔNG HUFLIT",
+      "number": 9,
+      "number_suffix": null,
+      "title": "Đối tượng xét học bổng tân sinh viên",
+      "clauses": [
+        {
+          "number": null,
+          "content": "STT | ĐỐI TƯỢNG\n1 | Thủ khoa trường theo phương thức xét tuyển học bạ\n2 | Thủ khoa trường theo phương thức xét tuyển kỳ thi THPT Quốc gia\n3 | Thủ khoa ngành theo phương thức xét tuyển học bạ\n4 | Thủ khoa ngành theo phương thức xét tuyển kỳ thi THPT Quốc gia\n5 | Học sinh giỏi cấp quốc gia (Giải nhất)\n6 | Học sinh giỏi cấp quốc gia (Giải nhì, Giải ba)\n7 | Học sinh giỏi cấp tỉnh/ thành phố (Giải nhất)\n8 | Học sinh giỏi cấp tỉnh/ thành phố (Giải nhì, Giải ba)\n9 | Học sinh có chứng chỉ ngoại ngữ quốc tế đạt: TOEFL ITP 525, TOEFL IBT 68, IELTS 6.5, HSK cấp độ 5, JLPT N3 và TOPIK cấp 3.\n10 | Học bổng doanh nghiệp\n11 | Học bổng kết nối (trường THPT và HUFLIT)",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG II HỌC BỔNG HUFLIT",
+      "number": 10,
+      "number_suffix": null,
+      "title": "Mức học bổng tân sinh viên",
+      "clauses": [
+        {
+          "number": null,
+          "content": "Mức học bổng tân sinh viên tùy theo tình hình tài chính hằng năm của Trường, sẽ được thông báo vào đầu mỗi năm học.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG II HỌC BỔNG HUFLIT",
+      "number": 11,
+      "number_suffix": null,
+      "title": "Xét học bổng Tân sinh viên",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Học sinh là thí sinh trúng tuyển và hoàn tất thủ tục nhập học đầu năm tại Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Kết quả thi Học sinh giỏi cấp tỉnh/thành phố/Quốc gia được tính từ Giải ba trở lên thuộc năm lớp 12 (năm trúng tuyển và nhập học) gồm các môn Ngữ văn, Toán, Vật lý, Hóa học, Sinh học, Tiếng Anh, Lịch sử, Địa lý, Tin học.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Các chứng chỉ ngoại ngữ còn giá trị trong vòng 02 năm tính đến ngày xét học bổng theo Thông báo hằng năm.",
+          "points": [],
+          "references": [
+            "Thông báo hằng năm"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Những trường hợp không trung thực, sử dụng giấy tờ giả mạo để xét sẽ bị thu hồi học bổng và xem xét kỷ luật từ mức đình chỉ học tập có thời hạn đến buộc thôi học.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Điểm số xét Thủ khoa trường, Thủ khoa ngành theo hai phương thức xét tuyển: Học bạ và kỳ thi THPT đều không nhân hệ số, không cộng điểm ưu tiên và được quy đổi điểm ngoại ngữ do có chứng chỉ ngoại ngữ dùng để xét tuyển.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "6",
+          "content": "Trường hợp Tân sinh viên vừa đạt Thủ khoa trường và Thủ khoa ngành thì Tân sinh viên chỉ nhận mức học bổng là Thủ khoa trường và sẽ không xét Thủ khoa ngành cho ngành đó. Đồng thời, Tân sinh viên nhận học bổng Thủ khoa trường hoặc Thủ khoa ngành sẽ không được xét nhận học bổng ở mục 5, 6, 7, 8, 9, 10, 11 ở Điều 9.",
+          "points": [],
+          "references": [
+            "mục 5, 6, 7, 8, 9, 10, 11 ở Điều 9"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "7",
+          "content": "Trường hợp Tân sinh viên đạt học bổng duy trì Thủ khoa trường hoặc Thủ khoa ngành đạt tiêu chuẩn xét học bổng sinh viên HUFLIT tài năng hoặc nỗ lực ở các năm học tiếp theo, sinh viên chỉ nhận mức học bổng cao nhất.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "8",
+          "content": "Nếu Tân sinh viên đạt từ 02 suất học bổng thuộc diện là học sinh giỏi cấp tỉnh/thành phố trở lên hoặc có chứng chỉ ngoại ngữ quốc tế theo quy định thì chỉ được nhận 01 suất cao nhất (đối tượng 5, 6, 7, 8, 9, 10, 11 ở Điều 9). Ngoài ra, Tân sinh viên có thể nhận học bổng chính sách HUFLIT nếu đủ tiêu chuẩn.",
+          "points": [],
+          "references": [
+            "đối tượng 5, 6, 7, 8, 9, 10, 11 ở Điều 9"
+          ],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG II HỌC BỔNG HUFLIT",
+      "number": 12,
+      "number_suffix": null,
+      "title": "Quy trình xét, cấp học bổng tân sinh viên",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Ban hành thông báo cấp học bổng",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Phòng Tuyển sinh: Thông báo cho thí sinh về điều kiện xét học bổng tân sinh viên dựa trên Quy định xét học bổng cho sinh viên hệ chính quy."
+            },
+            {
+              "letter": "b",
+              "content": "Phòng CT-CTSV: Soạn và ban hành Thông báo xét học bổng tân sinh viên vào đầu năm học."
+            }
+          ],
+          "references": [
+            "Quy định xét học bổng cho sinh viên hệ chính quy"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Nộp hồ sơ xét học bổng tân sinh viên Giấy đề nghị cấp học bổng Tân sinh viên (mẫu đơn theo Thông báo hàng năm). Tân sinh viên xét học bổng ở đối tượng nào thì nộp minh chứng kèm theo phù hợp, cụ thể: + Đối tượng Học sinh giỏi các cấp: Nộp bản giấy photo có chứng thực bằng khen, giấy khen hoặc giấy chứng nhận giải thưởng và file scan màu bản gốc rõ nét, đủ số hiệu, ngày tháng, chữ ký và con dấu. + Đối tượng Chứng chỉ ngoại ngữ quốc tế: Nộp bản giấy có xác nhận điểm thi của đơn vị cấp chứng chỉ và file scan màu bản gốc rõ nét, đủ số hiệu, ngày tháng, chữ ký và con dấu.",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Tân sinh viên nộp hồ sơ xét học bổng tại Phòng CT-CTSV."
+            },
+            {
+              "letter": "b",
+              "content": "Thời gian nộp hồ sơ: theo Thông báo xét học bổng tân sinh viên hàng năm."
+            },
+            {
+              "letter": "c",
+              "content": "Hồ sơ xét cấp học bổng chính sách, bao gồm:"
+            }
+          ],
+          "references": [
+            "Thông báo xét học bổng tân sinh viên hàng năm"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Thực hiện như mục 4, 5, 6, 7, 8 Điều 5 của Quy định này.",
+          "points": [],
+          "references": [
+            "Điều 5 của Quy định này"
+          ],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG II HỌC BỔNG HUFLIT",
+      "number": 13,
+      "number_suffix": null,
+      "title": "Quy trình xét, cấp học bổng Thanh Sơn",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Các đơn vị giới thiệu, đề xuất người nhận học bổng, Phòng CT-CTSV xem xét và đề xuất với người đại diện Quỹ học bổng phê duyệt.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Thực hiện như mục 4, 5, 6, 7, 8 Điều 5 của Quy định này.",
+          "points": [],
+          "references": [
+            "Điều 5 của Quy định này"
+          ],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG II HỌC BỔNG HUFLIT",
+      "number": 14,
+      "number_suffix": null,
+      "title": "Mức học bổng, tiêu chuẩn xét, cấp học bổng tài trợ",
+      "clauses": [
+        {
+          "number": null,
+          "content": "Mức học bổng, tiêu chuẩn xét cấp học bổng tài trợ thực hiện theo thỏa ước giữa đơn vị tài trợ với nhà trường hoặc những điều kiện xét, cấp học bổng do tiêu chí của đơn vị tài trợ.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG II HỌC BỔNG HUFLIT",
+      "number": 15,
+      "number_suffix": null,
+      "title": "Quy trình xét, cấp học bổng tài trợ",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Phòng CT-CTSV hoặc các đơn vị có liên quan nhận thông tin từ đơn vị tài trợ; căn cứ vào tiêu chuẩn xét học bổng, số lượng suất học bổng của đơn vị tài trợ, tiến hành phân bổ chỉ tiêu học bổng tài trợ cho các khoa và hướng dẫn các khoa lập hồ sơ xin cấp học bổng tài trợ (nếu có).",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Các khoa tổ chức bình xét, lập hồ sơ gửi về Phòng CT-CTSV hoặc các đơn vị có liên quan tổng hợp, chuyển cho đơn vị tài trợ xem xét cấp học bổng.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Sau khi đơn vị tài trợ xem xét thông qua tiêu chuẩn, số lượng học bổng, các đơn vị có liên quan gửi đề xuất trao học bổng đến Phòng CT-CTSV tham mưu Hiệu trưởng ban hành các Quyết định trao học bổng cho sinh viên.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Sau khi được phê duyệt, Phòng CT-CTSV đăng thông báo trên website trường, cổng thông tin đào tạo về danh sách sinh viên được cấp học bổng của đơn vị tài trợ.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III TỔ CHỨC THỰC HIỆN",
+      "number": 16,
+      "number_suffix": null,
+      "title": "Công tác triển khai thực hiện và phối hợp",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Phòng CT-CTSV",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Tham mưu Hiệu trưởng và ban hành Thông báo xét các loại học bổng hàng năm."
+            },
+            {
+              "letter": "b",
+              "content": "Tiếp nhận hồ sơ xét học bổng từ sinh viên và các khoa."
+            },
+            {
+              "letter": "c",
+              "content": "Lập dự trù kinh phí cấp học bổng cho sinh viên trong năm học."
+            },
+            {
+              "letter": "d",
+              "content": "Tổ chức các buổi họp Hội đồng xét học bổng cấp Trường."
+            },
+            {
+              "letter": "e",
+              "content": "Công bố kết quả xét trao học bổng."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Các Khoa",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Tiếp nhận, kiểm tra hồ sơ, các tiêu chí đề nghị xét học bổng chính sách HUFLIT; sinh viên HUFLIT tài năng, nỗ lực, học bổng tài trợ;"
+            },
+            {
+              "letter": "b",
+              "content": "Thành lập Hội đồng xét học bổng cấp Khoa để Trưởng khoa xem xét hồ sơ đề nghị xét học bổng của sinh viên."
+            },
+            {
+              "letter": "c",
+              "content": "Cung cấp danh sách tổng hợp hồ sơ và đề nghị Thường trực Hội đồng xét học bổng cấp Trường."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Phòng ĐTĐH",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Cung cấp cho Phòng CT-CTSV danh sách điểm xét tuyển theo 02 phương thức: Học bạ và kỳ thi THPT (không nhân hệ số, không điểm ưu tiên, được quy đổi điểm ngoại ngữ do có chứng chỉ ngoại ngữ dùng để xét tuyển)."
+            },
+            {
+              "letter": "b",
+              "content": "Cung cấp cho Phòng CT-CTSV danh sách sinh viên có kết quả học tập, kết quả tốt nghiệp hàng năm đạt từ loại giỏi trở lên."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Phòng KH-TC",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Căn cứ vào Quyết định khen thưởng và trao học bổng đã được phê duyệt để tiến hành thủ tục thanh quyết toán theo quy định."
+            },
+            {
+              "letter": "b",
+              "content": "Cập nhật số liệu và báo cáo cho Lãnh đạo trường về kinh phí cấp học bổng theo từng năm học."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III TỔ CHỨC THỰC HIỆN",
+      "number": 17,
+      "number_suffix": null,
+      "title": "Tổ chức thực hiện",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Quy định này có hiệu lực kể từ ngày ký và được áp dụng bắt đầu từ năm học 2023 – 2024.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": {
+            "scope_text": "Quy định này có hiệu lực kể từ ngày ký và được áp dụng bắt đầu từ năm học 2023 – 2024.",
+            "applies_from": "năm học 2023 – 2024",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": []
+          }
+        },
+        {
+          "number": "2",
+          "content": "Các đơn vị, cá nhân có liên quan chịu trách nhiệm thi hành Quy định này./.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 18,
+      "number_suffix": null,
+      "title": "Phụ lục 1 — Giấy tờ minh chứng hoàn cảnh cá nhân, gia đình khi xét học bổng chính sách HUFLIT (kèm theo Quyết định số 1563/QĐ-ĐNT)",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Đối tượng: Sinh viên là con ruột hoặc con nuôi có giấy tờ hợp pháp hoặc anh/chị/em ruột của cán bộ, giảng viên, chuyên viên, nhân viên cơ hữu của trường (đã ký hợp đồng làm việc chính thức) Hồ sơ cần có: 1. Đơn đề nghị xét học bổng. 2. Bản sao (có chứng thực) giấy khai sinh của sinh viên và của cha/mẹ hoặc anh/chị/em ruột là cán bộ, giảng viên, chuyên viên, nhân viên cơ hữu của trường.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Đối tượng: Sinh viên có anh/chị/em ruột đang cùng học tại trường Hồ sơ cần có: 1. Đơn đề nghị xét học bổng. 2. Bản sao (có chứng thực) giấy khai sinh của sinh viên và của anh/chị/em ruột đang cùng học tại trường.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Đối tượng: Sinh viên khuyết tật mức độ nặng Hồ sơ cần có: 1. Đơn đề nghị xét học bổng. 2. Bản sao (có chứng thực) giấy khai sinh. 3. Bản sao (có chứng thực) giấy xác nhận khuyết tật do UBND cấp xã/phường/thị trấn cấp.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Đối tượng: Sinh viên khuyết tật mức độ nhẹ Hồ sơ cần có: 1. Đơn đề nghị xét học bổng. 2. Bản sao (có chứng thực) giấy khai sinh. 3. Bản sao (có chứng thực) giấy xác nhận khuyết tật do UBND cấp xã/phường/thị trấn cấp.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Đối tượng: Sinh viên mắc bệnh hiểm nghèo Hồ sơ cần có: 1. Đơn đề nghị xét học bổng. 2. Bản sao (có chứng thực) giấy khai sinh. 3. Bản sao (có chứng thực) giấy xác nhận bị bệnh hiểm nghèo có xác nhận của chính quyền địa phương hoặc cơ quan y tế kèm bệnh án mới nhất.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "6",
+          "content": "Đối tượng: Sinh viên mồ côi cha lẫn mẹ Hồ sơ cần có: 1. Đơn đề nghị xét học bổng. 2. Bản sao (có chứng thực) giấy khai sinh. 3. Bản sao (có chứng thực) giấy chứng tử của cha và mẹ hoặc giấy xác nhận người mồ côi cả cha lẫn mẹ của UBND cấp xã/phường/thị trấn.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "7",
+          "content": "Đối tượng: Sinh viên là con thương binh, liệt sĩ đồng thời có hoàn cảnh khó khăn được địa phương (nơi thường trú được ghi trên CCCD) xác nhận hoặc mồ côi cha hoặc mẹ Hồ sơ cần có: 1. Đơn đề nghị xét học bổng. 2. Bản sao (có chứng thực) giấy khai sinh. 3. Bản sao (có chứng thực) giấy tờ chứng minh người có công với cách mạng. 4. Bản sao (có chứng thực) giấy khai tử của cha hoặc mẹ hoặc giấy xác nhận sinh viên có hoàn cảnh khó khăn của chính quyền địa phương nơi cư trú cấp (không quá 06 tháng kể từ ngày ký đến ngày nộp hồ sơ).",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "8",
+          "content": "Đối tượng: Gia đình thuộc hộ nghèo, hộ cận nghèo hoặc có hoàn cảnh đặc biệt khó khăn được địa phương (nơi thường trú được ghi trên CCCD) cấp sổ hoặc mã số, xác nhận, được Khoa xác minh và đề xuất Hồ sơ cần có: 1. Đơn đề nghị xét học bổng. 2. Bản sao giấy khai sinh. 3. Bản sao (có chứng thực) giấy xác nhận hộ nghèo, hộ cận nghèo (cùng năm xét học bổng) do UBND cấp xã/phường/thị trấn cấp, xác nhận.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 19,
+      "number_suffix": null,
+      "title": "Phụ lục 2 — Mức học bổng tân sinh viên áp dụng từ năm học 2023-2024 (kèm theo Quyết định số 1563/QĐ-ĐNT)",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Đối tượng: Thủ khoa trường theo phương thức xét tuyển học bạ Mức học bổng: 50% học phí/năm học và được duy trì có điều kiện",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Phụ lục 2 — Mức học bổng tân sinh viên áp dụng từ năm học 2023-2024: Đối tượng: Thủ khoa trường theo phương thức xét tuyển học bạ Mức học bổng: 50% học phí/năm học và được duy trì có điều kiện",
+            "applies_from": "năm học 2023-2024",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": []
+          }
+        },
+        {
+          "number": "2",
+          "content": "Đối tượng: Thủ khoa trường theo phương thức xét tuyển kỳ thi THPT Quốc gia Mức học bổng: 50% học phí/năm học và được duy trì có điều kiện",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Phụ lục 2 — Mức học bổng tân sinh viên áp dụng từ năm học 2023-2024: Đối tượng: Thủ khoa trường theo phương thức xét tuyển kỳ thi THPT Quốc gia Mức học bổng: 50% học phí/năm học và được duy trì có điều kiện",
+            "applies_from": "năm học 2023-2024",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": []
+          }
+        },
+        {
+          "number": "3",
+          "content": "Đối tượng: Thủ khoa ngành theo phương thức xét tuyển học bạ Mức học bổng: 25% học phí/năm học và được duy trì có điều kiện",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Phụ lục 2 — Mức học bổng tân sinh viên áp dụng từ năm học 2023-2024: Đối tượng: Thủ khoa ngành theo phương thức xét tuyển học bạ Mức học bổng: 25% học phí/năm học và được duy trì có điều kiện",
+            "applies_from": "năm học 2023-2024",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": []
+          }
+        },
+        {
+          "number": "4",
+          "content": "Đối tượng: Thủ khoa ngành theo phương thức xét tuyển kỳ thi THPT Quốc gia Mức học bổng: 25% học phí/năm học và được duy trì có điều kiện",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Phụ lục 2 — Mức học bổng tân sinh viên áp dụng từ năm học 2023-2024: Đối tượng: Thủ khoa ngành theo phương thức xét tuyển kỳ thi THPT Quốc gia Mức học bổng: 25% học phí/năm học và được duy trì có điều kiện",
+            "applies_from": "năm học 2023-2024",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": []
+          }
+        },
+        {
+          "number": "5",
+          "content": "Đối tượng: Học sinh giỏi cấp quốc gia (Giải nhất) Mức học bổng: 15.000.000 đồng",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Phụ lục 2 — Mức học bổng tân sinh viên áp dụng từ năm học 2023-2024: Đối tượng: Học sinh giỏi cấp quốc gia (Giải nhất) Mức học bổng: 15.000.000 đồng",
+            "applies_from": "năm học 2023-2024",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": []
+          }
+        },
+        {
+          "number": "6",
+          "content": "Đối tượng: Học sinh giỏi cấp quốc gia (Giải nhì, Giải ba) Mức học bổng: 10.000.000 đồng",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Phụ lục 2 — Mức học bổng tân sinh viên áp dụng từ năm học 2023-2024: Đối tượng: Học sinh giỏi cấp quốc gia (Giải nhì, Giải ba) Mức học bổng: 10.000.000 đồng",
+            "applies_from": "năm học 2023-2024",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": []
+          }
+        },
+        {
+          "number": "7",
+          "content": "Đối tượng: Học sinh giỏi cấp tỉnh/thành phố (Giải nhất) Mức học bổng: 10.000.000 đồng",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Phụ lục 2 — Mức học bổng tân sinh viên áp dụng từ năm học 2023-2024: Đối tượng: Học sinh giỏi cấp tỉnh/thành phố (Giải nhất) Mức học bổng: 10.000.000 đồng",
+            "applies_from": "năm học 2023-2024",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": []
+          }
+        },
+        {
+          "number": "8",
+          "content": "Đối tượng: Học sinh giỏi cấp tỉnh/thành phố (Giải nhì, Giải ba) Mức học bổng: 5.000.000 đồng",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Phụ lục 2 — Mức học bổng tân sinh viên áp dụng từ năm học 2023-2024: Đối tượng: Học sinh giỏi cấp tỉnh/thành phố (Giải nhì, Giải ba) Mức học bổng: 5.000.000 đồng",
+            "applies_from": "năm học 2023-2024",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": []
+          }
+        },
+        {
+          "number": "9",
+          "content": "Đối tượng: Học sinh có chứng chỉ ngoại ngữ quốc tế đạt: TOEFL ITP 525, TOEFL iBT 68, IELTS 6.5, HSK cấp độ 5, JLPT N3 và TOPIK cấp 3 Mức học bổng: 3.000.000 đồng",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Phụ lục 2 — Mức học bổng tân sinh viên áp dụng từ năm học 2023-2024: Đối tượng: Học sinh có chứng chỉ ngoại ngữ quốc tế đạt: TOEFL ITP 525, TOEFL iBT 68, IELTS 6.5, HSK cấp độ 5, JLPT N3 và TOPIK cấp 3 Mức học bổng: 3.000.000 đồng",
+            "applies_from": "năm học 2023-2024",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": []
+          }
+        },
+        {
+          "number": "10",
+          "content": "Đối tượng: Học bổng doanh nghiệp Mức học bổng: 5.000.000 đồng",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Phụ lục 2 — Mức học bổng tân sinh viên áp dụng từ năm học 2023-2024: Đối tượng: Học bổng doanh nghiệp Mức học bổng: 5.000.000 đồng",
+            "applies_from": "năm học 2023-2024",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": []
+          }
+        },
+        {
+          "number": "11",
+          "content": "Đối tượng: Học bổng kết nối (trường THPT và HUFLIT) Mức học bổng: 5.000.000 đồng",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Phụ lục 2 — Mức học bổng tân sinh viên áp dụng từ năm học 2023-2024: Đối tượng: Học bổng kết nối (trường THPT và HUFLIT) Mức học bổng: 5.000.000 đồng",
+            "applies_from": "năm học 2023-2024",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": []
+          }
+        }
+      ]
+    }
+  ]
+}

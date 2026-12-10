@@ -1,0 +1,868 @@
+{
+  "doc_id": "742-QD-DNT_thuc-tap-cuoi-khoa_2025",
+  "source_file": "742-QD-DNT_thuc-tap-cuoi-khoa_2025.pdf",
+  "page_count": 10,
+  "pages_with_error": [],
+  "document": {
+    "document_number": "742/QĐ-ĐNT",
+    "issued_date": "2025-06-26",
+    "title": "Ban hành Quy định về việc tổ chức cho sinh viên thực tập cuối khóa",
+    "issuing_body": "HIỆU TRƯỞNG TRƯỜNG ĐẠI HỌC NGOẠI NGỮ - TIN HỌC THÀNH PHỐ HỒ CHÍ MINH",
+    "legal_basis": [
+      {
+        "document_number": "616/TTg",
+        "date": "26/10/1994",
+        "content": "về việc cho phép thành lập Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh (TP.HCM)"
+      },
+      {
+        "document_number": "99/2019/NĐ-CP",
+        "date": "30/12/2019",
+        "content": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học"
+      },
+      {
+        "document_number": "08/2021/TT-BGDĐT",
+        "date": "18/3/2021",
+        "content": "về việc ban hành Quy chế đào tạo trình độ đại học"
+      },
+      {
+        "document_number": "01/QĐ-HĐT",
+        "date": "05/01/2021",
+        "content": "về Quy chế tổ chức và hoạt động của Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "chapter": null,
+      "number": 1,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Ban hành kèm theo Quyết định này Quy định về việc tổ chức cho sinh viên thực tập cuối khóa áp dụng tại Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 2,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Quyết định này có hiệu lực kể từ ngày ký.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 3,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Trưởng các đơn vị và các cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương I QUY ĐỊNH CHUNG",
+      "number": 1,
+      "number_suffix": null,
+      "title": "Phạm vi và đối tượng áp dụng",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Văn bản này quy định về tổ chức, quản lý học phần thực tập; điều kiện, thời gian đăng ký thực tập và nhiệm vụ sinh viên trong quá trình thực tập; quy định về giảng viên hướng dẫn thực tập; báo cáo thực tập và đánh giá báo cáo thực tập.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Quy định này áp dụng đối sinh viên và cá nhân, đơn vị thuộc Trường liên quan đến việc tổ chức, quản lý thực tập.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương I QUY ĐỊNH CHUNG",
+      "number": 2,
+      "number_suffix": null,
+      "title": "Giải thích từ ngữ",
+      "clauses": [
+        {
+          "number": null,
+          "content": "Trong quy định này các từ ngữ sau đây được hiểu như sau:",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "1",
+          "content": "Thực tập là việc sinh viên thực hiện một số công việc tại các đơn vị thực tập nhằm ứng dụng các kiến thức đã học ở Trường, học hỏi kinh nghiệm từ thực tiễn và tìm kiếm kiến thức mới ngoài xã hội.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Học phần thực tập là học phần bắt buộc đối với sinh viên đủ điều kiện đăng ký thực tập theo quy định này và chương trình đào tạo của mỗi ngành.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Đơn vị thực tập là các doanh nghiệp, các cơ quan, tổ chức trong nước và nước ngoài có nhu cầu tuyển sinh viên thực tập.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Giảng viên hướng dẫn thực tập là giảng viên đạt chuẩn giảng dạy được khoa quản lý phân công hướng dẫn sinh viên thực hiện tất cả các công việc trong quá trình thực tập, từ lúc được phân công thực tập đến lúc kết thúc thực tập.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Đăng ký thực tập là việc sinh viên đăng ký học phần thực tập trên hệ thống trực tuyến theo thông báo của Nhà trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "6",
+          "content": "Người hướng dẫn thực tập tại đơn vị là người được đơn vị thực tập phân công hướng dẫn cho sinh viên thực tập thực hiện các công việc tại đơn vị.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "7",
+          "content": "Nhật ký thực tập là bảng ghi lại những công việc hàng tuần được đơn vị thực tập phân công thực hiện, do sinh viên thực tập ghi để làm cơ sở viết báo cáo thực tập.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "8",
+          "content": "Đề tài hoặc chủ đề thực tập được hiểu là một nội dung mà sinh viên đã được học hoặc đã được giới thiệu trong thời gian học tập tại Trường do giảng viên hướng dẫn giao cho sinh viên thực tập tìm hiểu trong thực tiễn, sau đó báo cáo kết quả để giảng viên hướng dẫn đánh giá, cho điểm.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "9",
+          "content": "Báo cáo thực tập là bài báo cáo về các công việc đã làm tại đơn vị thực tập và nội dung đề tài hoặc chủ đề mà giảng viên hướng dẫn giao, trong đó phải có nhận xét, đánh giá, đối chiếu giữa công việc đã thực hiện với lý thuyết tích lũy được trong quá trình học tập tại Trường và bài học kinh nghiệm rút ra trong quá trình thực tập.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "10",
+          "content": "Nhận xét, đánh giá của đơn vị thực tập là việc đơn vị thực tập nêu nhận xét, đánh giá và chấm điểm (có đóng dấu của đơn vị) về mức độ hoàn thành công việc, về kỹ năng và trách nhiệm của sinh viên trong thời gian thực tập.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương I QUY ĐỊNH CHUNG",
+      "number": 3,
+      "number_suffix": null,
+      "title": "Một số nguyên tắc trong tổ chức, quản lý học phần thực tập",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Chương trình đào tạo của mỗi ngành bắt buộc phải có học phần thực tập với khối kiến thức và kinh nghiệm thực tiễn tương đương từ 3 đến 5 tín chỉ.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Khoa sắp xếp, bố trí thời gian cho sinh viên thực tập và đăng ký học các học phần khác phải đảm bảo dành ít nhất 50% thời gian trong tuần để sinh viên thực tập trong một học kỳ.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Khoa có trách nhiệm liên hệ và giới thiệu đơn vị thực tập cho những sinh viên không tự tìm được đơn vị thực tập.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Việc đánh giá, chấm điểm báo cáo thực tập phải khách quan, trung thực và công bằng. Nghiêm cấm các trường hợp giảng viên nhận tiền, quà hoặc các lợi ích vật chất khác để nương nhẹ hoặc gây khó khăn hoặc nâng điểm, hạ điểm đối với sinh viên khi thực tập.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Bài báo cáo thực tập phải trung thực, phản ánh đúng thực tế những công việc mà sinh viên đã thực hiện tại đơn vị thực tập. Mọi trường hợp sao chép báo cáo thực tập của người khác hoặc sao chép trên mạng Internet thì học phần thực tập sẽ được đánh giá không đạt (điểm F).",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "6",
+          "content": "Những công việc sinh viên thực hiện tại đơn vị thực tập đảm bảo có liên quan đến kiến thức của ít nhất một học phần thuộc ngành học.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "7",
+          "content": "Trong quá trình thực tập, sinh viên phải chấp hành đúng nội quy của đơn vị thực tập và luôn đề cao các giá trị cốt lõi, giá trị văn hóa của HUFLIT.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương II TỔ CHỨC CHO SINH VIÊN THỰC TẬP VÀ NHIỆM VỤ CỦA SINH VIÊN, GIẢNG VIÊN HƯỚNG DẪN TRONG THỜI GIAN THỰC TẬP",
+      "number": 4,
+      "number_suffix": null,
+      "title": "Điều kiện đăng ký thực tập và thủ tục đăng ký thực tập",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Điều kiện đăng ký thực tập",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Sinh viên đã tích lũy từ 70% số tín chỉ của chương trình đào tạo."
+            },
+            {
+              "letter": "b",
+              "content": "Phải sắp xếp thời gian hợp lý trong giờ hành chính để đi thực tập phù hợp với yêu cầu của đơn vị thực tập."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Thủ tục đăng ký thực tập và giới thiệu đến đơn vị thực tập",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Thông báo đăng ký thực tập\n- Phòng Đào tạo Đại học thông báo cho sinh viên đăng ký học phần thực tập trên hệ thống phần mềm cùng thời gian với đăng ký học phần của học kỳ. Chỉ những sinh viên đã tích lũy đủ số tín chỉ theo quy định tại điểm a khoản 1 Điều này mới đăng ký được trên hệ thống.\n- Sau khi kết thúc thời gian đăng ký học phần 7 ngày, Phòng Đào tạo Đại học gửi danh sách sinh viên đăng ký thực tập cho các khoa hoặc khoa tự lọc danh sách trên hệ thống phần mềm để phân công giảng viên hướng dẫn.\n- Khoa có trách nhiệm phân công giảng viên hướng dẫn cho từng sinh viên theo quy định tại khoản 1 Điều 9, sau đó thông báo cho sinh viên để thực hiện các thủ tục, hồ sơ đăng ký thực tập tại văn phòng khoa.\n- Trường hợp sinh viên có đề nghị giới thiệu đơn vị thực tập thì khoa hoặc giảng viên hướng dẫn có trách nhiệm liên hệ và giới thiệu cho sinh viên không trễ hơn 01 tuần khi bắt đầu học kỳ thực tập."
+            },
+            {
+              "letter": "b",
+              "content": "Giới thiệu đến đơn vị thực tập\n- Khoa có trách nhiệm in giấy giới thiệu thực tập trang trọng, lịch sự do trưởng khoa ký thừa lệnh Hiệu trưởng gửi đến đơn vị thực tập thông qua sinh viên trong buổi đầu tiên đến đơn vị thực tập.\n- Nội dung giấy giới thiệu thực tập do khoa tự biên soạn tham khảo theo mẫu đính kèm."
+            }
+          ],
+          "references": [
+            "điểm a khoản 1 Điều này",
+            "khoản 1 Điều 9"
+          ],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương II TỔ CHỨC CHO SINH VIÊN THỰC TẬP VÀ NHIỆM VỤ CỦA SINH VIÊN, GIẢNG VIÊN HƯỚNG DẪN TRONG THỜI GIAN THỰC TẬP",
+      "number": 5,
+      "number_suffix": null,
+      "title": "Đơn vị thực tập",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Đơn vị thực tập theo quy định tại khoản 3 Điều 2 phải có tư cách pháp nhân.",
+          "points": [],
+          "references": [
+            "khoản 3 Điều 2"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Sinh viên có thể đăng ký một hoặc hai đơn vị thực tập tùy vào nội dung đề tài hoặc chủ đề mà giảng viên hướng dẫn giao thực hiện.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Sinh viên chỉ được đăng ký thay đổi đơn vị thực tập trong tuần đầu của thời gian thực tập trừ các trường hợp khách quan đặc biệt do giảng viên hướng dẫn quyết định trên nguyên tắc đảm bảo thời gian thực tập cho sinh viên theo quy định tại khoản 2 Điều 6.",
+          "points": [],
+          "references": [
+            "khoản 2 Điều 6"
+          ],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương II TỔ CHỨC CHO SINH VIÊN THỰC TẬP VÀ NHIỆM VỤ CỦA SINH VIÊN, GIẢNG VIÊN HƯỚNG DẪN TRONG THỜI GIAN THỰC TẬP",
+      "number": 6,
+      "number_suffix": null,
+      "title": "Thời gian thực tập",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Thời gian thực tập tương ứng với thời gian của một học kỳ.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Thời gian tối thiểu để sinh viên thực tập tại một hoặc hai đơn vị là 9 tuần, bao gồm cả thời gian viết báo cáo thực tập.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương II TỔ CHỨC CHO SINH VIÊN THỰC TẬP VÀ NHIỆM VỤ CỦA SINH VIÊN, GIẢNG VIÊN HƯỚNG DẪN TRONG THỜI GIAN THỰC TẬP",
+      "number": 7,
+      "number_suffix": null,
+      "title": "Nhiệm vụ của sinh viên trong thời gian thực tập",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Ngoài những công việc được đơn vị thực tập phân công, sinh viên phải thực hiện các nhiệm vụ sau đây:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Học hỏi những kinh nghiệm về việc lập kế hoạch, tổ chức thực hiện công việc;"
+            },
+            {
+              "letter": "b",
+              "content": "Học hỏi những kiến thức mới từ thực tiễn bổ trợ chuyên ngành học;"
+            },
+            {
+              "letter": "c",
+              "content": "Học hỏi các kỹ năng trong ứng xử, điều hành công việc;"
+            },
+            {
+              "letter": "d",
+              "content": "Học hỏi, nâng cao tinh thần trách nhiệm trong công việc;"
+            },
+            {
+              "letter": "e",
+              "content": "Báo cáo hàng tháng cho giảng viên hướng dẫn những đầu việc đã thực hiện tại đơn vị thực tập và có nhận xét, đánh giá chung về kết quả thực hiện."
+            },
+            {
+              "letter": "f",
+              "content": "Nghiên cứu thêm tình huống, tài liệu liên quan đến lĩnh vực được phân công thực tập hoặc đề tài, chủ đề mà giảng viên hướng dẫn giao thực hiện."
+            },
+            {
+              "letter": "g",
+              "content": "Viết nhật ký thực tập và viết báo cáo thực tập."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Mẫu biểu nhật ký thực tập và hình thức, bố cục, cách trình bày báo cáo thực tập thực hiện theo hướng dẫn của khoa.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương II TỔ CHỨC CHO SINH VIÊN THỰC TẬP VÀ NHIỆM VỤ CỦA SINH VIÊN, GIẢNG VIÊN HƯỚNG DẪN TRONG THỜI GIAN THỰC TẬP",
+      "number": 8,
+      "number_suffix": null,
+      "title": "Quyền lợi và trách nhiệm của giảng viên hướng dẫn",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Quyền lợi\nĐược hưởng thù lao hoặc được tính số tiết nghĩa vụ hướng dẫn thực tập và thù lao chấm báo cáo thực tập theo quy định của nhà trường. Trường hợp khoa trích từ các khoản này để làm chi phí giao tiếp với các đơn vị thực tập thì phải trao đổi, nhất trí với giảng viên hướng dẫn.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Trách nhiệm",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Hỗ trợ sinh viên tìm kiếm đơn vị thực tập;"
+            },
+            {
+              "letter": "b",
+              "content": "Hướng dẫn sinh viên về tác phong, văn hóa ứng xử theo chuẩn mực HUFLIT khi thực tập tại đơn vị;"
+            },
+            {
+              "letter": "c",
+              "content": "Giao đề tài hoặc chủ đề phù hợp với đơn vị thực tập để sinh viên tìm hiểu, nghiên cứu và viết báo cáo."
+            },
+            {
+              "letter": "d",
+              "content": "Xem xét, góp ý và đánh giá từng báo cáo hàng tháng của sinh viên."
+            },
+            {
+              "letter": "e",
+              "content": "Trả lời những thắc mắc của sinh viên trong quá trình thực tập;"
+            },
+            {
+              "letter": "f",
+              "content": "Trao đổi với người hướng dẫn thực tập ở đơn vị thực tập trong những trường hợp cần thiết để giúp sinh viên thực hiện tốt các nhiệm vụ được phân công."
+            },
+            {
+              "letter": "g",
+              "content": "Chấm bài báo cáo thực tập của sinh viên mình được phân công hướng dẫn."
+            },
+            {
+              "letter": "h",
+              "content": "Viết thư (email) cảm ơn đảm bảo trân trọng và chân thành gửi đến đơn vị thực tập cùng người hướng dẫn khi sinh viên kết thúc thực tập."
+            },
+            {
+              "letter": "i",
+              "content": "Báo cáo cho khoa danh sách đề tài hoặc chủ đề đã giao cho sinh viên thực hiện trong thời gian thực tập chậm nhất là tuần thứ ba của học kỳ."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương II TỔ CHỨC CHO SINH VIÊN THỰC TẬP VÀ NHIỆM VỤ CỦA SINH VIÊN, GIẢNG VIÊN HƯỚNG DẪN TRONG THỜI GIAN THỰC TẬP",
+      "number": 9,
+      "number_suffix": null,
+      "title": "Phân công giảng viên hướng dẫn",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Trưởng khoa trao đổi và thống nhất với trưởng bộ môn việc phân công giảng viên hướng dẫn cho từng sinh viên đăng ký thực tập, đảm bảo mỗi giảng viên, kể cả giảng viên thỉnh giảng hướng dẫn không quá 25 sinh viên.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Khoa gửi danh sách giảng viên hướng dẫn và danh sách sinh viên thực tập của mỗi giảng viên cho Phòng Đào tạo Đại học chậm nhất là vào tuần đầu tiên của học kỳ thực tập.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Phòng Đào tạo Đại học có trách nhiệm tạo lớp thực tập cho từng giảng viên hướng dẫn trên hệ thống phần mềm chậm nhất là trong tuần thứ hai của học kỳ, đồng thời tạo lớp trên HILMS để giảng viên trao đổi, hướng dẫn sinh viên trong suốt thời gian thực tập.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III BÁO CÁO THỰC TẬP, ĐÁNH GIÁ BÁO CÁO THỰC TẬP VÀ LƯU TRỮ",
+      "number": 10,
+      "number_suffix": null,
+      "title": "Hình thức, bố cục và nội dung báo cáo thực tập",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Báo cáo thực tập gồm có trang bìa, trang nhận xét đánh giá và cho điểm của đơn vị thực tập; trang nhận xét, đánh giá và chấm điểm của giảng viên hướng dẫn; và nội dung báo cáo. Hình thức của các trang này do khoa hướng dẫn kèm theo mẫu biểu đảm bảo sinh viên biết trước khi đi thực tập.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III BÁO CÁO THỰC TẬP, ĐÁNH GIÁ BÁO CÁO THỰC TẬP VÀ LƯU TRỮ",
+      "number": 11,
+      "number_suffix": null,
+      "title": "Thông báo và nộp hồ sơ thực tập",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Trước khi kết thúc thời gian thực tập 10 ngày, khoa phải thông báo thời hạn nộp hồ sơ thực tập cho sinh viên biết. Thời hạn nộp không được trễ quá 1 tuần làm việc tính từ ngày kết thúc học kỳ theo kế hoạch năm học của Nhà trường (nộp trong tuần dự trữ).",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Hồ sơ thực tập gồm báo cáo thực tập và nhật ký thực tập được đóng thành quyển, trong đó báo cáo thực tập phải có ý kiến của người hướng dẫn thực tập tại đơn vị thực tập, có xác nhận (đóng dấu) của đơn vị thực tập. Trường hợp sinh viên thực tập ở hai đơn vị thì phải có nhận xét, đóng dấu của hai đơn vị ở hai trang khác nhau.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Sinh viên nộp 01 quyển hồ sơ thực tập tại văn phòng khoa. Trường hợp nộp hồ sơ thực tập trễ sẽ bị trừ điểm theo quy định tại khoản 2 Điều 14.",
+          "points": [],
+          "references": [
+            "khoản 2 Điều 14"
+          ],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III BÁO CÁO THỰC TẬP, ĐÁNH GIÁ BÁO CÁO THỰC TẬP VÀ LƯU TRỮ",
+      "number": 12,
+      "number_suffix": null,
+      "title": "Đánh giá, cho điểm của người hướng dẫn tại đơn vị thực tập",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Người hướng dẫn thực tập đánh giá và cho điểm theo thang điểm 10 trước khi sinh viên kết thúc thực tập, gồm các nội dung sau:\n\nStt | Nội dung cho điểm | Điểm chấm của người hướng dẫn thực tập | Tỷ trọng để tính điểm bình quân\n1 | Mức độ hoàn thành công việc được phân công trong thời gian thực tập | ........../10 | 40%\n2 | Kỹ năng cần thiết để thực hiện công việc | ........../10 | 30%\n3 | Tinh thần trách nhiệm đối với công việc | ........../10 | 30%\n\nĐiểm bình quân (điểm bình quân làm tròn 01 chữ số thập phân) = [(1) x 40% + (2) x 30%+ (3) x 30%] /100%",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Trường hợp sinh viên thực tập ở hai đơn vị khác nhau thì người hướng dẫn ở mỗi đơn vị cũng phải đánh giá và cho điểm như khoản 1 Điều này. Điểm chấm của đơn vị thực tập là điểm chấm bình quân của hai đơn vị.",
+          "points": [],
+          "references": [
+            "khoản 1 Điều này"
+          ],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III BÁO CÁO THỰC TẬP, ĐÁNH GIÁ BÁO CÁO THỰC TẬP VÀ LƯU TRỮ",
+      "number": 13,
+      "number_suffix": null,
+      "title": "Đánh giá, chấm điểm báo cáo thực tập của giảng viên hướng dẫn",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Điểm của bài báo cáo thực tập được đánh giá theo thang điểm 10 do giảng viên hướng dẫn đánh giá, chấm điểm, bao gồm:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Về hình thức: không quá 2 điểm, gồm:\n- Trình bày: không quá 0,5 điểm\n- Nhật ký thực tập: 1,5 điểm nếu ghi chép đủ từ 9 tuần thực tập trở lên. Nếu sinh viên ghi chép thiếu sẽ bị trừ điểm tương ứng từ 0,25 đến 01 điểm."
+            },
+            {
+              "letter": "b",
+              "content": "Về nội dung: Không quá 8 điểm, gồm:\n- Phần 1: không quá 1 điểm\n- Phần 2: không quá 5 điểm\n- Phần 3: không quá 2 điểm"
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Thời hạn hoàn thành chấm điểm báo cáo thực tập, tổng hợp điểm học phần thực tập và gửi bảng điểm cho khoa là 15 ngày kể từ ngày nhận báo cáo tại khoa.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III BÁO CÁO THỰC TẬP, ĐÁNH GIÁ BÁO CÁO THỰC TẬP VÀ LƯU TRỮ",
+      "number": 14,
+      "number_suffix": null,
+      "title": "Cơ cấu điểm của học phần thực tập",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Điểm của học phần thực tập được đánh giá theo thang điểm 10 gồm hai điểm thành phần theo quy định sau đây:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Điểm do người hướng dẫn ở đơn vị thực tập chấm có tỷ trọng 20%."
+            },
+            {
+              "letter": "b",
+              "content": "Điểm do giảng viên hướng dẫn chấm có tỷ trọng 80%."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Trường hợp sinh viên nộp báo cáo thực tập trễ hạn thì bị trừ điểm, cứ trễ 1 tuần làm việc thì bị trừ 10% điểm nhưng tối đa không trễ quá 3 tuần. Mọi trường hợp trễ quá 3 tuần đều được đánh giá không đạt.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Trường hợp có điểm lẻ thì được làm tròn đến 0,5 điểm.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Các trường hợp điểm học phần thực tập được đánh giá không đạt, sinh viên phải thực tập lại ở học kỳ sau.",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Điểm học phần dưới 4 theo thang điểm 10."
+            },
+            {
+              "letter": "b",
+              "content": "Thời gian thực tập dưới 9 tuần."
+            },
+            {
+              "letter": "d",
+              "content": "Bài báo cáo thực tập sao chép của người khác hoặc sao chép trên mạng Internet."
+            },
+            {
+              "letter": "e",
+              "content": "Nộp báo cáo thực tập trễ hạn quá 3 tuần theo thông báo của khoa."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III BÁO CÁO THỰC TẬP, ĐÁNH GIÁ BÁO CÁO THỰC TẬP VÀ LƯU TRỮ",
+      "number": 15,
+      "number_suffix": null,
+      "title": "Thời hạn gửi bảng điểm học phần thực tập",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Thời hạn để các khoa hoàn thành việc lập và gửi danh sách điểm học phần thực tập cho Phòng Đào tạo Đại học là 30 ngày kể từ ngày kết thúc học kỳ (không tính tuần dự trữ).",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Mẫu danh sách điểm học phần thực tập thực hiện theo hướng dẫn của Phòng Đào tạo Đại học.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Trường hợp Nhà trường áp dụng chính sách nhập điểm trực tuyến trên hệ thống thì khoa và giảng viên áp dụng theo quy định mới.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III BÁO CÁO THỰC TẬP, ĐÁNH GIÁ BÁO CÁO THỰC TẬP VÀ LƯU TRỮ",
+      "number": 16,
+      "number_suffix": null,
+      "title": "Lưu trữ báo cáo thực tập",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Báo cáo thực tập được lưu trữ đến thời hạn 03 năm sau tốt nghiệp. Sau thời hạn này khoa thực hiện các thủ tục bàn giao cho Nhà trường để tiêu hủy theo quy định.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Điểm học phần báo cáo thực tập trên hệ thống phần mềm được lưu trữ không thời hạn.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương IV ĐIỀU KHOẢN THI HÀNH",
+      "number": 17,
+      "number_suffix": null,
+      "title": "Triển khai thực hiện",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Phòng Đào tạo Đại học có trách nhiệm triển khai quy định này đến các khoa để thực hiện; khai báo điều kiện về tín chỉ tích lũy để sinh viên đăng ký thực tập trên hệ thống.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Các khoa có trách nhiệm triển khai và thông báo cho sinh viên biết những điều cần thiết trong quy định này để sinh viên thực hiện; hướng dẫn về hình thức báo cáo",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Giảng viên có trách nhiệm nghiên cứu và thực hiện đúng theo quy định này khi hướng dẫn và chấm điểm báo cáo thực tập, đồng thời hướng dẫn cho người ở đơn vị thực tập chấm điểm theo quy định tại Điều 12 Quy định này.",
+          "points": [],
+          "references": [
+            "Điều 12 Quy định này"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Phòng Thanh tra - Pháp chế, hàng năm có trách nhiệm tổ chức kiểm tra việc phân công hướng dẫn thực tập, chấm điểm báo cáo thực tập và điểm học phần thực tập. Trong quá trình kiểm tra nếu phát hiện vi phạm, có quyền đề xuất Nhà trường xử lý kỷ luật theo quy định nội quy lao động.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 18,
+      "number_suffix": null,
+      "title": "Hiệu lực áp dụng và điều khoản chuyển tiếp",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Quy định này áp dụng từ Học kỳ 1 năm học 2025-2026 và thay thế các quy định liên quan đến thực tập ở các khoa trái với quy định này.",
+          "points": [],
+          "references": [],
+          "supersedes": [
+            {
+              "action": "replaces",
+              "target_document_number": "",
+              "target_date": null,
+              "target_scope": "các quy định liên quan đến thực tập ở các khoa trái với quy định này"
+            }
+          ],
+          "applicability": {
+            "scope_text": "Quy định này áp dụng từ Học kỳ 1 năm học 2025-2026 và thay thế các quy định liên quan đến thực tập ở các khoa trái với quy định này.",
+            "applies_from": "Học kỳ 1 năm học 2025-2026",
+            "applies_until": null,
+            "applies_from_year": 2025,
+            "applies_until_year": null,
+            "majors": []
+          }
+        },
+        {
+          "number": "2",
+          "content": "Những sinh viên đã thực tập trước ngày quy định này có hiệu lực mà điểm học phần chưa đạt thì thực tập lại theo quy định này.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": {
+            "scope_text": "Những sinh viên đã thực tập trước ngày quy định này có hiệu lực mà điểm học phần chưa đạt thì thực tập lại theo quy định này.",
+            "applies_from": null,
+            "applies_until": "trước ngày quy định này có hiệu lực",
+            "applies_from_year": null,
+            "applies_until_year": null,
+            "majors": []
+          }
+        },
+        {
+          "number": "3",
+          "content": "Những chương trình đào tạo không có học phần thực tập, khoa có trách nhiệm điều chỉnh và áp dụng theo quy định này đối với các khóa mới từ Học kỳ 1 năm học 2025-2026.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": {
+            "scope_text": "Những chương trình đào tạo không có học phần thực tập, khoa có trách nhiệm điều chỉnh và áp dụng theo quy định này đối với các khóa mới từ Học kỳ 1 năm học 2025-2026.",
+            "applies_from": "các khóa mới từ Học kỳ 1 năm học 2025-2026",
+            "applies_until": null,
+            "applies_from_year": 2025,
+            "applies_until_year": null,
+            "majors": []
+          }
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 19,
+      "number_suffix": null,
+      "title": "Điều khoản sửa đổi, bổ sung",
+      "clauses": [
+        {
+          "number": null,
+          "content": "Trong quá trình thực hiện, nếu phát hiện những vấn đề chưa hợp lý, các đơn vị báo cáo với Phòng Đào tạo Đại học để nghiên cứu và đề nghị Hiệu trưởng xem xét, điều chỉnh cho phù hợp với các quy định pháp luật và tình hình thực tế của Trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    }
+  ]
+}

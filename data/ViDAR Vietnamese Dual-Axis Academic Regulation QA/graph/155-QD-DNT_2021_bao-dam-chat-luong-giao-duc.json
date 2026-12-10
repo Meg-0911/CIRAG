@@ -1,0 +1,818 @@
+{
+  "doc_id": "155-QD-DNT_2021_bao-dam-chat-luong-giao-duc",
+  "source_file": "155-QD-DNT_2021_bao-dam-chat-luong-giao-duc.pdf",
+  "page_count": 14,
+  "pages_with_error": [],
+  "document": {
+    "document_number": "155/QĐ-ĐNT",
+    "issued_date": "2021-03-18",
+    "title": "Về việc ban hành Quy định về hoạt động bảo đảm chất lượng giáo dục của Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh",
+    "issuing_body": "HIỆU TRƯỞNG TRƯỜNG ĐẠI HỌC NGOẠI NGỮ - TIN HỌC THÀNH PHỐ HỒ CHÍ MINH",
+    "legal_basis": [
+      {
+        "document_number": "616/QĐ-TTg",
+        "date": "1994-10-26",
+        "content": "về việc thành lập Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh"
+      },
+      {
+        "document_number": "1757/QĐ-TTg",
+        "date": "2015-10-15",
+        "content": "về việc chuyển đổi loại hình của Trường Đại học ngoại ngữ - Tin học Thành phố Hồ Chí Minh"
+      },
+      {
+        "document_number": "01/QĐ-HĐT",
+        "date": "2021-01-05",
+        "content": "về việc ban hành Quy chế tổ chức và hoạt động của Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "chapter": null,
+      "number": 1,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Ban hành kèm theo Quyết định này Quy định về hoạt động bảo đảm chất lượng giáo dục của Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 2,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Quyết định này có hiệu lực kể từ ngày ký.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 3,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Các đơn vị trực thuộc Trường và các cá nhân có liên quan có trách nhiệm thi hành Quyết định này.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG I\nQUY ĐỊNH CHUNG",
+      "number": 1,
+      "number_suffix": null,
+      "title": "Phạm vi và đối tượng áp dụng",
+      "clauses": [
+        {
+          "number": null,
+          "content": "Văn bản này quy định tổ chức, hoạt động bảo đảm chất lượng giáo dục và đào tạo (BDCL) của Trường Đại học Ngoại ngữ - Tin học (HUFLIT) gồm: Cơ cấu tổ chức, chức năng, nhiệm vụ, quyền hạn của đơn vị đầu mối thực hiện hoạt động BDCL; đánh giá chất lượng và kiểm định chất lượng; xây dựng cơ sở dữ liệu BDCL; điều kiện thực hiện hoạt động BDCL.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": null,
+          "content": "Văn bản này áp dụng đối với các đơn vị trực thuộc Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG I\nQUY ĐỊNH CHUNG",
+      "number": 2,
+      "number_suffix": null,
+      "title": "Giải thích từ ngữ",
+      "clauses": [
+        {
+          "number": null,
+          "content": "Trong văn bản này, một số từ ngữ dưới đây được hiểu như sau:",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "1",
+          "content": "Chất lượng giáo dục: Là sự đáp ứng mục tiêu đề ra của cơ sở giáo dục (CSGD); đáp ứng các yêu cầu của Luật giáo dục, Luật sửa đổi, bổ sung một số điều của Luật giáo dục và Luật giáo dục đại học; phù hợp với nhu cầu sử dụng nhân lực cho sự phát triển kinh tế - xã hội của địa phương và cả nước.",
+          "points": [],
+          "references": [
+            "Luật giáo dục",
+            "Luật sửa đổi, bổ sung một số điều của Luật giáo dục",
+            "Luật giáo dục đại học"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Bảo đảm chất lượng giáo dục và đào tạo (BĐCL): Là sự cam kết thực hiện tiêu chuẩn, tiêu chí và quy trình chất lượng để thực hiện được mục tiêu chất lượng của CSGD.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Tự đánh giá: Là quá trình CSGD tự xem xét, nghiên cứu dựa trên các tiêu chuẩn đánh giá chất lượng do cơ quan có thẩm quyền ban hành để báo cáo về thực trạng chất lượng, hiệu quả hoạt động đào tạo, khoa học công nghệ, nhân lực, cơ sở vật chất và các vấn đề liên quan khác để CSGD tiến hành điều chỉnh các nguồn lực và quá trình thực hiện nhằm đạt tiêu chuẩn chất lượng.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Kiểm định chất lượng: Là hoạt động đánh giá và công nhận mức độ CSGD/Chương trình đào tạo (CTĐT) đạt tiêu chuẩn chất lượng do Bộ trưởng Bộ GD&ĐT ban hành.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Cải tiến chất lượng: Là hoạt động được thực hiện thường xuyên để khắc phục các hạn chế, thiếu sót của CSGD và CTĐT nhằm nâng cao chất lượng giáo dục.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "6",
+          "content": "Văn hóa chất lượng: Là hệ thống các giá trị, chuẩn mực, niềm tin và cách thức làm việc có chất lượng và hiệu quả được định hình trong từng thành viên của CSGD.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG I\nQUY ĐỊNH CHUNG",
+      "number": 3,
+      "number_suffix": null,
+      "title": "Mục tiêu và nguyên tắc của hoạt động bảo đảm chất lượng",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Mục tiêu:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Huy động các thành viên, đơn vị tham gia thực hiện các nội dung BDCL và xây dựng văn hóa chất lượng trong CSGD;"
+            },
+            {
+              "letter": "b",
+              "content": "Làm căn cứ để giải trình với các cơ quan quản lý Nhà nước có thẩm quyền và xã hội về thực trạng chất lượng đào tạo của CSGD;"
+            },
+            {
+              "letter": "c",
+              "content": "Làm cơ sở cho người học lựa chọn CSGD, CTĐT, người sử dụng lao động tuyển chọn nhân lực."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Nguyên tắc:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Đảm bảo tính trung thực, khách quan, chính xác, đầy đủ, kịp thời;"
+            },
+            {
+              "letter": "b",
+              "content": "Thống nhất về chỉ số, biểu mẫu, bảng phân loại, đơn vị đo lường, tiến độ thực hiện và đảm bảo tính đối sánh trong nước và quốc tế;"
+            },
+            {
+              "letter": "c",
+              "content": "Luôn bám sát Sứ mạng, Tầm nhìn, Chiến lược và các Giá trị cốt lõi của CSGD trong từng giai đoạn;"
+            },
+            {
+              "letter": "d",
+              "content": "Tất cả cán bộ, giảng viên, chuyên viên, nhân viên, người học và các đơn vị đều có trách nhiệm duy trì và bảo đảm chất lượng của CSGD."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG II\nHỆ THỐNG BẢO ĐẢM CHẤT LƯỢNG GIÁO DỤC",
+      "number": 4,
+      "number_suffix": null,
+      "title": "Cấu trúc hệ thống Bảo đảm chất lượng giáo dục của Trường",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Cấu trúc hệ thống Bảo đảm chất lượng giáo dục của Trường gồm 2 cấp:\n* Cấp Trường:\n- Hội đồng Bảo đảm chất lượng giáo dục (Hội đồng BĐCL) của Trường Đại học Ngoại ngữ - Tin học TP. HCM là tổ chức có chức năng tư vấn cho Ban Giám hiệu về các hoạt động BĐCL, được thành lập, giải thể theo quyết định của Hiệu trưởng. Thành phần của Hội đồng BĐCL gồm Chủ tịch, các Phó Chủ tịch, Thư ký và các Ủy viên. Hội đồng có từ 15 đến 31 thành viên, bao gồm thành phần đương nhiên (Đại diện Ban Giám hiệu; Trưởng Phòng Khảo thí - Bảo đảm chất lượng giáo dục). Chủ tịch Hội đồng BĐCL là đại diện Ban Giám hiệu hoặc một nhà giáo dục có uy tín trong nước và quốc tế; các Phó Chủ tịch Hội đồng là đại diện Ban Giám hiệu. Hiệu trưởng ban hành quyết định bổ nhiệm, miễn nhiệm Chủ tịch, Phó Chủ tịch, Thư ký và các ủy viên Hội đồng. Nhiệm kỳ của Hội đồng theo nhiệm kỳ của Hiệu trưởng Trường Đại học Ngoại ngữ - Tin học TP. HCM.\n- Phòng Khảo thí - Bảo đảm chất lượng giáo dục là đầu mối triển khai, điều phối các hoạt động BĐCL trong Trường, theo chỉ đạo của Ban Giám hiệu.\n* Cấp đơn vị:\n- Tổ Bảo đảm chất lượng giáo dục (Tổ BĐCL) tại các đơn vị có nhiệm vụ thực hiện theo yêu cầu của Hội đồng BĐCL. Tổ BĐCL gồm Trưởng đơn vị trực tiếp chịu trách nhiệm về công tác BĐCL tại đơn vị và có 01 cán bộ/chuyên viên phụ trách công tác BĐCL của đơn vị (theo hình thức kiêm nhiệm và không hưởng thù lao). Thành viên của Tổ BĐCL do Trưởng đơn vị đề xuất và Phòng Khảo thí – Bảo đảm chất lượng giáo dục tham mưu lãnh đạo Trường ban hành quyết định.\n- Nhiệm kỳ của các Tổ BĐCL theo nhiệm kỳ của Hội đồng BĐCL.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Mô hình BĐCL cấp CSGD\nSự hài lòng của các bên liên quan\nSứ mạng\nMục đích\nMục tiêu\nChính sách\nKế hoạch\nQuản lý\nNhân lực\nNgân sách\nCác hoạt động đào tạo\nNghiên cứu\nPhục vụ cộng đồng\nTHÀNH QUẢ\nBĐCL và đối sánh quốc gia/quốc tế",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Mô hình BĐCL cấp CTĐT\nSự hài lòng của các bên liên quan\nKết quả học tập mong đợi\nMô tả CTĐT\nCấu trúc và nội dung CTĐT\nPhương thức dạy và học\nKiểm tra đánh giá SV\nChất lượng GV\nChất lượng đội ngũ cán bộ hỗ trợ\nChất lượng SV và tư vấn, hỗ trợ SV\nCơ sở hạ tầng và trang thiết bị\nNâng cao chất lượng\nĐầu ra\nTHÀNH QUẢ\nBĐCL và đối sánh quốc gia/quốc tế",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG II HỆ THỐNG BẢO ĐẢM CHẤT LƯỢNG GIÁO DỤC",
+      "number": 5,
+      "number_suffix": null,
+      "title": "Chức năng, nhiệm vụ và nguyên tắc làm việc của Hội đồng BĐCL của Trường",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Chức năng của Hội đồng\nHội đồng BĐCL có chức năng tư vấn cho Ban Giám hiệu về các hoạt động BĐCL trong Trường Đại học Ngoại ngữ - Tin học TP. HCM.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Nhiệm vụ của Hội đồng\n- Tư vấn về BĐCL và kiểm định chất lượng giáo dục theo quy định của Luật giáo dục đại học và các quy định liên quan của Bộ GD&ĐT, các Bộ, ngành liên quan;\n- Tư vấn về xây dựng, sửa đổi, bổ sung, điều chỉnh các quy định và hướng dẫn sử dụng nội bộ về tiêu chí đánh giá, BĐCL và CTĐT phù hợp với đặc thù và yêu cầu chất lượng cao của Trường, quy định của Bộ GD&ĐT các Bộ, ngành liên quan;\n- Tư vấn về xây dựng chiến lược và kế hoạch BĐCL bên trong; giám sát, đánh giá việc thực hiện chiến lược và kế hoạch này trong toàn Trường;\n- Tư vấn xây dựng kế hoạch kiểm định chất lượng trong toàn Trường; giám sát thực hiện các nhiệm vụ về BĐCL, kiểm định chất lượng theo kế hoạch; hỗ trợ các đơn vị đăng ký đánh giá và kiểm định chất lượng với các tổ chức đánh giá chất lượng uy tín của Việt Nam, trong khu vực và trên thế giới;\n- Tư vấn về các hoạt động tự đánh giá chất lượng và cải tiến chất lượng sau kiểm định, hoạt động phát triển văn hóa chất lượng trong Trường.",
+          "points": [],
+          "references": [
+            "Luật giáo dục đại học"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Nguyên tắc làm việc của Hội đồng\nHội đồng họp thường kỳ mỗi năm 2 lần. Khi cần thiết, Hội đồng có thể họp bất thường. Hội đồng làm việc theo nguyên tắc tập trung dân chủ. Nghị quyết của Hội đồng được thông qua bằng hình thức biểu quyết công khai hoặc bỏ phiếu kín. Kết luận của Hội đồng có hiệu lực khi có quá nửa số ủy viên của Hội đồng nhất trí.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG II HỆ THỐNG BẢO ĐẢM CHẤT LƯỢNG GIÁO DỤC",
+      "number": 6,
+      "number_suffix": null,
+      "title": "Chức năng, nhiệm vụ của đơn vị chịu trách nhiệm về hoạt động BĐCL (Phòng Khảo thí – Bảo đảm chất lượng giáo dục)",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Chức năng: tham mưu, giúp Hiệu trưởng trong tổ chức các hoạt động kiểm định và BĐCL như: soạn thảo các văn bản, quy định, xây dựng kế hoạch BĐCL, tổ chức triển khai các hoạt động kiểm định và BĐCL, hình thành hệ thống cơ sở dữ liệu BĐCL.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Nhiệm vụ\n- Xây dựng, triển khai thực hiện các chủ trương, chính sách, các văn bản pháp quy của Bộ GD&ĐT về BĐCL và xây dựng, phát triển hệ thống BĐCL trong toàn Trường; - Xây dựng và tư vấn ban hành chiến lược, kế hoạch BĐCL bên trong, xây dựng văn hóa chất lượng giáo dục, triển khai thực hiện, kiểm tra, giám sát, đánh giá việc thực hiện hoạt động BĐCL trong toàn Trường;\n- Tham mưu ban hành các quy định và hướng dẫn sử dụng các tiêu chí đánh giá, BĐCL; hình thành văn hóa chất lượng trong giảng viên, cán bộ viên chức và người học của Trường;\n- Đầu mối và phối hợp với các đơn vị có liên quan tổ chức định kỳ tự đánh giá, đăng ký kiểm định chất lượng CSGD và CTĐT của Trường theo quy định của Bộ GD&ĐT với các tổ chức kiểm định chất lượng của Việt Nam và quốc tế thuộc danh mục các tổ chức kiểm định chất lượng giáo dục đã được Bộ GD&ĐT ban hành; Lưu trữ và định kỳ cập nhật hệ thống minh chứng phục vụ kiểm định chất lượng giáo dục; đề xuất và giám sát các đơn vị thực hiện các biện pháp cải tiến chất lượng giáo dục;\n- Xây dựng kế hoạch và làm đầu mối tổ chức triển khai thực hiện khảo sát đánh giá các điều kiện BĐCL và CTĐT của Trường;\n- Hướng dẫn và đôn đốc việc thực hiện hoạt động BĐCL của các Tổ BĐCL; Làm đầu mối, phối hợp hoạt động BĐCL trong toàn Trường;\n- Hướng dẫn các đơn vị thu thập, lưu trữ, lập hồ sơ minh chứng cho các Tổ BĐCL làm cơ sở cho hoạt động tự đánh giá và viết báo cáo tự đánh giá;\n- Đầu mối tổ chức Hội nghị tổng kết rút kinh nghiệm về công tác BĐCL và tham gia các đợt tập huấn, bồi dưỡng nghiệp vụ về công tác BĐCL;\n- Báo cáo kết quả công tác BĐCL theo yêu cầu của Ban Giám hiệu;\n- Thực hiện các nhiệm vụ khác do Hiệu trưởng giao.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG III\nNỘI DUNG HOẠT ĐỘNG BẢO ĐẢM CHẤT LƯỢNG GIÁO DỤC",
+      "number": 7,
+      "number_suffix": null,
+      "title": "Nhiệm vụ của các Tổ BĐCL tại đơn vị",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Xây dựng kế hoạch BĐCL của đơn vị hàng năm theo kế hoạch chung của Trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Triển khai thực hiện các công việc BĐCL của đơn vị theo quy định.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Tổ chức khai thác và sử dụng có hiệu quả các điều kiện BĐCL, thường xuyên kiểm tra và báo cáo kịp thời với Ban Giám hiệu về điều kiện BĐCL của đơn vị.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Tổ chức quản lý và cung cấp thông tin, minh chứng có liên quan đến hoạt động BĐCL thuộc phạm vi quản lý đơn vị.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Làm đầu mối phối hợp thực hiện các nhiệm vụ BĐCL của đơn vị; cử thành viên/cán bộ, giảng viên tham gia các hoạt động bồi dưỡng nâng cao năng lực công tác BĐCL theo kế hoạch của Trường; đề xuất lãnh đạo đơn vị phân công cán bộ, giảng viên tham gia hỗ trợ thực hiện công tác BĐCL khi cần thiết.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "6",
+          "content": "Định kỳ báo cáo kết quả thực hiện công tác BĐCL của đơn vị.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "7",
+          "content": "Tham gia thực hiện công tác BĐCL của Trường theo kế hoạch và sự phân công của Nhà trường, Hội đồng BĐCL Trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG III\nNỘI DUNG HOẠT ĐỘNG BẢO ĐẢM CHẤT LƯỢNG GIÁO DỤC",
+      "number": 8,
+      "number_suffix": null,
+      "title": "Khảo sát, đánh giá các điều kiện BĐCL thông qua phản hồi từ các bên liên quan",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Nội dung hoạt động khảo sát, đánh giá các điều kiện BĐCL thông qua phản hồi từ các bên liên quan bao gồm: đánh giá của người học về hoạt động giảng dạy của giảng viên; đánh giá của giảng viên, người học năm cuối, cựu người học, chuyên gia và người sử dụng lao động về CTĐT; đánh giá của người học về hoạt động quản lý và phục vụ đào tạo; đánh giá mức độ hài lòng của người học về chất lượng phục vụ của Trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Hoạt động khảo sát, đánh giá các điều kiện BĐCL thông qua phản hồi từ các bên liên quan được đưa vào kế hoạch BĐCL hàng năm và giai đoạn; Quy trình khảo sát, đánh giá và việc sử dụng kết quả khảo sát, đánh giá chất lượng thông qua phản hồi từ các bên liên quan được thể hiện theo kế hoạch.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Ngoài các cuộc khảo sát theo kế hoạch của Nhà trường, các khoa quản lý CTĐT tổ chức khảo sát, lấy ý kiến phản hồi từ các bên liên quan để làm cơ sở cải tiến nâng cao chất lượng CTĐT.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG III\nNỘI DUNG HOẠT ĐỘNG BẢO ĐẢM CHẤT LƯỢNG GIÁO DỤC",
+      "number": 9,
+      "number_suffix": null,
+      "title": "Tự đánh giá chất lượng và hoạt động khắc phục, nâng cấp chất lượng Trường",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Hoạt động tự đánh giá chất lượng Trường được thực hiện theo kế hoạch kiểm định chất lượng định kỳ 5 năm một lần, theo bộ tiêu chuẩn đánh giá chất lượng của Bộ GD&ĐT, định hướng theo chuẩn khu vực hoặc quốc tế.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Hội đồng tự đánh giá chất lượng Trường là tổ chức chỉ đạo hoạt động tự đánh giá của Trường, được thành lập, giải thể theo quyết định của Hiệu trưởng theo chu kỳ kiểm định chất lượng CSGD. Thành phần, chức năng, nhiệm vụ của Hội đồng tự đánh giá được quy định theo đúng quy định của Bộ GD&ĐT và Cục Quản lý chất lượng ban hành đối với CSGD.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Quy trình kiểm định chất lượng và quá trình hoàn thiện Báo cáo tự đánh giá Trường được thực hiện theo quy định về quy trình kiểm định chất lượng của Bộ GD&ĐT; Quy trình kiểm định chất lượng Trường theo tiêu chuẩn của các tổ chức kiểm định chất lượng trong khu vực và quốc tế được thực hiện theo hướng dẫn của các tổ chức này.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Phòng Khảo thí – Bảo đảm chất lượng giáo dục là đầu mối hướng dẫn kỹ thuật chi tiết cho các đơn vị trong Trường khi triển khai các hoạt động tự đánh giá chất lượng theo quy trình.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Các đơn vị có nhiệm vụ cung cấp hồ sơ minh chứng và thực hiện các nhiệm vụ khác theo phân công của Hội đồng.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "6",
+          "content": "Hội đồng BĐCL Trường chỉ đạo triển khai thực hiện các hoạt động BĐCL hàng năm trong toàn Trường. Kết quả của hoạt động khảo sát, đánh giá các điều kiện BĐCL Trường là cơ sở để thực hiện các hoạt động khắc phục, nâng cấp chất lượng các hoạt động của Trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "7",
+          "content": "Hội đồng BĐCL Trường, Phòng Khảo thí – Bảo đảm chất lượng giáo dục tổ chức khắc phục, cải tiến chất lượng sau kiểm định chất lượng theo khuyến nghị đã nêu trong Báo cáo đánh giá ngoài của Đoàn chuyên gia đánh giá ngoài của cơ sở kiểm định chất lượng.\nVào khoảng giữa chu kỳ 5 năm sau kiểm định chất lượng, Trường phải nộp Báo cáo khắc phục, nâng cấp chất lượng sau kiểm định Trường cho Bộ GD&ĐT và cơ sở kiểm định chất lượng để được xem xét công nhận đạt chuẩn chất lượng trong thời hạn 5 năm.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG III\nNỘI DUNG HOẠT ĐỘNG BẢO ĐẢM CHẤT LƯỢNG GIÁO DỤC",
+      "number": 10,
+      "number_suffix": null,
+      "title": "Tự đánh giá chất lượng và hoạt động khắc phục, cải tiến chất lượng chương trình đào tạo",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Hoạt động tự đánh giá chất lượng các CTĐT gồm các chương trình đại trà, chất lượng cao, chuẩn quốc tế được thực hiện theo kế hoạch kiểm định chất lượng định kỳ 5 năm một lần, theo bộ tiêu chuẩn đánh giá chất lượng của Bộ GD&ĐT, định hướng theo chuẩn khu vực ASEAN (AUN) hoặc quốc tế.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Hội đồng tự đánh giá CTĐT được thành lập theo đúng quy định của Bộ GD&ĐT và Cục Quản lý chất lượng ban hành đối với CTĐT.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Quy trình kiểm định chất lượng và quá trình hoàn thiện Báo cáo tự đánh giá CTĐT được thực hiện theo quy định về quy trình kiểm định chất lượng của Bộ GD&ĐT; Quy trình kiểm định chất lượng theo tiêu chuẩn của các tổ chức kiểm định chất lượng trong khu vực và quốc tế được thực hiện theo hướng dẫn của các tổ chức này.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Các Khoa quản lý CTĐT là đơn vị chịu trách nhiệm chính về công tác tự đánh giá và kiểm định CTĐT; phối hợp cùng Phòng Khảo thí – Bảo đảm chất lượng giáo dục hướng dẫn kỹ thuật chi tiết khi triển khai các hoạt động kiểm định chất lượng theo quy trình.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Các đơn vị có nhiệm vụ cung cấp hồ sơ minh chứng và thực hiện các nhiệm vụ khác theo phân công của Hội đồng tự đánh giá CTĐT.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "6",
+          "content": "Hội đồng BĐCLGD Trường, Phòng Khảo thí – Bảo đảm chất lượng giáo dục, các Hội đồng tự đánh giá chất lượng CTĐT chỉ đạo triển khai thực hiện các hoạt động BĐCL CTĐT. Kết quả của hoạt động khảo sát, đánh giá các điều kiện BĐCL CTĐT là cơ sở để thực hiện các hoạt động khắc phục, nâng cấp chất lượng các hoạt động của CTĐT.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "7",
+          "content": "Hội đồng BĐCL Trường, Phòng Khảo thí – Bảo đảm chất lượng giáo dục, các Hội đồng tự đánh giá chỉ đạo xây dựng và triển khai thực hiện kế hoạch khắc phục, cải tiến chất lượng sau kiểm định chất lượng nhằm khắc phục những tồn tại đã nêu trong Báo cáo đánh giá ngoài của Đoàn chuyên gia đánh giá ngoài của CTĐT.\nVào khoảng giữa chu kỳ 5 năm sau kiểm định chất lượng, các Khoa quản lý CTĐT phải nộp Báo cáo khắc phục, nâng cấp chất lượng sau kiểm định CTĐT cho Bộ GD&ĐT và cơ sở kiểm định chất lượng để được xem xét công nhận đạt chuẩn chất lượng trong thời hạn 5 năm.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG III\nNỘI DUNG HOẠT ĐỘNG BẢO ĐẢM CHẤT LƯỢNG GIÁO DỤC",
+      "number": 11,
+      "number_suffix": null,
+      "title": "Hồ sơ dữ liệu bảo đảm chất lượng",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Dữ liệu BĐCL Trường Đại học Ngoại ngữ - Tin học TP. HCM hiện nay bao gồm:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Hồ sơ, tài liệu Kiểm định chất lượng Trường Đại học Ngoại ngữ - Tin học TP. HCM;"
+            },
+            {
+              "letter": "b",
+              "content": "Hồ sơ, tài liệu khắc phục và cải tiến chất lượng sau kiểm định chất lượng của Trường và hệ thống minh chứng kèm theo;"
+            },
+            {
+              "letter": "c",
+              "content": "Hồ sơ về thực trạng chất lượng giáo dục Trường Đại học Ngoại ngữ - Tin học TP. HCM;"
+            },
+            {
+              "letter": "d",
+              "content": "Hồ sơ dữ liệu khảo sát, đánh giá các điều kiện BĐCL và CTĐT của Trường thông qua phản hồi từ các bên liên quan;"
+            },
+            {
+              "letter": "đ",
+              "content": "Tài liệu báo cáo cấp trên về hoạt động BĐCL."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Xây dựng, quản lý và khai thác sử dụng:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Phòng Khảo thí – Bảo đảm chất lượng giáo dục là đầu mối xây dựng cơ sở dữ liệu BĐCL của Trường;"
+            },
+            {
+              "letter": "b",
+              "content": "Các đơn vị khác có trách nhiệm tập hợp đầy đủ dữ liệu theo yêu cầu, bổ sung cập nhật thông tin hàng năm và gửi về Phòng Khảo thí – Bảo đảm chất lượng giáo dục;"
+            },
+            {
+              "letter": "c",
+              "content": "Cơ sở dữ liệu BĐCL của Trường được lưu trữ dưới dạng file và văn bản giấy;"
+            },
+            {
+              "letter": "d",
+              "content": "Các đơn vị khai thác, sử dụng cơ sở dữ liệu BĐCL để đánh giá và hoàn thiện các điều kiện BĐCL, góp phần nâng cao chất lượng đào tạo."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG III\nNỘI DUNG HOẠT ĐỘNG BẢO ĐẢM CHẤT LƯỢNG GIÁO DỤC",
+      "number": 12,
+      "number_suffix": null,
+      "title": "Thu thập, lập hồ sơ, tài liệu chuyên môn của công tác bảo đảm chất lượng",
+      "clauses": [
+        {
+          "number": null,
+          "content": "Hồ sơ nộp về Phòng Khảo thí – Bảo đảm chất lượng giáo dục phải là các hồ sơ về những công việc đã giải quyết xong, phải được biên mục hoàn chỉnh.\nLập hồ sơ, tài liệu bao gồm các bước sau:\n1. Sau khi hoàn thành xong các mảng công việc, Phòng Khảo thí – Bảo đảm chất lượng giáo dục lập danh mục các tài liệu cần lưu trữ và gửi cho các đơn vị có liên quan.\n2. Các đơn vị thu thập, tổng hợp và nộp hồ sơ, tài liệu theo danh mục về Phòng Khảo thí – Bảo đảm chất lượng giáo dục theo quy định.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG III\nNỘI DUNG HOẠT ĐỘNG BẢO ĐẢM CHẤT LƯỢNG GIÁO DỤC",
+      "number": 13,
+      "number_suffix": null,
+      "title": "Thời hạn bảo quản các nhóm hồ sơ, tài liệu của hoạt động BĐCL",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Phân loại các nhóm hồ sơ:\nNhóm I. Hồ sơ Kiểm định chất lượng Trường\nNhóm II. Hồ sơ Kiểm định chất lượng CTĐT\nNhóm III. Hồ sơ các cuộc điều tra khảo sát\nNhóm IV. Tài liệu công tác BĐCL chung các năm\nNhóm V. Hồ sơ đối sánh, xếp hạng.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Thời hạn bảo quản hồ sơ, tài liệu chuyên môn của công tác BĐCL là khoảng thời gian cần thiết để lưu trữ hồ sơ, tài liệu tính từ năm công việc kết thúc. Thời hạn bảo quản hồ sơ, tài liệu gồm hai mức sau: STT | Tên nhóm hồ sơ, tài liệu | Thời hạn bảo quản\n2 | Các Quyết định phục vụ Kiểm định chất lượng Trường | 02 chu kỳ KĐCL (10 năm)\n3 | Hệ thống minh chứng | Tùy theo từng nhóm minh chứng mà lưu trữ 5-10 năm\n4 | Báo cáo tự đánh giá chất lượng Trường | 02 chu kỳ KĐCL (10 năm)\n5 | Tài liệu khắc phục sau đánh giá ngoài của Trường | 02 chu kỳ KĐCL (10 năm)\nHồ sơ Kiểm định chất lượng các chương trình đào tạo\n6 | Các Kế hoạch kiểm định chương trình | 02 chu kỳ KĐCL (10 năm)\n7 | Các Quyết định phục vụ Kiểm định CTĐT | 02 chu kỳ KĐCL (10 năm)\n8 | Danh mục minh chứng | Tùy theo từng nhóm minh chứng mà lưu trữ 5-10 năm\n9 | Báo cáo tự đánh giá chất lượng CTĐT | 02 chu kỳ KĐCL (10 năm)\n10 | Tài liệu khắc phục sau đánh giá ngoài CTĐT | 02 chu kỳ KĐCL (10 năm)\nHồ sơ các cuộc điều tra khảo sát\n11 | Điều tra ý kiến của người học về hoạt động giảng dạy của giảng viên | Các phiếu khảo sát: lưu trữ 5 năm\n12 | Điều tra ý kiến của người học về hoạt động quản lý và phục vụ đào tạo | Các Báo cáo và Báo cáo tổng hợp: lưu trữ 02 chu kỳ KĐCL (10 năm)\n13 | Điều tra ý kiến của sinh viên năm cuối về CTĐT | Các Báo cáo và Báo cáo tổng hợp: lưu trữ 02 chu kỳ KĐCL (10 năm)\n14 | Điều tra ý kiến của cựu người học về tình hình việc làm | Các Báo cáo và Báo cáo tổng hợp: lưu trữ 02 chu kỳ KĐCL (10 năm)\n15 | Điều tra ý kiến của nhà sử dụng lao động về chất lượng đào tạo và mức độ đáp ứng nhu cầu xã hội | Các Báo cáo và Báo cáo tổng hợp: lưu trữ 02 chu kỳ KĐCL (10 năm)\n16 | Điều tra ý kiến của CBGVNV về môi trường làm việc | Các Báo cáo và Báo cáo tổng hợp: lưu trữ 02 chu kỳ KĐCL (10 năm)\n17 | Điều tra ý kiến của các bên liên quan về CTĐT và chất lượng đào tạo, mức độ đáp ứng nhu cầu xã hội | Các Báo cáo và Báo cáo tổng hợp: lưu trữ 02 chu kỳ KĐCL (10 năm)\n18 | Các khảo sát khác | Các Báo cáo và Báo cáo tổng hợp: lưu trữ 02 chu kỳ KĐCL (10 năm)\nTài liệu hoạt động đảm bảo chất lượng chung hàng năm\n20 | Chiến lược phát triển hoạt động BĐCL các giai đoạn | Vĩnh viễn\n21 | Báo cáo thực trạng chất lượng giáo dục của Trường | 5 năm\n22 | Báo cáo thẩm định chất lượng giáo dục của Trường | 5 năm\n23 | Các tài liệu, báo cáo khác theo chỉ đạo của Bộ GD&ĐT và của Ban Giám hiệu Trường | Tùy theo tính chất các tài liệu mà lưu trữ 5 - 10 năm\n24 | Các quy định đối sánh, xếp hạng của Bộ GD&ĐT và của các cấp | Trong thời gian hồ sơ còn hiệu lực\n25 | Tài liệu, hồ sơ đối sánh, xếp hạng của Trường | Trong thời gian hồ sơ còn hiệu lực",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Bảo quản vĩnh viễn: Hồ sơ, tài liệu thuộc mức này được lưu trữ cho đến khi tài liệu tự hủy hoại và không thể phục chế."
+            },
+            {
+              "letter": "b",
+              "content": "Bảo quản có thời hạn: Hồ sơ, tài liệu thuộc mức này được lưu trữ với thời hạn tính bằng số năm cụ thể hoặc khoảng thời gian nhất định theo quy định."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG IV\nKHEN THƯỞNG VÀ XỬ LÝ VI PHẠM",
+      "number": 14,
+      "number_suffix": null,
+      "title": "Khen thưởng và xử lý vi phạm",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Các đơn vị thực hiện tốt kế hoạch công tác BĐCL và có những kết quả xuất sắc trong hoạt động BĐCL được đề nghị khen thưởng theo quy định của Trường, của Bộ GD&ĐT và của Nhà nước;",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Những đơn vị không thực hiện đúng quy định về BĐCL, tùy theo mức độ sẽ bị xử lý theo quy định của Trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG V\nTỔ CHỨC THỰC HIỆN",
+      "number": 15,
+      "number_suffix": null,
+      "title": "Đơn vị chịu trách nhiệm về hoạt động BĐCL cấp trường",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Phòng Khảo thí – Bảo đảm chất lượng giáo dục chịu trách nhiệm về hoạt động BĐCL cấp Trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Phối hợp với các đơn vị chức năng xây dựng, trình Hiệu trưởng phê duyệt và triển khai kế hoạch BĐCL hằng năm của Trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Phối hợp với các đơn vị chức năng giám sát, đánh giá việc thực hiện kế hoạch BĐCL hàng năm của Trường",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG V\nTỔ CHỨC THỰC HIỆN",
+      "number": 16,
+      "number_suffix": null,
+      "title": "Các đơn vị trực thuộc Trường",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Xây dựng kế hoạch BĐCL của đơn vị trên cơ sở kế hoạch BĐCL của Trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Triển khai thực hiện các hoạt động BĐCL theo kế hoạch của đơn vị.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG V\nTỔ CHỨC THỰC HIỆN",
+      "number": 17,
+      "number_suffix": null,
+      "title": "Điều kiện đảm bảo nguồn lực cho hoạt động bảo đảm chất lượng",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Các đơn vị tổ chức xác định nhu cầu đào tạo, bồi dưỡng và nhu cầu phát triển đội ngũ; triển khai các hoạt động và tạo điều kiện để đáp ứng nhu cầu đó.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Triển khai hệ thống quản lý và đánh giá việc thực hiện các hoạt động BĐCL và thực hiện các chương trình bồi dưỡng để thúc đẩy và hỗ trợ hoạt động BĐCL.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Cải tiến quy trình và kế hoạch phát triển nguồn nhân lực để hỗ trợ các hoạt động BĐCL.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Kinh phí phục vụ cho hoạt động BĐCL được phê duyệt hàng năm.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG V\nTỔ CHỨC THỰC HIỆN",
+      "number": 18,
+      "number_suffix": null,
+      "title": "Chế độ báo cáo",
+      "clauses": [
+        {
+          "number": null,
+          "content": "Định kỳ hàng năm hoặc đột xuất, các đơn vị thực hiện báo cáo công tác BĐCL qua Phòng Khảo thí – Bảo đảm chất lượng giáo dục và Phòng tổng hợp báo cáo Ban Giám hiệu, Hội đồng BĐCL Trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG V\nTỔ CHỨC THỰC HIỆN",
+      "number": 19,
+      "number_suffix": null,
+      "title": "Hiệu lực thi hành",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Quy định này có hiệu lực thi hành kể từ ngày ký.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Căn cứ vào Quy định này, Trưởng các đơn vị ban hành những văn bản, kế hoạch cụ thể phù hợp với điều kiện thực tế của đơn vị.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Trong quá trình thực hiện, Quy định này có thể được điều chỉnh, sửa đổi cho phù hợp. Việc sửa đổi, bổ sung do Hiệu trưởng Trường Đại học Ngoại ngữ - Tin học xem xét, quyết định trên cơ sở đề nghị của Trưởng Phòng Khảo thí – Bảo đảm chất lượng giáo dục.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    }
+  ]
+}

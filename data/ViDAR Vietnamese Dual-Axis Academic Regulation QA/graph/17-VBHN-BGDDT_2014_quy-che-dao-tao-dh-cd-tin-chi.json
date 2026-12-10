@@ -1,0 +1,1088 @@
+{
+  "doc_id": "17-VBHN-BGDDT_2014_quy-che-dao-tao-dh-cd-tin-chi",
+  "source_file": "17-VBHN-BGDDT_2014_quy-che-dao-tao-dh-cd-tin-chi.pdf",
+  "page_count": 15,
+  "pages_with_error": [],
+  "document": {
+    "document_number": "17/VBHN-BGDĐT",
+    "issued_date": "2014-05-15",
+    "title": "Ban hành Quy chế đào tạo đại học và cao đẳng hệ chính quy theo hệ thống tín chỉ",
+    "issuing_body": "Bộ Giáo dục và Đào tạo",
+    "legal_basis": [
+      {
+        "document_number": "86/2002/NĐ-CP",
+        "date": "2002-11-05",
+        "content": "Nghị định số 86/2002/NĐ-CP ngày 05 tháng 11 năm 2002 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của bộ, cơ quan ngang bộ"
+      },
+      {
+        "document_number": "85/2003/NĐ-CP",
+        "date": "2003-07-18",
+        "content": "Nghị định số 85/2003/NĐ-CP ngày 18 tháng 7 năm 2003 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giáo dục và Đào tạo"
+      },
+      {
+        "document_number": "31/2011/NĐ-CP",
+        "date": "2011-05-11",
+        "content": "Nghị định số 31/2011/NĐ-CP ngày 11 tháng 5 năm 2011 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 75/2006/NĐ-CP ngày 02 tháng 8 năm 2006 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Giáo dục"
+      },
+      {
+        "document_number": "36/2012/NĐ-CP",
+        "date": "2012-04-18",
+        "content": "Nghị định số 36/2012/NĐ-CP ngày 18 tháng 4 năm 2012 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của bộ, cơ quan ngang bộ"
+      },
+      {
+        "document_number": "32/2008/NĐ-CP",
+        "date": "2008-03-19",
+        "content": "Nghị định số 32/2008/NĐ-CP ngày 19 tháng 3 năm 2008 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giáo dục và Đào tạo"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "chapter": null,
+      "number": 1,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Ban hành kèm theo Quyết định này Quy chế đào tạo đại học và cao đẳng hệ chính quy theo hệ thống tín chỉ.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 2,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Quyết định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo. Quyết định này thay Quyết định số 31/2001/QĐ-BGD&ĐT ngày 30 tháng 7 năm 2001 của Bộ trưởng Bộ Giáo dục và Đào tạo về việc thí điểm tổ chức đào tạo, kiểm tra, thi và công nhận tốt nghiệp đại học, cao đẳng hệ chính quy theo học chế tín chỉ.",
+          "points": [],
+          "references": [],
+          "supersedes": [
+            {
+              "action": "replaces",
+              "target_document_number": "31/2001/QĐ-BGD&ĐT",
+              "target_date": "2001-07-30",
+              "target_scope": null
+            }
+          ],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 3,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Chánh Văn phòng Bộ, Vụ trưởng Vụ Giáo dục Đại học, Thủ trưởng các đơn vị có liên quan thuộc Bộ Giáo dục và Đào tạo, Giám đốc các đại học, học viện, Hiệu trưởng các trường đại học, trường cao đẳng chịu trách nhiệm thi hành Quyết định này./.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương I\nNHỮNG QUY ĐỊNH CHUNG",
+      "number": 1,
+      "number_suffix": null,
+      "title": "Phạm vi điều chỉnh và đối tượng áp dụng",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Quy chế này quy định đào tạo đại học và cao đẳng hệ chính quy theo hệ thống tín chỉ, bao gồm: tổ chức đào tạo, kiểm tra và thi học phần; xét và công nhận tốt nghiệp.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Quy chế này áp dụng đối với sinh viên các khóa đào tạo hệ chính quy ở trình độ đại học và cao đẳng trong các đại học, học viện, trường đại học và trường cao đẳng (sau đây gọi tắt là trường) thực hiện theo hình thức tích lũy tín chỉ.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương I\nNHỮNG QUY ĐỊNH CHUNG",
+      "number": 2,
+      "number_suffix": null,
+      "title": "Chương trình đào tạo, đề cương chi tiết học phần",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Chương trình đào tạo (sau đây gọi tắt là chương trình) cần thể hiện rõ: trình độ đào tạo, đối tượng đào tạo, điều kiện nhập học và điều kiện tốt nghiệp, mục tiêu đào tạo, chuẩn kiến thức, kỹ năng của người học khi tốt nghiệp, khối lượng kiến thức lý thuyết, thực hành, thực tập, kế hoạch đào tạo theo thời gian thiết kế, phương pháp và hình thức đào tạo, cách thức đánh giá kết quả học tập, các điều kiện thực hiện chương trình.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Mỗi chương trình gắn với một ngành (kiểu đơn ngành) hoặc với một vài ngành (kiểu song ngành, kiểu ngành chính - ngành phụ, kiểu 2 văn bằng) và được cấu trúc từ các học phần thuộc hai khối kiến thức: giáo dục đại cương và giáo dục chuyên nghiệp.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Đề cương chi tiết của từng học phần phải thể hiện rõ số lượng tín chỉ, điều kiện tiên quyết (nếu có), nội dung lý thuyết và thực hành, cách thức đánh giá học phần, giáo trình, tài liệu tham khảo và điều kiện thí nghiệm, thực hành, thực tập phục vụ học phần.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Hiệu trưởng ban hành chương trình thực hiện trong trường mình, với khối lượng của mỗi chương trình không dưới 180 tín chỉ đối với khóa đại học 6 năm; 150 tín chỉ đối với khóa đại học 5 năm; 120 tín chỉ đối với khóa đại học 4 năm; 90 tín chỉ đối với khóa cao đẳng 3 năm; 60 tín chỉ đối với khóa cao đẳng 2 năm.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương I NHỮNG QUY ĐỊNH CHUNG",
+      "number": 3,
+      "number_suffix": null,
+      "title": "Học phần và Tín chỉ",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Học phần là khối lượng kiến thức tương đối trọn vẹn, thuận tiện cho sinh viên tích lũy trong quá trình học tập. Phần lớn học phần có khối lượng từ 2 đến 4 tín chỉ, nội dung được bố trí giảng dạy trọn vẹn và phân bố đều trong một học kỳ. Kiến thức trong mỗi học phần phải gắn với một mức trình độ theo năm học thiết kế và được kết cấu riêng như một phần của môn học hoặc được kết cấu dưới dạng tổ hợp từ nhiều môn học. Từng học phần phải được ký hiệu bằng một mã số riêng do trường quy định.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Có hai loại học phần: học phần bắt buộc và học phần tự chọn.",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Học phần bắt buộc là học phần chứa đựng những nội dung kiến thức chính yếu của mỗi chương trình và bắt buộc sinh viên phải tích lũy."
+            },
+            {
+              "letter": "b",
+              "content": "Học phần tự chọn là học phần chứa đựng những nội dung kiến thức cần thiết, nhưng sinh viên được tự chọn theo hướng dẫn của trường nhằm đa dạng hóa hướng chuyên môn hoặc được tự chọn tùy ý để tích lũy đủ số học phần quy định cho mỗi chương trình."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Tín chỉ được sử dụng để tính khối lượng học tập của sinh viên. Một tín chỉ được quy định bằng 15 tiết học lý thuyết, 30 - 45 tiết thực hành, thí nghiệm hoặc thảo luận, 45 - 90 giờ thực tập tại cơ sở, 45 - 60 giờ làm tiểu luận, bài tập lớn hoặc đồ án, khóa luận tốt nghiệp.\n\nĐối với những học phần lý thuyết hoặc thực hành, thí nghiệm, để tiếp thu được một tín chỉ sinh viên phải dành ít nhất 30 giờ chuẩn bị cá nhân.\n\nHiệu trưởng các trường quy định cụ thể số tiết, số giờ đối với từng học phần cho phù hợp với đặc điểm của trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Hiệu trưởng quy định việc tính số giờ giảng dạy của giảng viên cho các học phần trên cơ sở số giờ giảng dạy trên lớp, số giờ thực hành, thực tập, số giờ chuẩn bị khối lượng tự học cho sinh viên, đánh giá kết quả tự học của sinh viên và số giờ tiếp xúc sinh viên ngoài giờ lên lớp.",
+          "points": [],
+          "references": [],
+          "supersedes": [
+            {
+              "action": "amends",
+              "target_document_number": "57/2012/TT-BGDĐT",
+              "target_date": null,
+              "target_scope": "Khoản 4 Điều 3"
+            }
+          ],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Một tiết học được tính bằng 50 phút.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương I NHỮNG QUY ĐỊNH CHUNG",
+      "number": 4,
+      "number_suffix": null,
+      "title": "Thời gian hoạt động giảng dạy",
+      "clauses": [
+        {
+          "number": null,
+          "content": "Thời gian hoạt động giảng dạy của trường được tính từ 8 giờ đến 20 giờ hàng ngày. Tùy theo tình hình thực tế của trường, Hiệu trưởng quy định cụ thể thời gian hoạt động giảng dạy của trường.\n\nTùy theo số lượng sinh viên, số lớp học cần tổ chức và điều kiện cơ sở vật chất của trường, trưởng phòng đào tạo sắp xếp thời khóa biểu hàng ngày cho các lớp.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương I NHỮNG QUY ĐỊNH CHUNG",
+      "number": 5,
+      "number_suffix": null,
+      "title": "Đánh giá kết quả học tập",
+      "clauses": [
+        {
+          "number": null,
+          "content": "Kết quả học tập của sinh viên được đánh giá sau từng học kỳ qua các tiêu chí sau:",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "1",
+          "content": "Số tín chỉ của các học phần mà sinh viên đăng ký học vào đầu mỗi học kỳ (gọi tắt là khối lượng học tập đăng ký).",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Điểm trung bình chung học kỳ là điểm trung bình có trọng số của các học phần mà sinh viên đăng ký học trong học kỳ đó, với trọng số là số tín chỉ tương ứng của từng học phần.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Khối lượng kiến thức tích lũy là khối lượng tính bằng tổng số tín chỉ của những học phần đã được đánh giá theo thang điểm chữ A, B, C, D tính từ đầu khóa học.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Điểm trung bình chung tích lũy là điểm trung bình của các học phần và được đánh giá bằng các điểm chữ A, B, C, D mà sinh viên đã tích lũy được, tính từ đầu khóa học cho tới thời điểm được xem xét vào lúc kết thúc mỗi học kỳ.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương II TỔ CHỨC ĐÀO TẠO",
+      "number": 6,
+      "number_suffix": null,
+      "title": "Thời gian và kế hoạch đào tạo",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Các trường tổ chức đào tạo theo khóa học, năm học và học kỳ.",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Khóa học là thời gian thiết kế để sinh viên hoàn thành một chương trình cụ thể. Tùy thuộc chương trình, khóa học được quy định như sau:\n- Đào tạo trình độ cao đẳng được thực hiện từ hai đến ba năm học tùy theo ngành nghề đào tạo đối với người có bằng tốt nghiệp trung học phổ thông hoặc bằng tốt nghiệp trung cấp; từ một năm rưỡi đến hai năm học đối với người có bằng tốt nghiệp trung cấp cùng ngành đào tạo;\n- Đào tạo trình độ đại học được thực hiện từ bốn đến sáu năm học tùy theo ngành nghề đào tạo đối với người có bằng tốt nghiệp trung học phổ thông hoặc bằng tốt nghiệp trung cấp từ hai năm rưỡi đến bốn năm học đối với người có bằng tốt nghiệp trung cấp cùng ngành đào tạo; từ một năm rưỡi đến hai năm học đối với người có bằng tốt nghiệp cao đẳng cùng ngành đào tạo."
+            },
+            {
+              "letter": "b",
+              "content": "Một năm học có hai học kỳ chính, mỗi học kỳ chính có ít nhất 15 tuần thực học và 3 tuần thi. Ngoài hai học kỳ chính, Hiệu trưởng xem xét quyết định tổ chức thêm một kỳ học phụ để sinh viên có điều kiện được học lại, học bù hoặc học vượt. Mỗi học kỳ phụ có ít nhất 5 tuần thực học và 1 tuần thi."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Căn cứ vào khối lượng và nội dung kiến thức tối thiểu quy định cho các chương trình, Hiệu trưởng dự kiến phân bổ số học phần cho từng năm học, từng học kỳ.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Thời gian tối đa hoàn thành chương trình bao gồm: thời gian thiết kế cho chương trình quy định tại khoản 1 của Điều này, cộng với 2 học kỳ đối với các khóa học dưới 3 năm; 4 học kỳ đối với các khóa học từ 3 đến dưới 5 năm; 6 học kỳ đối với các khóa học từ 5 đến 6 năm.\n\nTùy theo điều kiện đào tạo của nhà trường, Hiệu trưởng quy định thời gian tối đa cho mỗi chương trình, nhưng không được vượt quá hai lần so với thời gian thiết kế cho chương trình đó.\n\nCác đối tượng được hưởng chính sách ưu tiên theo quy định tại Quy chế tuyển sinh đại học, cao đẳng hệ chính quy không bị hạn chế về thời gian tối đa để hoàn thành chương trình.",
+          "points": [],
+          "references": [
+            "Quy chế tuyển sinh đại học, cao đẳng hệ chính quy"
+          ],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương II TỔ CHỨC ĐÀO TẠO",
+      "number": 7,
+      "number_suffix": null,
+      "title": "Đăng ký nhập học",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Khi đăng ký nhập học sinh viên phải nộp các giấy tờ theo quy định tại Quy chế tuyển sinh đại học, cao đẳng hệ chính quy hiện hành. Tất cả giấy tờ khi sinh viên nhập học phải được xếp vào túi hồ sơ của từng cá nhân và được quản lý tại đơn vị do Hiệu trưởng quy định.",
+          "points": [],
+          "references": [
+            "Quy chế tuyển sinh đại học, cao đẳng hệ chính quy hiện hành"
+          ],
+          "supersedes": [
+            {
+              "action": "amends",
+              "target_document_number": "57/2012/TT-BGDĐT",
+              "target_date": null,
+              "target_scope": "Khoản 1 Điều 7"
+            }
+          ],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Sau khi xem xét thấy đủ điều kiện nhập học, phòng đào tạo trình Hiệu trưởng ký quyết định công nhận người đến học là sinh viên chính thức của trường và cấp cho họ:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Thẻ sinh viên;"
+            },
+            {
+              "letter": "b",
+              "content": "Sổ đăng ký học tập;"
+            },
+            {
+              "letter": "c",
+              "content": "Phiếu nhận cố vấn học tập."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Mọi thủ tục đăng ký nhập học phải được hoàn thành trong thời hạn theo quy định tại Quy chế tuyển sinh đại học, cao đẳng hệ chính quy hiện hành.",
+          "points": [],
+          "references": [
+            "Quy chế tuyển sinh đại học, cao đẳng hệ chính quy hiện hành"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Sinh viên nhập học phải được trường cung cấp đầy đủ các thông tin về mục tiêu, nội dung và kế hoạch học tập của các chương trình, quy chế đào tạo, nghĩa vụ và quyền lợi của sinh viên.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương II TỔ CHỨC ĐÀO TẠO",
+      "number": 8,
+      "number_suffix": null,
+      "title": "Sắp xếp sinh viên vào học các chương trình hoặc ngành đào tạo",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Đối với những trường xác định điểm trúng tuyển theo chương trình (hoặc theo ngành đào tạo) trong kỳ thi tuyển sinh, thì những thí sinh đạt yêu cầu xét tuyển được trường sắp xếp vào học các chương trình (hoặc ngành đào tạo) đã đăng ký.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Đối với những trường xác định điểm trúng tuyển theo nhóm chương trình (hoặc theo nhóm ngành đào tạo) trong kỳ thi tuyển sinh, đầu khóa học trường công bố công khai chỉ tiêu đào tạo cho từng chương trình (hoặc từng ngành đào tạo). Căn cứ vào đăng ký chọn chương trình (hoặc ngành đào tạo), điểm thi tuyển sinh và kết quả học tập, trường sắp xếp sinh viên vào các chương trình (hoặc ngành đào tạo). Mỗi sinh viên được đăng ký một số nguyện vọng chọn chương trình (hoặc ngành đào tạo) theo thứ tự ưu tiên. Hiệu trưởng quy định số lượng và tiêu chí cụ thể đối với từng chương trình (hoặc ngành đào tạo) để sinh viên đăng ký.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG II TỔ CHỨC ĐÀO TẠO",
+      "number": 9,
+      "number_suffix": null,
+      "title": "Tổ chức lớp học",
+      "clauses": [
+        {
+          "number": null,
+          "content": "Lớp học được tổ chức theo từng học phần dựa vào đăng ký khối lượng học tập của sinh viên ở từng học kỳ. Hiệu trưởng quy định số lượng sinh viên tối thiểu cho mỗi lớp học tùy theo từng loại học phần được giảng dạy trong trường. Nếu số lượng sinh viên đăng ký thấp hơn số lượng tối thiểu quy định thì lớp học sẽ không được tổ chức và sinh viên phải đăng ký chuyển sang học những học phần khác có lớp, nếu chưa đảm bảo đủ quy định về khối lượng học tập tối thiểu cho mỗi học kỳ.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG II TỔ CHỨC ĐÀO TẠO",
+      "number": 10,
+      "number_suffix": null,
+      "title": "Đăng ký khối lượng học tập",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Đầu mỗi năm học, trường phải thông báo lịch trình học dự kiến cho từng chương trình trong từng học kỳ, danh sách các học phần bắt buộc và tự chọn dự kiến sẽ dạy, đề cương chi tiết, điều kiện tiên quyết để được đăng ký học cho từng học phần, lịch kiểm tra và thi, hình thức kiểm tra và thi đối với các học phần.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Trước khi bắt đầu mỗi học kỳ, tùy theo khả năng và điều kiện học tập của bản thân, từng sinh viên phải đăng ký học các học phần dự định sẽ học trong học kỳ đó với phòng đào tạo của trường. Có 3 hình thức đăng ký các học phần sẽ học trong mỗi học kỳ: đăng ký sớm, đăng ký bình thường và đăng ký muộn.\nTùy điều kiện đào tạo của từng trường, Hiệu trưởng xem xét, quyết định các hình thức đăng ký thích hợp.",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Đăng ký sớm là hình thức đăng ký được thực hiện trước thời điểm bắt đầu học kỳ 2 tháng;"
+            },
+            {
+              "letter": "b",
+              "content": "Đăng ký bình thường là hình thức đăng ký được thực hiện trước thời điểm bắt đầu học kỳ 2 tuần;"
+            },
+            {
+              "letter": "c",
+              "content": "Đăng ký muộn là hình thức đăng ký được thực hiện trong 2 tuần đầu của học kỳ chính hoặc trong tuần đầu của học kỳ phụ cho những sinh viên muốn đăng ký học thêm hoặc đăng ký học đổi sang học phần khác khi không có lớp."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Khối lượng học tập tối thiểu mà mỗi sinh viên phải đăng ký trong mỗi học kỳ được quy định như sau:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "14 tín chỉ cho mỗi học kỳ, trừ học kỳ cuối khóa học, đối với những sinh viên được xếp hạng học lực bình thường;"
+            },
+            {
+              "letter": "b",
+              "content": "10 tín chỉ cho mỗi học kỳ, trừ học kỳ cuối khóa học, đối với những sinh viên đang trong thời gian bị xếp hạng học lực yếu."
+            },
+            {
+              "letter": "c",
+              "content": "Không quy định khối lượng học tập tối thiểu đối với sinh viên ở học kỳ phụ."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Sinh viên đang trong thời gian bị xếp hạng học lực yếu chỉ được đăng ký khối lượng học tập không quá 14 tín chỉ cho mỗi học kỳ. Không hạn chế khối lượng đăng ký học tập của những sinh viên xếp hạng học lực bình thường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Việc đăng ký các học phần sẽ học cho từng học kỳ phải bảo đảm điều kiện tiên quyết của từng học phần và trình tự học tập của mỗi chương trình cụ thể.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "6",
+          "content": "Phòng đào tạo của trường chỉ nhận đăng ký khối lượng học tập của sinh viên ở mỗi học kỳ khi đã có chữ ký chấp thuận của cố vấn học tập trong sổ đăng ký học tập hoặc theo quy định của Hiệu trưởng. Khối lượng đăng ký học tập của sinh viên theo từng học kỳ phải được ghi vào phiếu đăng ký học do phòng đào tạo của trường lưu giữ.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG II TỔ CHỨC ĐÀO TẠO",
+      "number": 11,
+      "number_suffix": null,
+      "title": "Rút bớt học phần đã đăng ký",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Việc rút bớt học phần trong khối lượng học tập đã đăng ký được thực hiện sau 2 tuần kể từ đầu học kỳ chính, sau 1 tuần kể từ đầu học kỳ phụ. Tùy theo điều kiện cụ thể của trường, Hiệu trưởng quy định thời hạn tối đa được rút bớt học phần trong khối lượng học tập đã đăng ký. Ngoài thời hạn quy định, học phần vẫn được giữ nguyên trong phiếu đăng ký học và nếu sinh viên không đi học học phần này sẽ được xem như tự ý bỏ học và phải nhận điểm F.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Điều kiện rút bớt các học phần đã đăng ký: \nSinh viên chỉ được phép bỏ lớp đối với học phần xin rút bớt, sau khi giảng viên phụ trách nhận giấy báo của phòng đào tạo.",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Sinh viên phải tự viết đơn gửi phòng đào tạo của trường;"
+            },
+            {
+              "letter": "b",
+              "content": "Được cố vấn học tập chấp thuận hoặc theo quy định của Hiệu trưởng;"
+            },
+            {
+              "letter": "c",
+              "content": "Không vi phạm khoản 3 Điều 10 của Quy chế này."
+            }
+          ],
+          "references": [
+            "khoản 3 Điều 10 của Quy chế này"
+          ],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG II TỔ CHỨC ĐÀO TẠO",
+      "number": 12,
+      "number_suffix": null,
+      "title": "Đăng ký học lại",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Sinh viên có học phần bắt buộc bị điểm F phải đăng ký học lại học phần đó ở một trong các học kỳ tiếp theo cho đến khi đạt điểm A, B, C hoặc D.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Sinh viên có học phần tự chọn bị điểm F phải đăng ký học lại học phần đó hoặc học đổi sang học phần tự chọn tương đương khác.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Ngoài các trường hợp quy định tại khoản 1 và khoản 2 của Điều này, sinh viên được quyền đăng ký học lại hoặc học đổi sang học phần khác đối với các học phần bị điểm D để cải thiện điểm trung bình chung tích lũy.",
+          "points": [],
+          "references": [
+            "khoản 1 và khoản 2 của Điều này"
+          ],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG II TỔ CHỨC ĐÀO TẠO",
+      "number": 13,
+      "number_suffix": null,
+      "title": "Nghỉ ốm",
+      "clauses": [
+        {
+          "number": null,
+          "content": "Sinh viên xin nghỉ ốm trong quá trình học hoặc trong đợt thi, phải viết đơn xin phép gửi trưởng khoa trong vòng một tuần kể từ ngày ốm, kèm theo giấy chứng nhận của cơ quan y tế trường, hoặc y tế địa phương hoặc của bệnh viện.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG II TỔ CHỨC ĐÀO TẠO",
+      "number": 14,
+      "number_suffix": null,
+      "title": "Xếp hạng năm đào tạo và học lực",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Sau mỗi học kỳ, căn cứ vào khối lượng kiến thức tích lũy, sinh viên được xếp hạng năm đào tạo: sinh viên năm thứ nhất, sinh viên năm thứ hai, sinh viên năm thứ ba, sinh viên năm thứ tư, sinh viên năm thứ năm, sinh viên năm thứ sáu. Tùy thuộc khối lượng của từng chương trình quy định tại khoản 4 Điều 2 của Quy chế này, Hiệu trưởng quy định cụ thể giới hạn khối lượng kiến thức để chuyển xếp hạng năm đào tạo.",
+          "points": [],
+          "references": [
+            "khoản 4 Điều 2 của Quy chế này"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Sau mỗi học kỳ, căn cứ vào điểm trung bình chung tích lũy, sinh viên được xếp hạng về học lực như sau:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Hạng bình thường: Nếu điểm trung bình chung tích lũy đạt từ 2,00 trở lên;"
+            },
+            {
+              "letter": "b",
+              "content": "Hạng yếu: Nếu điểm trung bình chung tích lũy đạt dưới 2,00, nhưng chưa rơi vào trường hợp bị buộc thôi học."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Kết quả học tập trong học kỳ phụ được gộp vào kết quả học tập trong học kỳ chính ngay trước học kỳ phụ để xếp hạng sinh viên về học lực.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG II TỔ CHỨC ĐÀO TẠO",
+      "number": 15,
+      "number_suffix": null,
+      "title": "Nghỉ học tạm thời",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Sinh viên được quyền viết đơn gửi Hiệu trưởng xin nghỉ học tạm thời và bảo lưu kết quả đã học trong các trường hợp sau:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Được điều động vào các lực lượng vũ trang;"
+            },
+            {
+              "letter": "b",
+              "content": "Bị ốm hoặc tai nạn phải điều trị thời gian dài, nhưng phải có giấy xác nhận của cơ quan y tế;"
+            },
+            {
+              "letter": "c",
+              "content": "Vì nhu cầu cá nhân. Trường hợp này, sinh viên phải học ít nhất một học kỳ ở trường, không rơi vào các trường hợp bị buộc thôi học quy định tại Điều 16 của Quy chế này và phải đạt điểm trung bình chung tích lũy không dưới 2,00. Thời gian nghỉ học tạm thời vì nhu cầu cá nhân phải được tính vào thời gian học chính thức quy định tại khoản 3 Điều 6 của Quy chế này."
+            }
+          ],
+          "references": [
+            "Điều 16 của Quy chế này",
+            "khoản 3 Điều 6 của Quy chế này"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Sinh viên nghỉ học tạm thời, khi muốn trở lại học tiếp tại trường, phải viết đơn gửi Hiệu trưởng ít nhất một tuần trước khi bắt đầu học kỳ mới.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG II TỔ CHỨC ĐÀO TẠO",
+      "number": 16,
+      "number_suffix": null,
+      "title": "Cảnh báo kết quả học tập, buộc thôi học",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Cảnh báo kết quả học tập được thực hiện theo từng học kỳ, nhằm giúp cho sinh viên có kết quả học tập kém biết và lập phương án học tập thích hợp để có thể tốt nghiệp trong thời hạn tối đa được phép theo học chương trình. Việc cảnh báo kết quả học tập của sinh viên được dựa trên các điều kiện sau:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Điểm trung bình chung tích lũy đạt dưới 1,20 đối với sinh viên năm thứ nhất, dưới 1,40 đối với sinh viên năm thứ hai, dưới 1,60 đối với sinh viên năm thứ ba hoặc dưới 1,80 đối với sinh viên các năm tiếp theo và cuối khóa;"
+            },
+            {
+              "letter": "b",
+              "content": "Điểm trung bình chung học kỳ đạt dưới 0,80 đối với học kỳ đầu của khóa học, dưới 1,00 đối với các học kỳ tiếp theo;"
+            },
+            {
+              "letter": "c",
+              "content": "Tổng số tín chỉ của các học phần bị điểm F còn tồn đọng tính từ đầu khóa học đến thời điểm xét vượt quá 24 tín chỉ."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Sau mỗi học kỳ, sinh viên bị buộc thôi học nếu thuộc một trong những trường hợp sau đây:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Có số lần cảnh báo kết quả học tập vượt quá giới hạn theo quy định của Hiệu trưởng;"
+            },
+            {
+              "letter": "b",
+              "content": "Vượt quá thời gian tối đa được phép học tại trường quy định tại khoản 3 Điều 6 của Quy chế này;"
+            },
+            {
+              "letter": "c",
+              "content": "Bị kỷ luật lần thứ hai vì lý do đi thi hộ hoặc nhờ người thi hộ theo quy định tại khoản 2 Điều 29 của Quy chế này hoặc bị kỷ luật ở mức xóa tên khỏi danh sách sinh viên của trường."
+            }
+          ],
+          "references": [
+            "khoản 3 Điều 6 của Quy chế này",
+            "khoản 2 Điều 29 của Quy chế này"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Chậm nhất là một tháng sau khi sinh viên có quyết định buộc thôi học, trường phải thông báo trả về địa phương nơi sinh viên có hộ khẩu thường trú. Trường hợp tại trường sinh viên vừa theo học hoặc tại trường khác có các chương trình đào tạo ở trình độ thấp hơn hoặc chương trình giáo dục thường xuyên tương ứng, thì những sinh viên thuộc diện bị buộc thôi học quy định tại các điểm a, b khoản 2 của Điều này được quyền xin xét chuyển qua các chương trình đó và được bảo lưu một phần kết quả học tập ở chương trình cũ. Hiệu trưởng xem xét quyết định cho bảo lưu kết quả học tập đối với từng trường hợp cụ thể.",
+          "points": [],
+          "references": [
+            "các điểm a, b khoản 2 của Điều này"
+          ],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG II TỔ CHỨC ĐÀO TẠO",
+      "number": 17,
+      "number_suffix": null,
+      "title": "Học cùng lúc hai chương trình",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Học cùng lúc hai chương trình dành cho sinh viên có đủ điều kiện theo quy định tại khoản 2 Điều này và có nhu cầu đăng ký học thêm một chương trình thứ hai để khi tốt nghiệp được cấp hai văn bằng.",
+          "points": [],
+          "references": [
+            "khoản 2 Điều này"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Điều kiện để học cùng lúc hai chương trình:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Ngành đào tạo chính ở chương trình thứ hai phải khác ngành đào tạo chính ở chương trình thứ nhất;"
+            },
+            {
+              "letter": "b",
+              "content": "Sau khi đã kết thúc học kỳ thứ nhất năm học đầu tiên của chương trình thứ nhất và sinh viên không thuộc diện xếp hạng học lực yếu;"
+            },
+            {
+              "letter": "c",
+              "content": "Trong quá trình sinh viên học cùng lúc hai chương trình, nếu điểm trung bình chung học kỳ đạt dưới 2,00 thì phải dừng học thêm chương trình thứ hai ở học kỳ tiếp theo."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Thời gian tối đa được phép học đối với sinh viên học cùng lúc hai chương trình là thời gian tối đa quy định cho chương trình thứ nhất, quy định tại khoản 3 Điều 6 của Quy chế này. Khi học chương trình thứ hai, sinh viên được bảo lưu điểm của những học phần có nội dung và khối lượng kiến thức tương đương có trong chương trình thứ nhất.",
+          "points": [],
+          "references": [
+            "khoản 3 Điều 6 của Quy chế này"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Sinh viên chỉ được xét tốt nghiệp chương trình thứ hai, nếu có đủ điều kiện tốt nghiệp ở chương trình thứ nhất.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG II TỔ CHỨC ĐÀO TẠO",
+      "number": 18,
+      "number_suffix": null,
+      "title": "Chuyển trường",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Sinh viên được xét chuyển trường nếu có các điều kiện sau đây:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Trong thời gian học tập, nếu gia đình chuyển nơi cư trú hoặc sinh viên có hoàn cảnh khó khăn, cần thiết phải chuyển đến trường gần nơi cư trú của gia đình để thuận lợi trong học tập;"
+            },
+            {
+              "letter": "b",
+              "content": "Xin chuyển đến trường có cùng ngành hoặc thuộc cùng nhóm ngành với ngành đào tạo mà sinh viên đang học;"
+            },
+            {
+              "letter": "c",
+              "content": "Được sự đồng ý của Hiệu trưởng trường xin chuyển đi và trường xin chuyển đến;"
+            },
+            {
+              "letter": "d",
+              "content": "Không thuộc một trong các trường hợp không được phép chuyển trường quy định tại khoản 2 Điều này."
+            }
+          ],
+          "references": [
+            "khoản 2 Điều này"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Sinh viên không được phép chuyển trường trong các trường hợp sau:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Sinh viên đã tham dự kỳ thi tuyển sinh theo đề thi chung, nhưng không trúng tuyển vào trường hoặc có kết quả thi thấp hơn điểm trúng tuyển của trường xin chuyển đến;"
+            },
+            {
+              "letter": "b",
+              "content": "Sinh viên thuộc diện nằm ngoài vùng tuyển quy định của trường xin chuyển đến;"
+            },
+            {
+              "letter": "c",
+              "content": "Sinh viên năm thứ nhất và năm cuối khóa;"
+            },
+            {
+              "letter": "d",
+              "content": "Sinh viên đang trong thời gian bị kỷ luật từ cảnh cáo trở lên."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Thủ tục chuyển trường:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Sinh viên xin chuyển trường phải làm hồ sơ xin chuyển trường theo quy định của nhà trường;"
+            },
+            {
+              "letter": "b",
+              "content": "Hiệu trưởng trường có sinh viên xin chuyển đến quyết định tiếp nhận hoặc không tiếp nhận, quyết định việc học tập tiếp tục của sinh viên, công nhận các học phần mà sinh viên chuyển đến được chuyển đổi kết quả và số học phần phải học bổ sung, trên cơ sở so sánh chương trình ở trường sinh viên xin chuyển đi và trường xin chuyển đến."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG III KIỂM TRA VÀ THI HỌC PHẦN",
+      "number": 19,
+      "number_suffix": null,
+      "title": "Đánh giá học phần",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Đối với các học phần chỉ có lý thuyết hoặc có cả lý thuyết và thực hành. Tùy theo tính chất của học phần, điểm tổng hợp đánh giá học phần (sau đây gọi tắt là điểm học phần) được tính căn cứ vào một phần hoặc tất cả các điểm đánh giá bộ phận, bao gồm: điểm kiểm tra thường xuyên trong quá trình học tập; điểm đánh giá nhận thức và thái độ tham gia thảo luận; điểm đánh giá phần thực hành; điểm chuyên cần; điểm thi giữa học phần; điểm tiểu luận và điểm thi kết thúc học phần, trong đó điểm thi kết thúc học phần là bắt buộc cho mọi trường hợp và có trọng số không dưới 50%. Việc lựa chọn các hình thức đánh giá bộ phận và trọng số của các điểm đánh giá bộ phận, cũng như cách tính điểm tổng hợp đánh giá học phần do giảng viên đề xuất, được Hiệu trưởng phê duyệt và phải được quy định trong đề cương chi tiết của học phần.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Đối với các học phần thực hành: Sinh viên phải tham dự đầy đủ các bài thực hành. Điểm trung bình cộng của điểm các bài thực hành trong học kỳ được làm tròn đến một chữ số thập phân là điểm của học phần thực hành.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Giảng viên phụ trách học phần trực tiếp ra đề thi, đề kiểm tra và cho điểm đánh giá bộ phận, trừ bài thi kết thúc học phần.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG III KIỂM TRA VÀ THI HỌC PHẦN",
+      "number": 20,
+      "number_suffix": null,
+      "title": "Tổ chức kỳ thi kết thúc học phần",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Cuối mỗi học kỳ, trường tổ chức một kỳ thi chính và nếu có điều kiện, tổ chức thêm một kỳ thi phụ để thi kết thúc học phần. Kỳ thi phụ dành cho những sinh viên không tham dự kỳ thi chính hoặc có học phần bị điểm F ở kỳ thi chính và được tổ chức sớm nhất là hai tuần sau kỳ thi chính.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Thời gian dành cho ôn thi mỗi học phần tỷ lệ thuận với số tín chỉ của học phần đó, ít nhất là 2/3 ngày cho một tín chỉ. Hiệu trưởng quy định cụ thể thời gian dành cho ôn thi và thời gian thi cho các kỳ thi.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG III KIỂM TRA VÀ THI HỌC PHẦN",
+      "number": 21,
+      "number_suffix": null,
+      "title": "Ra đề thi, hình thức thi, chấm thi và số lần được dự thi kết thúc học phần",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Đề thi kết thúc học phần phải phù hợp với nội dung học phần đã quy định trong chương trình. Việc ra đề thi hoặc lấy từ ngân hàng đề thi được thực hiện theo quy định của Hiệu trưởng.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Hình thức thi kết thúc học phần có thể là thi viết (trắc nghiệm hoặc tự luận), vấn đáp, viết tiểu luận, làm bài tập lớn, hoặc kết hợp giữa các hình thức trên. Hiệu trưởng duyệt các hình thức thi thích hợp cho từng học phần.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Việc chấm thi kết thúc các học phần chỉ có lý thuyết và việc chấm tiểu luận, bài tập lớn phải do hai giảng viên đảm nhiệm.\nHiệu trưởng quy định việc bảo quản các bài thi, quy trình chấm thi và lưu giữ các bài thi sau khi chấm. Thời gian lưu giữ các bài thi viết, tiểu luận, bài tập lớn ít nhất là hai năm, kể từ ngày thi hoặc ngày nộp tiểu luận, bài tập lớn.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Thi vấn đáp kết thúc học phần phải do hai giảng viên thực hiện. Điểm thi vấn đáp được công bố công khai sau mỗi buổi thi. Trong trường hợp hai giảng viên chấm thi không thống nhất được điểm, chấm thi các giảng viên chấm thi trình trưởng bộ môn hoặc trưởng khoa quyết định.\nCác điểm thi kết thúc học phần và điểm học phần phải ghi vào bảng điểm theo mẫu thống nhất của trường, có chữ ký của cả hai giảng viên chấm thi và làm thành ba bản. Một bản lưu tại bộ môn, một bản gửi về văn phòng khoa và một bản gửi về phòng đào tạo của trường, chậm nhất một tuần sau khi kết thúc chấm thi học phần.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Sinh viên vắng mặt trong kỳ thi kết thúc học phần, nếu không có lý do chính đáng coi như đã dự thi một lần và phải nhận điểm 0 ở kỳ thi chính. Những sinh viên này khi được trưởng khoa cho phép được dự thi một lần ở kỳ thi phụ ngay sau đó (nếu có).",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "6",
+          "content": "Sinh viên vắng mặt có lý do chính đáng ở kỳ thi chính, nếu được trưởng khoa cho phép, được dự thi ở kỳ thi phụ ngay sau đó (nếu có), điểm thi kết thúc học phần được coi là điểm thi lần đầu. Trường hợp không có kỳ thi phụ hoặc thi không đạt trong kỳ thi phụ nhưng sinh viên này sẽ phải dự thi tại các kỳ thi kết thúc học phần ở các học kỳ sau hoặc học kỳ phụ.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG III KIỂM TRA VÀ THI HỌC PHẦN",
+      "number": 22,
+      "number_suffix": null,
+      "title": "Cách tính điểm đánh giá bộ phận, điểm học phần",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Điểm đánh giá bộ phận và điểm thi kết thúc học phần được chấm theo thang điểm 10 (từ 0 đến 10), làm tròn đến một chữ số thập phân.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Điểm học phần là tổng điểm của tất cả các điểm đánh giá bộ phận của học phần nhân với trọng số tương ứng. Điểm học phần làm tròn đến một chữ số thập phân, sau đó được chuyển thành điểm chữ như sau:\na) Loại đạt: A (8,5 - 10) Giỏi; B (7,0 - 8,4) Khá; C (5,5 - 6,9) Trung bình; D (4,0 - 5,4) Trung bình yếu\nb) Loại không đạt: F (dưới 4,0) Kém\nc) Đối với những học phần chưa đủ cơ số để đưa vào tính điểm trung bình chung học kỳ, khi xếp mức đánh giá được sử dụng các ký hiệu sau: I Chưa đủ dữ liệu đánh giá. X Chưa nhận được kết quả thi.\nd) Đối với những học phần được nhà trường cho phép chuyển điểm, khi xếp mức đánh giá được sử dụng ký hiệu R viết kèm với kết quả.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Việc xếp loại các mức điểm A, B, C, D, F được áp dụng cho các trường hợp sau đây:\na) Đối với những học phần mà sinh viên đã có đủ điểm đánh giá bộ phận, kể cả trường hợp bỏ học, bỏ kiểm tra hoặc bỏ thi không có lý do phải nhận điểm 0.\nb) Chuyển đổi từ mức điểm I qua, sau khi đã có các kết quả đánh giá bộ phận mà trước đó sinh viên được giảng viên cho phép nợ.\nc) Chuyển đổi từ các trường hợp X qua.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Việc xếp loại ở mức điểm F ngoài những trường hợp như đã nêu ở khoản 3 Điều này, còn áp dụng cho trường hợp sinh viên vi phạm nội quy thi, có quyết định phải nhận mức điểm F.",
+          "points": [],
+          "references": [
+            "khoản 3 Điều này"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Việc xếp loại theo mức điểm I được áp dụng cho các trường hợp sau đây:\na) Trong thời gian học hoặc trong thời gian thi kết thúc học kỳ, sinh viên bị ốm hoặc tai nạn không thể dự kiểm tra hoặc thi, nhưng phải được trưởng khoa cho phép.\nb) Sinh viên không thể dự kiểm tra bộ phận hoặc thi vì những lý do khách quan, được trưởng khoa chấp thuận.\nTrừ các trường hợp đặc biệt do Hiệu trưởng quy định, trước khi bắt đầu học kỳ mới kế tiếp, sinh viên nhận mức điểm I phải trả xong các nội dung kiểm tra bộ phận còn nợ để được chuyển điểm. Trường hợp sinh viên chưa trả nợ và chưa chuyển điểm nhưng không rơi vào trường hợp bị buộc thôi học thì vẫn được học tiếp ở các học kỳ kế tiếp.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "6",
+          "content": "Việc xếp loại theo mức điểm X được áp dụng đối với những học phần mà phòng đào tạo của trường chưa nhận được báo cáo kết quả học tập của sinh viên từ khoa chuyển lên.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "7",
+          "content": "Ký hiệu R được áp dụng cho các trường hợp sau đây:\na) Điểm học phần được đánh giá ở các mức điểm A, B, C, D trong đợt đánh giá đầu học kỳ (nếu có) đối với một số học phần được phép thi sớm để giúp sinh viên học vượt;\nb) Những học phần được công nhận kết quả, khi sinh viên chuyển từ trường khác đến hoặc chuyển đổi giữa các chương trình.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "CHƯƠNG III KIỂM TRA VÀ THI HỌC PHẦN",
+      "number": 23,
+      "number_suffix": null,
+      "title": "Cách tính điểm trung bình chung",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Để tính điểm trung bình chung học kỳ và điểm trung bình chung tích lũy, mức điểm chữ của mỗi học phần phải được quy đổi qua điểm số như sau:\nA tương ứng với 4\nB tương ứng với 3\nC tương ứng với 2\nD tương ứng với 1\nF tương ứng với 0\nTrường hợp sử dụng thang điểm chữ có nhiều mức, Hiệu trưởng quy định quy đổi các mức điểm chữ đó qua các điểm số thích hợp, với một chữ số thập phân.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Điểm trung bình chung học kỳ và điểm trung bình chung tích lũy được tính theo công thức sau và được làm tròn đến 2 chữ số thập phân:\nA = (∑ᵢ₌₁ⁿ aᵢ × nᵢ) / (∑ᵢ₌₁ⁿ nᵢ)\nTrong đó:\nA là điểm trung bình chung học kỳ hoặc điểm trung bình chung tích lũy;\naᵢ là điểm của học phần thứ i;\nnᵢ là số tín chỉ của học phần thứ i;\nn là tổng số học phần.\nĐiểm trung bình chung học kỳ để xét học bổng, khen thưởng sau mỗi học kỳ chỉ tính theo kết quả thi kết thúc học phần ở lần thi thứ nhất. Điểm trung bình chung học kỳ và điểm trung bình chung tích lũy để xét thôi học, xếp hạng học lực sinh viên và xếp hạng tốt nghiệp được tính theo điểm thi kết thúc học phần cao nhất trong các lần thi.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    }
+  ]
+}

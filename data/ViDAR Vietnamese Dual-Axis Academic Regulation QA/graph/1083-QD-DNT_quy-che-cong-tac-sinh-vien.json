@@ -1,0 +1,1690 @@
+{
+  "doc_id": "1083-QD-DNT_quy-che-cong-tac-sinh-vien",
+  "source_file": "1083-QD-DNT_quy-che-cong-tac-sinh-vien.pdf",
+  "page_count": 19,
+  "pages_with_error": [],
+  "document": {
+    "document_number": "1083/QĐ-ĐNT",
+    "issued_date": "2022-09-06",
+    "title": "Về việc ban hành Quy chế công tác sinh viên hệ chính quy Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh",
+    "issuing_body": "Hiệu trưởng Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh",
+    "legal_basis": [
+      {
+        "document_number": "616/TTg",
+        "date": "1994-10-26",
+        "content": "về việc thành lập Trường Đại học Dân lập Ngoại ngữ - Tin học TP. Hồ Chí Minh"
+      },
+      {
+        "document_number": "1757/QĐ-TTg",
+        "date": "2015-10-15",
+        "content": "về việc chuyển đổi Trường Đại học Ngoại ngữ - Tin học TP. Hồ Chí Minh từ loại hình dân lập sang loại hình tư thục"
+      },
+      {
+        "document_number": "70/2014/QĐ-TTg",
+        "date": "2014-12-10",
+        "content": "về việc ban hành Điều lệ trường đại học"
+      },
+      {
+        "document_number": "99/2019/NĐ-CP",
+        "date": "2019-12-30",
+        "content": "quy định chi tiết và hướng dẫn thi hành một số điều của Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học"
+      },
+      {
+        "document_number": "10/2016/TT-BGDĐT",
+        "date": "2016-04-05",
+        "content": "Quy chế công tác sinh viên đối với chương trình đào tạo đại học hệ chính quy ban hành kèm theo thông tư số 10/2016/TT-BGDĐT ngày 05/4/2016 của Bộ trưởng Bộ Giáo dục và Đào tạo"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "chapter": null,
+      "number": 1,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Ban hành kèm theo Quyết định này là Quy chế công tác sinh viên hệ chính quy Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 2,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Quyết định này thay thế Quyết định số 341/QĐ-ĐNT ngày 12/12/2018 của Hiệu trưởng về việc ban hành quy chế công tác sinh viên hệ chính quy Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh.",
+          "points": [],
+          "references": [],
+          "supersedes": [
+            {
+              "action": "replaces",
+              "target_document_number": "341/QĐ-ĐNT",
+              "target_date": "2018-12-12",
+              "target_scope": null
+            }
+          ],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 3,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Trưởng các đơn vị trực thuộc Trường và sinh viên toàn Trường chịu trách nhiệm thi hành Quyết định này. Quyết định có hiệu lực thi hành kể từ ngày ký./.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương I\nNHỮNG QUY ĐỊNH CHUNG",
+      "number": 1,
+      "number_suffix": null,
+      "title": "Phạm vi điều chỉnh và đối tượng áp dụng",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Quy chế này quy định về công tác sinh viên hệ chính quy, bao gồm: Nhiệm vụ và quyền của sinh viên; khen thưởng và kỷ luật sinh viên; nội dung công tác sinh viên; hệ thống tổ chức, quản lý công tác sinh viên và tổ chức thực hiện.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Quy chế này áp dụng đối với Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh và các cơ quan, tổ chức, cá nhân có liên quan.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương I\nNHỮNG QUY ĐỊNH CHUNG",
+      "number": 2,
+      "number_suffix": null,
+      "title": "Sinh viên",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Sinh viên được quy định tại quy chế này là người đang học chương trình đào tạo trình độ đại học hệ chính quy tại Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Sinh viên là trung tâm của các hoạt động giáo dục và đào tạo trong Trường, được bảo đảm điều kiện thực hiện đầy đủ nhiệm vụ và quyền trong quá trình học tập và rèn luyện tại Trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương I\nNHỮNG QUY ĐỊNH CHUNG",
+      "number": 3,
+      "number_suffix": null,
+      "title": "Công tác sinh viên",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Công tác sinh viên là một trong những công tác trọng tâm của Nhà trường, bao gồm tổng thể các hoạt động giáo dục, tuyên truyền; quản lý; hỗ trợ và dịch vụ đối với sinh viên nhằm đảm bảo các mục tiêu của giáo dục đại học.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Công tác sinh viên phải thực hiện đúng chủ trương, đường lối của Đảng, chính sách, pháp luật của Nhà nước, các quy định của Bộ Giáo dục và Đào tạo và của Nhà trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Công tác sinh viên phải bảo đảm dân chủ, khách quan, công bằng, công khai, minh bạch trong các vấn đề có liên quan đến sinh viên.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Công tác sinh viên phải góp phần xây dựng, nâng cao văn hóa chất lượng giáo dục, cụ thể hóa các nội dung của triết lý giáo dục, sứ mạng, tầm nhìn và giá trị cốt lõi của Nhà trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương II\nNHIỆM VỤ VÀ QUYỀN CỦA SINH VIÊN",
+      "number": 4,
+      "number_suffix": null,
+      "title": "Nhiệm vụ của sinh viên",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Học tập, rèn luyện theo chương trình, kế hoạch giáo dục, đào tạo của Nhà trường với mục tiêu cao nhất là lập thân, lập nghiệp; chủ động trong học tập, và tích cực tham gia các hoạt động sáng tạo, nghiên cứu khoa học.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Rèn luyện thể chất, tham gia hoạt động thể dục thể thao, và không ngừng phát triển bản thân; tham gia hoạt động tình nguyện, hoạt động xã hội vì cộng đồng phù hợp với năng lực và sức khỏe theo yêu cầu của Nhà trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Đóng học phí, bảo hiểm y tế đầy đủ, đúng thời hạn.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Tôn trọng giảng viên, cán bộ quản lý, chuyên viên và nhân viên của Nhà trường; đoàn kết, giúp đỡ lẫn nhau trong quá trình học tập và rèn luyện; thực hiện tốt nếp sống văn hóa trong trường học; ăn mặc lịch sự, phù hợp với môi trường học đường; có thái độ ứng xử lịch sự, hòa đồng, không nói tục, cãi nhau, đánh nhau, gây mất trật tự trong trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Giữ gìn và bảo vệ tài sản, hành động góp phần bảo vệ, xây dựng và phát huy truyền thống tốt đẹp của sinh viên và của Nhà trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "6",
+          "content": "Thực hiện đầy đủ quy định về việc khám sức khỏe đầu khóa và khám sức khỏe định kỳ trong thời gian học tập theo quy định của Nhà trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "7",
+          "content": "Chấp hành chủ trương, đường lối của Đảng, chính sách, pháp luật của Nhà nước, điều lệ trường đại học và các quy chế, nội quy của Nhà trường, và các nhiệm vụ khác có liên quan theo quy định của pháp luật và của Nhà trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "8",
+          "content": "Tham gia phòng, chống tiêu cực, gian lận trong học tập, thi cử và các hoạt động khác của sinh viên; kịp thời báo cáo với khoa, phòng chức năng, Hiệu trưởng Nhà trường hoặc các cơ quan có thẩm quyền khi phát hiện những hành vi tiêu cực, gian lận trong học tập, thi cử hoặc những hành vi vi phạm pháp luật, vi phạm nội quy, quy chế khác của sinh viên, cán bộ, giảng viên, chuyên viên và nhân viên trong trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "9",
+          "content": "Tham gia công tác bảo đảm an ninh, trật tự, an toàn giao thông, phòng chống tội phạm, tệ nạn xã hội trong trường học, gia đình và cộng đồng.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "10",
+          "content": "Thực hiện các nhiệm vụ khác có liên quan theo quy định của pháp luật và của Nhà trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương II\nNHIỆM VỤ VÀ QUYỀN CỦA SINH VIÊN",
+      "number": 5,
+      "number_suffix": null,
+      "title": "Quyền của sinh viên",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Được nhận vào học đúng ngành đã đăng ký dự tuyển nếu đủ các điều kiện trúng tuyển theo quy định của Bộ Giáo dục và Đào tạo và Nhà trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Được tôn trọng và đối xử bình đẳng; được cung cấp đầy đủ thông tin cá nhân về việc học tập, rèn luyện theo quy định của Nhà trường; được phổ biến nội quy, quy chế về đào tạo, rèn luyện và các chế độ chính sách của Nhà nước có liên quan đến sinh viên.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Được tạo điều kiện trong học tập, nghiên cứu khoa học và rèn luyện, bao gồm: ",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Sử dụng hệ thống thư viện, các trang thiết bị và phương tiện phục vụ các hoạt động học tập, nghiên cứu khoa học, văn hóa, văn nghệ, thể dục, thể thao;"
+            },
+            {
+              "letter": "b",
+              "content": "Tham gia nghiên cứu khoa học, thi sinh viên giỏi, thi Olympic các môn học, thi sáng tạo khoa học, kỹ thuật;"
+            },
+            {
+              "letter": "c",
+              "content": "Chăm sóc, bảo vệ sức khỏe theo quy định hiện hành của Nhà nước;"
+            },
+            {
+              "letter": "d",
+              "content": "Đăng ký dự tuyển đi học, tham gia các hoạt động giao lưu, trao đổi sinh viên ở nước ngoài; học chuyển tiếp ở các trình độ đào tạo cao hơn theo quy định hiện hành;"
+            },
+            {
+              "letter": "e",
+              "content": "Tham gia hoạt động trong tổ chức Đảng Cộng sản Việt Nam, Đoàn TNCS Hồ Chí Minh, Hội Sinh viên Việt Nam; tham gia các tổ chức tự quản của sinh viên, các hoạt động xã hội có liên quan ở trong và ngoài trường học theo quy định của pháp luật; các hoạt động văn hóa, văn nghệ, thể thao lành mạnh, phù hợp với mục tiêu đào tạo của Nhà trường;"
+            },
+            {
+              "letter": "f",
+              "content": "Sử dụng các dịch vụ công tác xã hội hiện có của Nhà trường (bao gồm các dịch vụ về hướng nghiệp, tư vấn việc làm, tư vấn sức khỏe, tâm lý, hỗ trợ sinh viên có hoàn cảnh đặc biệt)."
+            },
+            {
+              "letter": "g",
+              "content": "Nghỉ học tạm thời, tạm ngừng học, học theo tiến độ chậm, tiến độ nhanh, học cùng lúc hai chương trình, chuyển trường theo quy định của quy chế về đào tạo của Bộ Giáo dục và Đào tạo; được nghỉ hè, nghỉ tết, nghỉ lễ theo quy định."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Được hưởng các chế độ, chính sách, được xét nhận học bổng khuyến khích học tập, học bổng do các tổ chức, cá nhân trong và ngoài nước tài trợ theo quy định hiện hành; được miễn giảm phí khi sử dụng các dịch vụ công cộng về giao thông, giải trí, tham quan bảo tàng, di tích lịch sử, công trình văn hóa theo quy định của Nhà nước.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Được góp ý kiến, tham gia quản lý và giám sát hoạt động giáo dục và các điều kiện đảm bảo chất lượng giáo dục; trực tiếp hoặc thông qua đại diện hợp pháp của mình kiến nghị các giải pháp góp phần xây dựng và phát triển Nhà trường; đề đạt nguyện vọng và khiếu nại lên Hiệu trưởng Nhà trường giải quyết các vấn đề có liên quan đến quyền, lợi ích chính đáng của sinh viên.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "6",
+          "content": "Sinh viên đủ điều kiện tốt nghiệp được cấp bằng tốt nghiệp, chứng chỉ, bảng điểm học tập và rèn luyện, các giấy tờ liên quan và giải quyết các thủ tục hành chính khác.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 6,
+      "number_suffix": null,
+      "title": "Các hành vi sinh viên không được làm",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Xúc phạm nhân phẩm, danh dự, xâm phạm thân thể giảng viên, cán bộ, chuyên viên, nhân viên Nhà trường và sinh viên khác.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Gian lận trong học tập, kiểm tra, thi cử như: quay cóp, mang tài liệu vào phòng thi, xin điểm; học, thi, thực tập, trực hộ người khác hoặc nhờ người khác học, thi, thực tập, trực hộ; sao chép, nhờ hoặc làm hộ tiểu luận, đồ án, khoá luận tốt nghiệp; tổ chức hoặc tham gia tổ chức thi hộ hoặc các hành vi gian lận khác.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Hút thuốc, sử dụng rượu, bia và các chất kích thích, gây nghiện trong Trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Ăn mặc, phản cảm, không phù hợp với môi trường giáo dục.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Đăng tải, bình luận, chia sẻ bài viết, hình ảnh có nội dung dung tục, bạo lực, đồi trụy, xâm phạm an ninh quốc gia, chống phá Đảng và Nhà nước, xuyên tạc, vu khống, xúc phạm uy tín, danh dự của Trường, tổ chức; xúc phạm danh dự và nhân phẩm của cá nhân trên mạng Internet.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "6",
+          "content": "Tổ chức hoặc tham gia các hoạt động vi phạm pháp luật khác.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III KHEN THƯỞNG VÀ KỶ LUẬT SINH VIÊN",
+      "number": 7,
+      "number_suffix": null,
+      "title": "Nội dung, hình thức khen thưởng",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Khen thưởng đối với cá nhân và tập thể lớp sinh viên đạt thành tích xứng đáng để biểu dương, khen thưởng theo đề xuất của Phòng CT-CTSV. Cụ thể: Nội dung, hình thức và mức khen thưởng thường xuyên do Hiệu trưởng Nhà trường quy định.",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Đoạt giải trong các cuộc thi học thuật từ cấp thành phố trở lên; cuộc thi Olympic các môn học, thi nghiên cứu khoa học, các cuộc thi sáng tạo kỹ thuật, học thuật, văn hóa, văn nghệ, thể thao."
+            },
+            {
+              "letter": "b",
+              "content": "Đóng góp có hiệu quả trong công tác Đảng, Đoàn Thanh niên, Hội Sinh viên, trong hoạt động thanh niên xung kích, sinh viên tình nguyện, giữ gìn an ninh trật tự, các hoạt động trong lớp, khoa, hoạt động xã hội, văn hoá, văn nghệ, thể thao."
+            },
+            {
+              "letter": "c",
+              "content": "Có thành tích trong việc thực hiện phong trào toàn dân bảo vệ an ninh tổ quốc, bảo đảm an ninh, trật tự trường học, phòng chống tội phạm, tệ nạn xã hội, dũng cảm cứu người bị nạn, chống tiêu cực, tham nhũng."
+            },
+            {
+              "letter": "d",
+              "content": "Các thành tích đặc biệt khác."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Thi đua, khen thưởng toàn diện, định kỳ đối với cá nhân và tập thể lớp sinh viên được tiến hành vào cuối năm học, khoá học. Cụ thể:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Đối với cá nhân:\n- Danh hiệu cá nhân gồm 2 loại: Giỏi, Xuất sắc.\n- Tiêu chuẩn xếp loại:\n+ Đạt danh hiệu sinh viên Giỏi: xếp loại học tập giỏi trở lên và xếp loại rèn luyện tốt trở lên (Điểm trung bình rèn luyện năm học từ 80 đến dưới 90);\n+ Đạt danh hiệu sinh viên Xuất sắc: xếp loại học tập xuất sắc và rèn luyện xuất sắc (Điểm trung bình rèn luyện năm học từ 90 đến 100).\n- Danh hiệu cá nhân được lưu vào hồ sơ quản lý sinh viên.\n- Không xét khen thưởng đối với sinh viên đang bị kỷ luật hoặc bị rớt bất kỳ học phần nào trong năm học đó."
+            },
+            {
+              "letter": "b",
+              "content": "Đối với tập thể lớp sinh viên:\n- Danh hiệu tập thể lớp sinh viên gồm 2 loại: Lớp sinh viên Giỏi và Lớp sinh viên Xuất sắc.\n- Đạt danh hiệu Lớp sinh viên Giỏi nếu đạt các tiêu chuẩn sau:\n+ Có từ 25% sinh viên đạt danh hiệu sinh viên Giỏi trở lên.\n+ Có cá nhân đạt danh hiệu sinh viên Xuất sắc.\n+ Không có cá nhân xếp loại học tập kém hoặc rèn luyện kém hoặc bị kỷ luật từ mức cảnh cáo trở lên.\n+ Tập thể đoàn kết, giúp đỡ lẫn nhau trong học tập, rèn luyện, tổ chức nhiều hoạt động thi đua và tích cực hưởng ứng phong trào thi đua trong Nhà trường.\n- Đạt danh hiệu Lớp sinh viên Xuất sắc nếu đạt các tiêu chuẩn của danh hiệu Lớp sinh viên Tiên tiến và thêm các tiêu chuẩn sau:\n+ Có từ 7% sinh viên đạt danh hiệu sinh viên Xuất sắc.\n+ Không có cá nhân xếp loại học tập kém hoặc rèn luyện kém hoặc bị kỷ luật từ mức cảnh cáo trở lên.\n+ Tập thể đoàn kết, giúp đỡ lẫn nhau trong học tập, rèn luyện, tổ chức nhiều hoạt động thi đua và tích cực hưởng ứng phong trào thi đua trong Nhà trường."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III KHEN THƯỞNG VÀ KỶ LUẬT SINH VIÊN",
+      "number": 8,
+      "number_suffix": null,
+      "title": "Trình tự, thủ tục xét khen thưởng",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Vào đầu năm học, Nhà trường tổ chức cho sinh viên, các lớp sinh viên đăng ký danh hiệu thi đua cá nhân và tập thể lớp sinh viên.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Thủ tục xét khen thưởng:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Căn cứ vào thành tích đạt được trong học tập và rèn luyện của sinh viên, vào đầu tháng 9 hằng năm, các lớp sinh viên tiến hành lập danh sách kèm theo bản thành tích cá nhân và tập thể lớp, có xác nhận của giảng viên cố vấn, đề nghị khoa xem xét."
+            },
+            {
+              "letter": "b",
+              "content": "Khoa tổ chức họp, xét và đề nghị Hội đồng khen thưởng và kỷ luật sinh viên của Nhà trường xét duyệt."
+            },
+            {
+              "letter": "c",
+              "content": "Căn cứ vào đề nghị của các khoa, Phòng CT-CTSV tổng hợp trình Hội đồng khen thưởng và kỷ luật sinh viên của Nhà trường tổ chức xét và đề nghị Hiệu trưởng Nhà trường công nhận danh hiệu đối với cá nhân và tập thể lớp sinh viên."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III KHEN THƯỞNG VÀ KỶ LUẬT SINH VIÊN",
+      "number": 9,
+      "number_suffix": null,
+      "title": "Hình thức kỷ luật và nội dung vi phạm",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Những sinh viên có hành vi vi phạm thì tùy tính chất, mức độ, hậu quả của hành vi vi phạm có thể bị nhắc nhở, phê bình hoặc phải chịu một trong các hình thức kỷ luật sau: từng trường hợp cụ thể, Hiệu trưởng Nhà trường căn cứ vào quy chế đào tạo để quyết định thời hạn đình chỉ học tập theo các mức: đình chỉ một học kỳ, đình chỉ một năm học hoặc đình chỉ theo thời gian sinh viên bị Tòa án xử phạt tù nhưng cho hưởng án treo.",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Khiển trách: áp dụng đối với sinh viên có hành vi vi phạm lần đầu nhưng ở mức độ nhẹ, sinh viên bị nhắc nhở 3 lần trong 1 học kỳ."
+            },
+            {
+              "letter": "b",
+              "content": "Cảnh cáo: áp dụng đối với sinh viên đã bị khiển trách mà tái phạm hoặc vi phạm ở mức độ nhẹ nhưng hành vi vi phạm có tính chất thường xuyên hoặc mới vi phạm lần đầu nhưng mức độ tương đối nghiêm trọng."
+            },
+            {
+              "letter": "c",
+              "content": "Đình chỉ học tập có thời hạn: áp dụng đối với những sinh viên đang trong thời gian bị cảnh cáo mà vẫn vi phạm kỷ luật hoặc vi phạm nghiêm trọng các hành vi sinh viên không được làm; sinh viên vi phạm pháp luật bị xử phạt tù nhưng cho hưởng án treo. Tùy"
+            },
+            {
+              "letter": "d",
+              "content": "Buộc thôi học: áp dụng đối với sinh viên đang trong thời gian bị đình chỉ học tập mà vẫn tiếp tục vi phạm kỷ luật hoặc vi phạm lần đầu nhưng có tính chất và mức độ vi phạm đặc biệt nghiêm trọng, gây ảnh hưởng xấu đến Nhà trường và xã hội; vi phạm pháp luật bị xử phạt tù giam."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Hình thức kỷ luật của sinh viên từ cảnh cáo trở lên phải được lưu vào hồ sơ quản lý sinh viên và thông báo cho gia đình sinh viên. Trường hợp sinh viên bị kỷ luật mức đình chỉ học tập có thời hạn hoặc buộc thôi học, Nhà trường phải gửi thông báo cho địa phương và gia đình sinh viên biết để phối hợp quản lý, giáo dục.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Nội dung vi phạm và khung xử lý kỷ luật thực hiện theo quy định phụ lục kèm theo Quy chế này.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III KHEN THƯỞNG VÀ KỶ LUẬT SINH VIÊN",
+      "number": 10,
+      "number_suffix": null,
+      "title": "Trình tự, thủ tục và hồ sơ kỷ luật",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Thủ tục xét kỷ luật:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Sinh viên có hành vi vi phạm phải làm bản tự kiểm điểm và tự nhận hình thức kỷ luật. Trong trường hợp sinh viên không chấp hành làm bản tự kiểm điểm thì Hội đồng khen thưởng và kỷ luật sinh viên vẫn họp để xử lý trên cơ sở các chứng cứ thu thập được."
+            },
+            {
+              "letter": "b",
+              "content": "Giảng viên cố vấn chủ trì họp với tập thể lớp sinh viên, phân tích và đề nghị hình thức kỷ luật gửi lên khoa. Khoa xem xét, chuyển hồ sơ về Phòng CT-CTSV."
+            },
+            {
+              "letter": "c",
+              "content": "Phòng CT-CTSV xem xét, đề nghị lên Hội đồng khen thưởng và kỷ luật sinh viên cấp trường."
+            },
+            {
+              "letter": "d",
+              "content": "Hội đồng khen thưởng và kỷ luật sinh viên cấp trường tổ chức họp để xét kỷ luật. Thành phần bao gồm: các thành viên của Hội đồng, Giảng viên cố vấn, đại diện tập thể lớp sinh viên có sinh viên vi phạm và sinh viên có hành vi vi phạm. Sinh viên vi phạm kỷ luật đã được mời mà không đến dự (nếu không có lý do chính đáng), không có bản tự kiểm điểm thì Hội đồng vẫn tiến hành họp và xét thêm khuyết điểm thiếu ý thức tổ chức kỷ luật."
+            },
+            {
+              "letter": "e",
+              "content": "Hội đồng kiến nghị hình thức kỷ luật, đề nghị Hiệu trưởng ra quyết định kỷ luật bằng văn bản."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Hồ sơ xử lý kỷ luật của sinh viên:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Bản tự kiểm điểm (trong trường hợp sinh viên có khuyết điểm không chấp hành việc làm bản tự kiểm điểm thì Hội đồng vẫn họp để xử lý trên cơ sở các chứng cứ thu thập được)."
+            },
+            {
+              "letter": "b",
+              "content": "Biên bản của tập thể lớp họp kiểm điểm sinh viên có hành vi vi phạm."
+            },
+            {
+              "letter": "c",
+              "content": "Ý kiến của khoa chủ quản sinh viên có hành vi vi phạm."
+            },
+            {
+              "letter": "d",
+              "content": "Các tài liệu có liên quan."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III KHEN THƯỞNG VÀ KỶ LUẬT SINH VIÊN",
+      "number": 11,
+      "number_suffix": null,
+      "title": "Chấm dứt hiệu lực của quyết định kỷ luật",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Đối với sinh viên bị kỷ luật khiển trách: sau 3 tháng kể từ ngày có quyết định kỷ luật, nếu sinh viên không tái phạm hoặc không có những vi phạm đến mức phải xử lý kỷ luật thì đương nhiên được chấm dứt hiệu lực của quyết định kỷ luật và được hưởng quyền lợi của sinh viên kể từ ngày quyết định kỷ luật chấm dứt hiệu lực.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Đối với sinh viên bị kỷ luật cảnh cáo: sau 6 tháng kể từ ngày có quyết định kỷ luật, nếu sinh viên không tái phạm hoặc không có những vi phạm đến mức phải xử lý kỷ luật thì đương nhiên được chấm dứt hiệu lực của quyết định kỷ luật và được hưởng quyền lợi của sinh viên kể từ ngày quyết định kỷ luật chấm dứt hiệu lực.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Đối với trường hợp đình chỉ học tập có thời hạn: khi hết thời hạn đình chỉ, sinh viên phải xuất trình chứng nhận của địa phương (cấp xã, phường, thị trấn) nơi cư trú về việc chấp hành tốt nghĩa vụ công dân tại địa phương; chứng nhận của cơ quan có thẩm quyền về việc đã chấp hành xong hình phạt tù cho hưởng án treo để Nhà trường xem xét, tiếp nhận vào học tiếp nếu đủ điều kiện.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Cấp có thẩm quyền quyết định kỷ luật phải có điều khoản ghi rõ thời gian sinh viên bị thi hành kỷ luật, tính từ khi ban hành quyết định kỷ luật đến thời điểm hết thời hạn bị kỷ luật theo quy định.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III KHEN THƯỞNG VÀ KỶ LUẬT SINH VIÊN",
+      "number": 12,
+      "number_suffix": null,
+      "title": "Cơ cấu tổ chức và nhiệm vụ của Hội đồng khen thưởng và kỷ luật sinh viên",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Cơ cấu tổ chức Hội đồng khen thưởng và kỷ luật sinh viên: Hội đồng có thể mời giảng viên cố vấn, đại diện lớp sinh viên (Lớp trưởng hoặc Bí thư chi đoàn). Các thành phần này được tham gia phát biểu ý kiến, đề xuất mức khen thưởng hoặc kỷ luật nhưng không được biểu quyết.",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Chủ tịch Hội đồng: Là Hiệu trưởng hoặc Phó Hiệu trưởng được Hiệu trưởng uỷ quyền."
+            },
+            {
+              "letter": "b",
+              "content": "Thường trực Hội đồng: Trưởng phòng Phòng CT-CTSV."
+            },
+            {
+              "letter": "c",
+              "content": "Các ủy viên: Đại diện lãnh đạo các khoa, các đơn vị có liên quan, đại diện Đoàn thanh niên và Hội sinh viên cấp trường."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Hiệu trưởng Nhà trường ra quyết định thành lập và quy định cụ thể về chức năng, nhiệm vụ, tổ chức và hoạt động của Hội đồng khen thưởng và kỷ luật sinh viên.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III KHEN THƯỞNG VÀ KỶ LUẬT SINH VIÊN",
+      "number": 13,
+      "number_suffix": null,
+      "title": "Quyền khiếu nại về khen thưởng, kỷ luật",
+      "clauses": [
+        {
+          "number": null,
+          "content": "Cá nhân và tập thể sinh viên nếu xét thấy các hình thức khen thưởng và kỷ luật không thỏa đáng có quyền khiếu nại lên khoa, Phòng CT-CTSV hoặc Hiệu trưởng Nhà trường; nếu Nhà trường đã xem xét lại mà chưa thỏa đáng có thể khiếu nại lên cấp có thẩm quyền theo quy định của pháp luật về khiếu nại, tố cáo.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương IV NỘI DUNG CÔNG TÁC SINH VIÊN",
+      "number": 14,
+      "number_suffix": null,
+      "title": "Tổ chức các hoạt động giáo dục, tuyên truyền",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Giáo dục tư tưởng chính trị",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Giáo dục, tuyên truyền để sinh viên nắm vững và thực hiện đúng chủ trương, đường lối của Đảng, hình thành bản lĩnh chính trị, yêu tố quốc Việt Nam xã hội chủ nghĩa, cảnh giác và biết phê phán những luận điểm xuyên tạc, hành động chống phá Đảng, và Nhà nước."
+            },
+            {
+              "letter": "b",
+              "content": "Phối hợp với Đoàn TNCS Hồ Chí Minh, Hội Sinh viên và các tổ chức chính trị - xã hội khác có liên quan trong các hoạt động rèn luyện của sinh viên. Tạo môi trường để sinh viên rèn luyện phấn đấu, được xét kết nạp vào Đảng."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Giáo dục đạo đức, lối sống",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Giáo dục, tuyên truyền cho sinh viên những giá trị, truyền thống đạo đức tốt đẹp của dân tộc Việt Nam, những chuẩn mực đạo đức chung của xã hội và đạo đức nghề nghiệp; biết phê phán những hành vi không phù hợp với chuẩn mực đạo đức."
+            },
+            {
+              "letter": "b",
+              "content": "Định hướng, giáo dục lối sống lành mạnh, văn minh, tiến bộ phù hợp với bản sắc văn hóa dân tộc Việt Nam; giáo dục ý thức trách nhiệm của cá nhân sinh viên đối với tập thể và cộng đồng."
+            },
+            {
+              "letter": "c",
+              "content": "Giáo dục các tính cách chính trực, hợp tác trách nhiệm gắn liền với triết lý giáo dục và giá trị cốt lõi của Nhà trường."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Giáo dục, tuyên truyền phổ biến pháp luật.",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Giáo dục, tuyên truyền nâng cao nhận thức và ý thức tuân thủ pháp luật, thói quen sống và làm việc theo pháp luật."
+            },
+            {
+              "letter": "b",
+              "content": "Nội dung giáo dục pháp luật đối với sinh viên tập trung vào các quy chế, quy định về học tập và rèn luyện; pháp luật về phòng chống tội phạm, tệ nạn xã hội; đảm bảo trật tự an toàn giao thông và các luật khác có liên quan."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Giáo dục kỹ năng: Kỹ năng sống, kỹ năng nghề nghiệp, việc làm, kỹ năng trở thành công dân toàn cầu.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Giáo dục thể chất",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Xây dựng và triển khai chiến lược phát triển thể chất cho các thế hệ sinh viên trường."
+            },
+            {
+              "letter": "b",
+              "content": "Giáo dục, hướng dẫn sinh viên về kỹ thuật, phương pháp luyện tập và tổ chức cho sinh viên tham gia các hoạt động thể dục, thể thao theo quy định của Bộ Giáo dục và Đào tạo."
+            },
+            {
+              "letter": "c",
+              "content": "Phổ biến, tuyên truyền nâng cao nhận thức cho sinh viên về ăn uống đảm bảo dinh dưỡng, vệ sinh an toàn thực phẩm, sinh hoạt điều độ, không lạm dụng rượu, bia, sử dụng chất kích thích, gây nghiện; kiến thức và kỹ năng chăm sóc sức khỏe, phòng chống dịch, bệnh, tai nạn thương tích."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương IV NỘI DUNG CÔNG TÁC SINH VIÊN",
+      "number": 15,
+      "number_suffix": null,
+      "title": "Công tác quản lý sinh viên",
+      "clauses": [
+        {
+          "number": "6",
+          "content": "Giáo dục thẩm mỹ",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Giáo dục kiến thức, kỹ năng để sinh viên biết yêu và cảm thụ cái đẹp trong tự nhiên, cuộc sống xã hội và trong nghệ thuật."
+            },
+            {
+              "letter": "b",
+              "content": "Hình thành năng lực phán đoán và đánh giá thẩm mỹ; hình thành thị hiếu, lý tưởng thẩm mỹ đúng đắn; hình thành năng lực sáng tạo nghệ thuật, lòng ham muốn và khả năng chuyển tải cái đẹp vào đời sống học tập, lao động và ứng xử. Có thái độ phê phán cái xấu, phản thẩm mỹ trong tâm hồn, hình dáng, trang phục, ngôn từ, cách ứng xử, phát ngôn trên mạng xã hội và trong thực tế."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "1",
+          "content": "Công tác hành chính",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Tổ chức tiếp nhận thí sinh trúng tuyển, sắp xếp, bố trí sinh viên vào các lớp; chỉ định ban cán sự lớp, làm thẻ sinh viên."
+            },
+            {
+              "letter": "b",
+              "content": "Thống kê, tổng hợp dữ liệu và quản lý, lưu trữ hồ sơ liên quan đến sinh viên; giải quyết các công việc hành chính có liên quan đến sinh viên."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Công tác khen thưởng và kỷ luật",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Theo dõi, đánh giá ý thức học tập; tổ chức đánh giá kết quả rèn luyện của sinh viên; phân loại, xếp loại sinh viên cuối mỗi học kỳ, năm học, khóa học theo Quy chế của Bộ Giáo dục và Đào tạo."
+            },
+            {
+              "letter": "b",
+              "content": "Phát động, tổ chức các phong trào thi đua trong sinh viên; Tổ chức đánh giá, bình bầu và khen thưởng cho tập thể, cá nhân sinh viên đạt thành tích cao trong học tập và rèn luyện; tổ chức cho sinh viên nghiên cứu khoa học, thi Olympic các môn học, thi sáng tạo tài năng trẻ và các hoạt động khuyến khích học tập khác."
+            },
+            {
+              "letter": "c",
+              "content": "Hướng dẫn, kiểm tra, giám sát việc thực hiện các quy chế, quy định về học tập và rèn luyện đối với sinh viên."
+            },
+            {
+              "letter": "d",
+              "content": "Tham mưu, theo dõi và tổng hợp việc xử lý kỷ luật sinh viên vi phạm theo quy định."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Công tác sinh viên nội trú, ngoại trú\nTổ chức thực hiện các nội dung, biện pháp công tác sinh viên nội trú, ngoại trú theo quy định của Bộ Giáo dục và Đào tạo và phù hợp với tình hình thực tế của Trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Công tác bảo đảm an ninh, trật tự trường học",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Ban hành nội quy, quy định, xây dựng kế hoạch, tổ chức kiểm tra, giám sát việc thực hiện các văn bản chỉ đạo, văn bản quy phạm pháp luật của Đảng, Nhà nước về công tác bảo đảm an ninh, trật tự an toàn xã hội, phòng chống tội phạm, tệ nạn xã hội trong sinh viên. Phối hợp với công an địa phương thực hiện các biện pháp bảo đảm an ninh, trật tự trường học."
+            },
+            {
+              "letter": "b",
+              "content": "Xây dựng môi trường giáo dục lành mạnh, đảm bảo an toàn cho các hoạt động học tập, rèn luyện của sinh viên. Theo dõi, nắm bắt diễn biến tư tưởng, hành vi của sinh viên để có sự định hướng, giáo dục; phối hợp ngăn chặn việc kích động, lôi kéo sinh viên tham gia các hoạt động chống phá Đảng, Nhà nước, tham gia các tệ nạn xã hội, truyền đạo trái phép và các hành vi vi phạm pháp luật; phối hợp xử lý các vụ việc về an ninh, trật tự trường học và các vụ việc liên quan đến sinh viên ở trong và ngoài cơ sở giáo dục đại học."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Thực hiện các chế độ, chính sách đối với sinh viên\nTuyên truyền, hướng dẫn, theo dõi, tổng hợp và giải quyết các chế độ, chính sách của Nhà nước liên quan đến sinh viên theo quy định.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 16,
+      "number_suffix": null,
+      "title": "Hỗ trợ và dịch vụ sinh viên",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Tư vấn học tập\nTư vấn, hỗ trợ sinh viên xây dựng kế hoạch, phương pháp học tập phù hợp với mục tiêu và năng lực; cung cấp thông tin về chương trình đào tạo, hướng dẫn sinh viên tiếp cận các nguồn lực (về học thuật, tài chính, kỹ thuật phát triển bản thân) nhằm nâng cao khả năng, học tập hiệu quả.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Công tác hướng nghiệp, tư vấn việc làm\nTổ chức thực hiện các nội dung, biện pháp công tác tư vấn hướng nghiệp, việc làm theo quy định của Bộ Giáo dục và Đào tạo.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Tư vấn tâm lý, chăm sóc sức khỏe",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Tư vấn, hỗ trợ sinh viên khi gặp phải các vấn đề về tâm lý - xã hội; phối hợp tổ chức các dịch vụ tư vấn, chăm sóc sức khỏe để có sự hỗ trợ, can thiệp cần thiết khi sinh viên gặp phải các vấn đề ảnh hưởng đến thể chất và tinh thần."
+            },
+            {
+              "letter": "b",
+              "content": "Tổ chức khám sức khỏe đầu vào và định kỳ cho sinh viên; tư vấn, tổ chức cho sinh viên thực hiện Luật bảo hiểm y tế; sơ, cấp cứu, khám chữa bệnh ban đầu cho sinh viên."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Hỗ trợ tài chính\nPhối hợp với các tổ chức, cá nhân hảo tâm xây dựng, quản lý các quỹ học bổng; tổ chức trao học bổng tài trợ cho sinh viên xuất sắc, sinh viên có hoàn cảnh gia đình khó khăn.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Hỗ trợ đặc biệt\nTriển khai dịch vụ công tác xã hội trong trường học, tạo điều kiện giúp đỡ sinh viên khuyết tật, sinh viên diện chính sách, có hoàn cảnh đặc biệt khó khăn.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "6",
+          "content": "Tổ chức, quản lý các dịch vụ sinh viên\nTổ chức dịch vụ cho sinh viên như: internet, điện thoại, nhà ăn, căn tin, trông giữ xe, sân chơi, bãi tập, thiết chế văn hóa.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương V HỆ THỐNG TỔ CHỨC, QUẢN LÝ",
+      "number": 17,
+      "number_suffix": null,
+      "title": "Hệ thống tổ chức, quản lý công tác sinh viên",
+      "clauses": [
+        {
+          "number": null,
+          "content": "Hệ thống tổ chức, quản lý công tác sinh viên của trường gồm: Hiệu trưởng (hoặc Phó Hiệu trưởng do Hiệu trưởng uỷ quyền), các đơn vị phụ trách công tác sinh viên, các đơn vị đào tạo, giảng viên cố vấn và lớp sinh viên.\nCăn cứ Điều lệ trường đại học, Hiệu trưởng quy định hệ thống tổ chức, quản lý công tác sinh viên phù hợp, bảo đảm thực hiện tốt các nội dung công tác sinh viên.",
+          "points": [],
+          "references": [
+            "Điều lệ trường đại học"
+          ],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương V HỆ THỐNG TỔ CHỨC, QUẢN LÝ",
+      "number": 18,
+      "number_suffix": null,
+      "title": "Trách nhiệm của Hiệu trưởng",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Chỉ đạo, tổ chức quản lý các hoạt động của công tác sinh viên. Bố trí các nguồn lực nhằm bảo đảm thực hiện tốt các nội dung của công tác sinh viên.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Thực hiện các chủ trương, đường lối của Đảng, chính sách, pháp luật của Nhà nước, các quy định của Bộ Giáo dục và Đào tạo, ngành và địa phương trong công tác sinh viên; tạo điều kiện cho sinh viên thực hiện đầy đủ quyền và nhiệm vụ của mình.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Chỉ đạo tổ chức “Tuần Sinh hoạt công dân - sinh viên” phù hợp theo hướng dẫn của Bộ Giáo dục và Đào tạo; định kỳ, tổ chức đối thoại với sinh viên để cung cấp thông tin cần thiết cho sinh viên, nắm bắt tâm tư, nguyện vọng và giải quyết kịp thời những thắc mắc, nhu cầu chính đáng của sinh viên.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Đảm bảo các điều kiện để phát huy vai trò của tổ chức Đoàn TNCS Hồ Chí Minh và Hội Sinh viên Việt Nam trong công tác sinh viên; chú trọng công tác giáo dục tư tưởng chính trị, đạo đức, lối sống cho sinh viên.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Quyết định sự tham gia của sinh viên mang tính chất đại diện cho Trường khi có sự huy động của địa phương, các cấp, các ngành hoặc các tổ chức khác.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương V HỆ THỐNG TỔ CHỨC, QUẢN LÝ",
+      "number": 19,
+      "number_suffix": null,
+      "title": "Trách nhiệm của các đơn vị trực thuộc",
+      "clauses": [
+        {
+          "number": null,
+          "content": "Căn cứ theo Quy định hiện hành về tổ chức, nhiệm vụ của các đơn vị trực thuộc Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh, các đơn vị thực hiện chức năng, nhiệm vụ đối với công tác sinh viên. Trong đó, Phòng Chính trị – Công tác Sinh viên (Phòng CT-CTSV) là đơn vị chủ trì tham mưu, tổng hợp giúp Hiệu trưởng về công tác sinh viên của Nhà trường.",
+          "points": [],
+          "references": [
+            "Quy định hiện hành về tổ chức, nhiệm vụ của các đơn vị trực thuộc Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh"
+          ],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương V HỆ THỐNG TỔ CHỨC, QUẢN LÝ",
+      "number": 20,
+      "number_suffix": null,
+      "title": "Trách nhiệm của chuyên viên phụ trách công tác sinh viên thuộc Phòng CT-CTSV",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Tham mưu, tổng hợp giúp Trưởng Phòng CT-CTSV những việc liên quan đến công tác sinh viên của Nhà trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Thực hiện nhiệm vụ công tác sinh viên trong Trường theo sự phân công của Trưởng phòng Phòng CT-CTSV.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Phối hợp, hướng dẫn và hỗ trợ chuyên viên phụ trách công tác sinh viên thuộc khoa thực hiện nhiệm vụ công tác sinh viên theo kế hoạch năm học.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Phối hợp với cán bộ chuyên trách Đoàn TNCS Hồ Chí Minh, Hội Sinh viên Trường tổ chức phong trào sinh viên.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Tiếp nhận, xử lý, lưu trữ các loại đơn từ, hồ sơ liên quan đến công tác sinh viên cấp trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "6",
+          "content": "Hướng dẫn sinh viên thực hiện các chế độ chính sách của Nhà nước, Nhà trường quy định đối với sinh viên về học bổng, học phí, trợ cấp xã hội và các chế độ khác.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "7",
+          "content": "Thực hiện nhiệm vụ Thư ký của Hội đồng thi đua, khen thưởng và kỷ luật sinh viên cấp trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương V HỆ THỐNG TỔ CHỨC, QUẢN LÝ",
+      "number": 21,
+      "number_suffix": null,
+      "title": "Trách nhiệm của chuyên viên phụ trách công tác sinh viên thuộc khoa",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Tham mưu, tổng hợp giúp trưởng khoa những việc liên quan đến công tác sinh viên của khoa.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Thực hiện nhiệm vụ công tác sinh viên thuộc khoa theo kế hoạch năm học.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Phối hợp với chuyên viên phụ trách công tác sinh viên thuộc Phòng CT-CTSV thực hiện nhiệm vụ công tác sinh viên theo kế hoạch năm học.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Tạo điều kiện cho Đoàn TNCS Hồ Chí Minh, Hội Sinh viên khoa tổ chức phong trào sinh viên của khoa.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Tiếp nhận, xử lý, lưu trữ các loại đơn từ, hồ sơ liên quan đến công tác sinh viên cấp khoa.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "6",
+          "content": "Phối hợp với giảng viên cố vấn nắm tình hình chung (các mặt học tập, rèn luyện, hoàn cảnh) của sinh viên thuộc khoa; tư vấn, giải quyết cho sinh viên những việc liên quan đến công tác sinh viên.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "7",
+          "content": "Thực hiện nhiệm vụ Thư ký của Hội đồng thi đua, khen thưởng và kỷ luật sinh viên cấp khoa.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương V HỆ THỐNG TỔ CHỨC, QUẢN LÝ",
+      "number": 22,
+      "number_suffix": null,
+      "title": "Trách nhiệm của giảng viên cố vấn",
+      "clauses": [
+        {
+          "number": null,
+          "content": "Căn cứ theo Quy định hiện hành của Nhà trường về nhiệm vụ của giảng viên cố vấn, giảng viên cố vấn thực hiện chức năng, nhiệm vụ đối với công tác sinh viên.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương V HỆ THỐNG TỔ CHỨC, QUẢN LÝ",
+      "number": 23,
+      "number_suffix": null,
+      "title": "Lớp sinh viên",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Lớp sinh viên: bao gồm những sinh viên cùng ngành/chuyên ngành, cùng khóa học. Lớp sinh viên là tổ chức tương đối ổn định, là nơi để Nhà trường tổ chức, quản lý và thực hiện các nhiệm vụ học tập, rèn luyện, các hoạt động đoàn thể, các hoạt động xã hội, thi đua, khen thưởng, kỷ luật.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Lớp sinh viên có ban cán sự lớp gồm 01 lớp trưởng và có từ 01 đến 02 lớp phó (lớp có dưới 50 SV không bầu lớp phó, lớp có dưới 100 SV có 01 lớp phó, lớp có trên 100 SV có 02 lớp phó).",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Lớp trưởng và các lớp phó do tập thể sinh viên trong lớp bầu trong cuộc họp có sự tham dự của giảng viên cố vấn, danh sách được trưởng khoa phê duyệt trình Hiệu trưởng ra quyết định công nhận. Nhiệm kỳ ban cán sự lớp sinh viên theo năm học."
+            },
+            {
+              "letter": "b",
+              "content": "Nhiệm vụ của ban cán sự lớp sinh viên:\n- Tổ chức thực hiện các nhiệm vụ học tập, rèn luyện, các hoạt động sinh hoạt, đời sống và các hoạt động xã hội theo kế hoạch của trường, các đơn vị trực thuộc trường.\n- Đôn đốc sinh viên trong lớp chấp hành nghiêm chỉnh nội quy, quy định, quy chế về học tập, rèn luyện. Xây dựng nề nếp tự quản trong lớp.\n- Tổ chức, động viên giúp đỡ những sinh viên gặp khó khăn trong học tập, rèn luyện hay trong cuộc sống. Thay mặt sinh viên của lớp liên hệ với giảng viên cố vấn và các giảng viên bộ môn; đề nghị các khoa, đơn vị phụ trách công tác sinh viên và Hiệu trưởng giải quyết những vấn đề có liên quan đến nhiệm vụ và quyền của sinh viên trong lớp.\n- Phối hợp chặt chẽ và thường xuyên với Ban Chấp hành chi đoàn, Chi hội sinh viên trong hoạt động của lớp.\n- Báo cáo đầy đủ, chính xác tình hình học tập, rèn luyện theo học kỳ, năm học và những việc đột xuất của lớp với giảng viên cố vấn, ban chủ nhiệm khoa và đơn vị phụ trách công tác sinh viên."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Ban cán sự lớp nếu hoàn thành tốt nhiệm vụ, được cộng điểm rèn luyện và được nhận phụ cấp. Mức phụ cấp hàng năm do Nhà trường quy định.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương V HỆ THỐNG TỔ CHỨC, QUẢN LÝ",
+      "number": 24,
+      "number_suffix": null,
+      "title": "Lớp học phần",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Lớp học phần: bao gồm những sinh viên đăng ký (hoặc được bố trí) hoặc cùng học một học phần, có cùng thời khóa biểu của học phần trong học kỳ và được tổ chức theo thời gian học một học phần. Lớp học phần là nơi để Nhà trường theo dõi, quản lý về học tập và ý thức kỷ luật của sinh viên trong giờ học.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Đối với lớp học phần nếu cần thiết có đại diện lớp thì đại diện lớp sẽ do giảng viên đứng lớp chỉ định. Đại diện lớp học phần có trách nhiệm báo cáo việc chấp hành nội quy, quy định, quy chế của sinh viên trong lớp học phần với đơn vị phụ trách công tác sinh viên.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Đại diện lớp học phần nếu hoàn thành tốt nhiệm vụ, được cộng điểm rèn luyện.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương VI HỌC BỔNG",
+      "number": 25,
+      "number_suffix": null,
+      "title": "Các loại học bổng",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Học bổng khuyến khích học tập HUFLIT\nĐược xem xét theo quy định và phù hợp với chỉ tiêu hàng năm. Học bổng được cấp cho những sinh viên đạt thành tích: Đối với Tân sinh viên là thủ khoa trường, thủ khoa ngành; học sinh giỏi cấp tỉnh/ thành phố trở lên hoặc có chứng chỉ ngoại ngữ quốc tế theo quy định; Đối với sinh viên tốt nghiệp đạt từ loại Giỏi trở lên; Đối với sinh viên đang học có Học bổng sinh viên HUFLIT tài năng và Học bổng sinh viên HUFLIT nỗ lực.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Học bổng chính sách HUFLIT\nĐược xem xét cấp cho những sinh viên có hoàn cảnh đặc biệt; con hoặc anh/chị/em ruột của cán bộ, giảng viên, chuyên viên, nhân viên cơ hữu của trường; có anh chị em ruột đang cùng học tại trường;",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Học bổng tài trợ",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Học bổng tài trợ cho sinh viên do các tổ chức và cá nhân trao theo những điều kiện riêng."
+            },
+            {
+              "letter": "b",
+              "content": "Học bổng tài trợ do Phòng CT-CTSV hoặc các đơn vị liên quan tiếp nhận thông tin (khi có), triển khai đến toàn thể sinh viên và tổ chức xét trao theo những điều kiện do các tổ chức và cá nhân tài trợ yêu cầu."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương VI HỌC BỔNG",
+      "number": 26,
+      "number_suffix": null,
+      "title": "Tiêu chuẩn xét học bổng, mức học bổng",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Tiêu chuẩn chung",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Tất cả sinh viên đại học chính quy còn trong thời gian đào tạo theo kế hoạch của khóa học; thời gian tạm dừng, kéo dài (trừ SV du học, SV học chuyển tiếp mà kéo dài thời gian) và thời gian học lấy bằng thứ hai không được xét cấp học bổng."
+            },
+            {
+              "letter": "b",
+              "content": "Sinh viên đang bị kỷ luật từ mức khiển trách trở lên tại thời điểm xét học bổng sẽ không được xét cấp học bổng."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Tiêu chuẩn đối với học bổng khuyến khích học tập HUFLIT\nNgoài những tiêu chuẩn chung, sinh viên được xét học bổng khuyến khích học tập phải đảm bảo một trong các tiêu chuẩn sau:",
+          "points": [
+            {
+              "letter": "c",
+              "content": "Đạt thành tích thủ khoa trường và thủ khoa ngành trong kỳ tuyển sinh vào Trường hàng năm (theo danh sách thống kê của Phòng Đào tạo Đại học);"
+            },
+            {
+              "letter": "d",
+              "content": "Tốt nghiệp đạt loại Giỏi trở lên hàng năm (theo danh sách thống kê của Phòng Đào tạo Đại học)."
+            },
+            {
+              "letter": "e",
+              "content": "Đạt danh hiệu Sinh viên Giỏi, Xuất sắc và không bị nợ môn trong năm học liền kề trước thời điểm xét."
+            },
+            {
+              "letter": "f",
+              "content": "Là cán bộ Đoàn TNCS Hồ Chí Minh, Hội Sinh viên Việt Nam hoàn thành xuất sắc nhiệm vụ năm học, không bị rớt học phần nào trong năm học liền kề trước thời điểm xét và có điểm trung bình chung học tập gần nhất tính đến thời điểm xét từ loại khá trở lên, điểm rèn luyện gần nhất tính đến thời điểm xét từ tốt trở lên (đối tượng này do Đoàn TNCS Hồ Chí Minh, Hội Sinh viên Việt Nam cấp trường tham mưu, đề xuất hàng năm và không vượt quá 10% tổng số cán bộ Đoàn – Hội các cấp);"
+            },
+            {
+              "letter": "g",
+              "content": "Đạt giải Nhất, Nhì, Ba và Khuyến khích trong các kỳ thi học thuật từ cấp thành trở lên."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Tiêu chuẩn đối với học bổng chính sách HUFLIT\nNgoài những tiêu chuẩn chung, sinh viên được xét học bổng chính sách của Trường phải đảm bảo một trong các tiêu chuẩn sau: ",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Bị khuyết tật hoặc mắc bệnh hiểm nghèo"
+            },
+            {
+              "letter": "b",
+              "content": "Mồ côi cả cha lẫn mẹ hoặc là con thương binh liệt sĩ."
+            },
+            {
+              "letter": "c",
+              "content": "Gia đình thuộc hộ nghèo/ cận nghèo hoặc có hoàn cảnh đặc biệt khó khăn được địa phương xác nhận (đối tượng này do Khoa đề xuất)."
+            },
+            {
+              "letter": "d",
+              "content": "Là con ruột hoặc con nuôi có giấy tờ hợp pháp hoặc anh/chị/em ruột của cán bộ, giảng viên, chuyên viên, nhân viên cơ hữu của Trường."
+            },
+            {
+              "letter": "e",
+              "content": "Có anh chị em ruột đang cùng học tại Trường."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Mức và số lượng học bổng\nMức và số lượng học bổng cho từng loại học bổng, từng đối tượng cụ thể sẽ do Hiệu trưởng quyết định tùy điều kiện, tình hình mỗi năm học trên cơ sở tham khảo, đối chiếu với năm học liền kề trước đó hoặc theo thông báo, quy định hiện hành của Nhà trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương VII TỔ CHỨC THỰC HIỆN",
+      "number": 27,
+      "number_suffix": null,
+      "title": "Công tác triển khai thực hiện và phối hợp",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Các đơn vị theo chức năng và nhiệm vụ được giao thực hiện các nội dung của Quy chế này.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Các đơn vị chủ động phối hợp chặt chẽ với nhau và cùng các đoàn thể trong Nhà trường, gia đình sinh viên và các cơ quan có liên quan trên địa bàn để thực hiện tốt công tác sinh viên.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương VII TỔ CHỨC THỰC HIỆN",
+      "number": 28,
+      "number_suffix": null,
+      "title": "Trách nhiệm của các đơn vị thuộc trường, hội đồng",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Kết thúc năm học, Trường tổ chức tổng kết, đánh giá công tác sinh viên, báo cáo Bộ Giáo dục và Đào tạo trên cơ sở báo cáo của các đơn vị có liên quan đến công tác sinh viên trong Trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Các đơn vị kịp thời báo cáo về Phòng CT-CTSV những vụ việc xảy ra có liên quan đến sinh viên để Phòng báo cáo Hiệu trưởng và gửi báo cáo cho Bộ Giáo dục và Đào tạo, các cơ quan có liên quan.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương VII TỔ CHỨC THỰC HIỆN",
+      "number": 29,
+      "number_suffix": null,
+      "title": "Công tác thanh tra, kiểm tra, khen thưởng, kỷ luật",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Phòng Khảo thí – Bảo đảm chất lượng giáo dục và Phòng Thanh tra – Pháp chế thuộc Trường theo thẩm quyền tổ chức thanh tra, kiểm tra định kỳ hoặc đột xuất việc thực hiện công tác sinh viên.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Các đơn vị, cá nhân có thành tích trong công tác sinh viên được xét khen thưởng theo quy định.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Các cá nhân vi phạm quy chế công tác sinh viên tùy theo mức độ sẽ bị xử lý theo quy định.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 30,
+      "number_suffix": null,
+      "title": "Phụ lục — Một số nội dung vi phạm và khung xử lý kỷ luật sinh viên (kèm theo Quyết định số 1083/QĐ-ĐNT)",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Đến muộn giờ học, giờ thực tập; nghỉ học không phép hoặc quá phép. Hình thức xử lý/Ghi chú: Bị trừ từ 1-10 điểm rèn luyện tại Điều 4. Đánh giá về ý thức tham gia học tập theo đề nghị của giảng viên (nếu có).",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Mất trật tự, làm việc riêng trong giờ học, giờ thực tập và tự học. Hình thức xử lý/Ghi chú: Bị trừ từ 1-10 điểm rèn luyện tại Điều 4. Đánh giá về ý thức tham gia học tập theo đề nghị của giảng viên (nếu có).",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Vô lễ với thầy, cô giáo và CBVC nhà trường. Hình thức xử lý/Ghi chú: Tùy theo mức độ, xử lý từ khiển trách đến buộc thôi học.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Học thay hoặc nhờ người khác học thay. Hình thức xử lý/Ghi chú: Tùy theo mức độ, xử lý từ khiển trách đến buộc thôi học.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Thi, kiểm tra thay, hoặc nhờ thi, kiểm tra thay; làm thay, nhờ làm hoặc sao chép tiểu luận, đồ án, khóa luận tốt nghiệp. Hình thức xử lý/Ghi chú: Đình chỉ có thời hạn (lần 1); buộc thôi học (lần 2).",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "6",
+          "content": "Tổ chức học, thi, kiểm tra thay; tổ chức làm thay tiểu luận, đồ án, khóa luận tốt nghiệp. Hình thức xử lý/Ghi chú: Buộc thôi học (lần 1). Tùy theo mức độ có thể giao cho cơ quan chức năng xử lý theo quy định của pháp luật.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "7",
+          "content": "Mang tài liệu vào phòng thi, đưa đề thi ra ngoài nhờ làm thay, ném tài liệu vào phòng thi, vẽ bậy vào bài thi; bỏ thi không có lý do chính đáng và các hình thức gian lận khác trong học tập, thi, kiểm tra. Hình thức xử lý/Ghi chú: Xử lý theo quy chế đào tạo.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "8",
+          "content": "Cố tình chậm nộp hoặc không nộp học phí, bảo hiểm y tế theo quy định của nhà trường mà không có lý do chính đáng. Hình thức xử lý/Ghi chú: Tùy theo mức độ, xử lý từ nhắc nhở, khiển trách đến buộc thôi học.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "9",
+          "content": "Làm hư hỏng tài sản trong KTX và các tài sản khác của trường. Hình thức xử lý/Ghi chú: Tùy mức độ xử lý từ khiển trách đến buộc thôi học và phải bồi thường thiệt hại.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "10",
+          "content": "Uống rượu, bia trong giờ học; say rượu, bia khi đến lớp. Hình thức xử lý/Ghi chú: Khiển trách (lần 1), cảnh cáo (lần 2), đình chỉ có thời hạn (lần 3), buộc thôi học (lần 4).",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "11",
+          "content": "Hút thuốc lá trong giờ học, phòng họp, phòng thí nghiệm và nơi cấm hút thuốc theo quy định. Hình thức xử lý/Ghi chú: Từ lần 3 trở lên, xử lý từ khiển trách đến cảnh cáo.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "12",
+          "content": "Đánh bạc dưới mọi hình thức. Hình thức xử lý/Ghi chú: Khiển trách (lần 1), cảnh cáo (lần 2), đình chỉ có thời hạn (lần 3), buộc thôi học (lần 4). Tùy mức độ có thể giao cho cơ quan chức năng xử lý theo quy định của pháp luật.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "13",
+          "content": "Tàng trữ, lưu hành, truy cập, sử dụng sản phẩm văn hóa đồi trụy hoặc tham gia các hoạt động mê tín dị đoan, hoạt động tôn giáo trái phép. Hình thức xử lý/Ghi chú: Khiển trách (lần 1), cảnh cáo (lần 2), đình chỉ có thời hạn (lần 3), buộc thôi học (lần 4). Nếu nghiêm trọng giao cho cơ quan chức năng xử lý theo quy định của pháp luật.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "14",
+          "content": "Buôn bán, vận chuyển, tàng trữ, lôi kéo người khác sử dụng ma túy. Hình thức xử lý/Ghi chú: Buộc thôi học (lần 1). Giao cho cơ quan chức năng xử lý theo quy định của pháp luật.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "15",
+          "content": "Sử dụng ma túy. Hình thức xử lý/Ghi chú: Xử lý theo quy định về xử lý sinh viên liên quan đến ma túy.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "16",
+          "content": "Chứa chấp, môi giới mại dâm. Hình thức xử lý/Ghi chú: Buộc thôi học (lần 1). Giao cho cơ quan chức năng xử lý theo quy định của pháp luật.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "17",
+          "content": "Lấy cắp tài sản, chứa chấp, tiêu thụ tài sản do lấy cắp mà có. Hình thức xử lý/Ghi chú: Tùy theo mức độ xử lý từ cảnh cáo đến buộc thôi học. Nếu nghiêm trọng, giao cho cơ quan chức năng xử lý theo quy định của pháp luật.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "18",
+          "content": "Chứa chấp, buôn bán vũ khí, chất nổ và hàng cấm theo quy định của Nhà nước. Hình thức xử lý/Ghi chú: Buộc thôi học (lần 1). Giao cho cơ quan chức năng xử lý theo quy định của pháp luật.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "19",
+          "content": "Đưa phần tử xấu vào trong trường, KTX gây ảnh hưởng xấu đến an ninh, trật tự trong nhà trường. Hình thức xử lý/Ghi chú: Tùy theo mức độ xử lý từ cảnh cáo đến buộc thôi học.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "20",
+          "content": "Đánh nhau, tổ chức hoặc tham gia tổ chức đánh nhau. Hình thức xử lý/Ghi chú: Cảnh cáo (lần 1), đình chỉ có thời hạn (lần 2), buộc thôi học (lần 3). Nếu nghiêm trọng, giao cho cơ quan chức năng xử lý theo quy định của pháp luật.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "21",
+          "content": "Kích động, lôi kéo người khác biểu tình, viết truyền đơn, áp phích trái pháp luật. Hình thức xử lý/Ghi chú: Đình chỉ có thời hạn (lần 1), buộc thôi học (lần 2). Nếu nghiêm trọng, giao cho cơ quan chức năng xử lý theo quy định của pháp luật.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "22",
+          "content": "Tham gia biểu tình, tụ tập đông người, khiếu kiện trái quy định của pháp luật. Hình thức xử lý/Ghi chú: Khiển trách (lần 1), cảnh cáo (lần 2), đình chỉ có thời hạn (lần 3), buộc thôi học (lần 4). Nếu nghiêm trọng, giao cho cơ quan chức năng xử lý theo quy định của pháp luật.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "23",
+          "content": "Đăng tải, bình luận, chia sẻ bài viết, hình ảnh có nội dung dung tục, bạo lực, đồi trụy, xâm phạm an ninh quốc gia, chống phá Đảng và Nhà nước, xuyên tạc, vu khống, xúc phạm uy tín của tổ chức, danh dự và nhân phẩm của cá nhân trên mạng Internet. Hình thức xử lý/Ghi chú: Tùy theo mức độ, xử lý từ khiển trách đến buộc thôi học. Nếu nghiêm trọng, giao cho cơ quan chức năng xử lý theo quy định của pháp luật.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "24",
+          "content": "Có hành động quấy rối, dâm ô, xâm phạm nhân phẩm, đời tư của người khác. Hình thức xử lý/Ghi chú: Tùy theo mức độ, xử lý từ khiển trách đến buộc thôi học. Nếu nghiêm trọng, giao cho cơ quan chức năng xử lý theo quy định của pháp luật.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "25",
+          "content": "Vi phạm các quy định về an toàn giao thông. Hình thức xử lý/Ghi chú: Tùy theo mức độ, xử lý từ khiển trách đến buộc thôi học.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        },
+        {
+          "number": "26",
+          "content": "Các vi phạm khác. Hình thức xử lý/Ghi chú: Tùy theo mức độ, nhà trường xem xét, nhắc nhở, phê bình, trừ điểm rèn luyện hoặc xử lý kỷ luật từ khiển trách đến buộc thôi học.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "doc_id": "1851-QD-DNT_2024_chuan-dau-ra-ngoai-ngu-tin-hoc_khoa-2024",
+  "source_file": "1851-QD-DNT_2024_chuan-dau-ra-ngoai-ngu-tin-hoc_khoa-2024.pdf",
+  "page_count": 3,
+  "pages_with_error": [],
+  "document": {
+    "document_number": "1851/QĐ-ĐNT",
+    "issued_date": "2024-10-30",
+    "title": "Về việc ban hành và điều chỉnh Chuẩn đầu ra về ngoại ngữ, tin học đối với một số chương trình đào tạo đại học hệ chính quy Trường ĐH Ngoại ngữ - Tin học TP. Hồ Chí Minh",
+    "issuing_body": "TRƯỜNG ĐẠI HỌC NGOẠI NGỮ - TIN HỌC THÀNH PHỐ HỒ CHÍ MINH",
+    "legal_basis": [
+      {
+        "document_number": "616/TTg",
+        "date": "1994-10-26",
+        "content": "về việc thành lập Trường Đại học Ngoại ngữ - Tin học TP. Hồ Chí Minh"
+      },
+      {
+        "document_number": "99/2019/NĐ-CP",
+        "date": "2019-12-30",
+        "content": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học"
+      },
+      {
+        "document_number": "476/QĐ-ĐNT",
+        "date": "2021-12-30",
+        "content": "về việc ban hành Quy chế đào tạo trình độ đại học theo hệ thống tín chỉ Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh"
+      },
+      {
+        "document_number": "728 và 729/QĐ-ĐNT",
+        "date": "2024-04-26",
+        "content": "về việc ban hành chương trình đào tạo đại học hệ chính quy ngành Ngôn ngữ Nhật và ngành Trí tuệ nhân tạo (áp dụng từ khóa 2024 trở đi)"
+      },
+      {
+        "document_number": "50/ĐX-ĐP",
+        "date": "2024-10-23",
+        "content": "về việc điều chỉnh và bổ sung chứng chỉ Tiếng Nhật dành cho sinh viên Khoa Ngôn ngữ và Văn hóa Phương Đông"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "chapter": null,
+      "number": 1,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Ban hành Chuẩn đầu ra về ngoại ngữ, tin học đối với chương trình đào tạo đại học hệ chính quy ngành Trí tuệ nhân tạo và ngành Ngôn ngữ Nhật từ khóa 2024 của Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh (quy định kèm theo).",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": {
+            "scope_text": "Ban hành Chuẩn đầu ra về ngoại ngữ, tin học đối với chương trình đào tạo đại học hệ chính quy ngành Trí tuệ nhân tạo và ngành Ngôn ngữ Nhật từ khóa 2024 của Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh (quy định kèm theo).",
+            "applies_from": "từ khóa 2024",
+            "applies_until": null,
+            "applies_from_year": 2024,
+            "applies_until_year": null,
+            "majors": [
+              "Trí tuệ nhân tạo",
+              "Ngôn ngữ Nhật"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 2,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Điều chỉnh Chuẩn đầu ra về ngoại ngữ (Tiếng Nhật) đối với chương trình đào tạo đại học hệ chính quy chuyên ngành Nhật Bản học (thuộc ngành Đông Phương học) từ khóa 2019 trở về sau và từ khóa 2018 trở về trước (quy định kèm theo).",
+          "points": [],
+          "references": [],
+          "supersedes": [
+            {
+              "action": "supersedes_for_cohort",
+              "target_document_number": "730/QĐ-ĐNT",
+              "target_date": "2022-06-24",
+              "target_scope": "Chuẩn đầu ra tiếng Nhật, chuyên ngành Nhật Bản học (thuộc ngành Đông Phương học)",
+              "cohort_boundary": "Điều chỉnh áp dụng đồng thời cho khóa 2019 trở về sau và khóa 2018 trở về trước (thay thế quy định tương ứng tại 730/QĐ-ĐNT cho cả 2 nhóm khóa, không phân biệt ranh giới như các Điều khác của chính văn bản này)."
+            }
+          ],
+          "applicability": {
+            "scope_text": "Điều chỉnh Chuẩn đầu ra về ngoại ngữ (Tiếng Nhật) đối với chương trình đào tạo đại học hệ chính quy chuyên ngành Nhật Bản học (thuộc ngành Đông Phương học) từ khóa 2019 trở về sau và từ khóa 2018 trở về trước (quy định kèm theo).",
+            "applies_from": "từ khóa 2019 trở về sau và từ khóa 2018 trở về trước",
+            "applies_until": null,
+            "applies_from_year": 2019,
+            "applies_until_year": null,
+            "majors": [
+              "Đông phương học"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 3,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Quyết định có hiệu lực kể từ ngày ký. Các Ông/Bà Trưởng Khoa, Trưởng Phòng, Trưởng các đơn vị có liên quan và sinh viên chịu trách nhiệm thi hành Quyết định này./.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 4,
+      "number_suffix": null,
+      "title": "Quy định chuẩn đầu ra về ngoại ngữ, tin học đối với một số chương trình đào tạo đại học hệ chính quy áp dụng từ khóa 2024 và điều chỉnh chuẩn đầu ra ngoại ngữ (Tiếng Nhật) đối với chuyên ngành Nhật Bản học (kèm theo Quyết định số 1851/QĐ-ĐNT)",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Ngành: Ngôn ngữ Nhật. Yêu cầu chuẩn đầu ra: Ngoại ngữ: Tiếng Nhật JLPT N2, hoặc J-Test cấp độ C, hoặc NAT-TEST 2Q. Tin học: Chứng chỉ quốc tế MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Ngôn ngữ Nhật. Yêu cầu chuẩn đầu ra: Ngoại ngữ: Tiếng Nhật JLPT N2, hoặc J-Test cấp độ C, hoặc NAT-TEST 2Q. Tin học: Chứng chỉ quốc tế MOS (Word, Excel) hoặc Module 7,8,9.",
+            "applies_from": "áp dụng từ khóa 2024",
+            "applies_until": null,
+            "applies_from_year": 2024,
+            "applies_until_year": null,
+            "majors": [
+              "Ngôn ngữ Nhật"
+            ]
+          }
+        },
+        {
+          "number": "2",
+          "content": "Ngành: Trí tuệ nhân tạo. Yêu cầu chuẩn đầu ra: Ngoại ngữ: TOEIC 450, hoặc IELTS 4.0, hoặc TOEFL ITP/iBT 450/45, hoặc Cambridge English (FCE/CAE/CPE) 140, hoặc APTIS ESOL B1. (Không yêu cầu chứng chỉ tin học riêng.)",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Trí tuệ nhân tạo. Yêu cầu chuẩn đầu ra: Ngoại ngữ: TOEIC 450, hoặc IELTS 4.0, hoặc TOEFL ITP/iBT 450/45, hoặc Cambridge English (FCE/CAE/CPE) 140, hoặc APTIS ESOL B1. (Không yêu cầu chứng chỉ tin học riêng.)",
+            "applies_from": "áp dụng từ khóa 2024",
+            "applies_until": null,
+            "applies_from_year": 2024,
+            "applies_until_year": null,
+            "majors": [
+              "Trí tuệ nhân tạo"
+            ]
+          }
+        },
+        {
+          "number": "3",
+          "content": "Ngành: Đông Phương học — Nhật Bản học (từ khóa 2019 trở về sau). Yêu cầu chuẩn đầu ra: Ngoại ngữ: Tiếng Nhật JLPT N3, hoặc J-Test cấp độ D, hoặc NAT-TEST 3Q. Tin học: Chứng chỉ quốc tế MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Đông Phương học — Nhật Bản học (từ khóa 2019 trở về sau). Yêu cầu chuẩn đầu ra: Ngoại ngữ: Tiếng Nhật JLPT N3, hoặc J-Test cấp độ D, hoặc NAT-TEST 3Q. Tin học: Chứng chỉ quốc tế MOS (Word, Excel) hoặc Module 7,8,9.",
+            "applies_from": "từ khóa 2019 trở về sau",
+            "applies_until": null,
+            "applies_from_year": 2019,
+            "applies_until_year": null,
+            "majors": [
+              "Đông phương học"
+            ]
+          }
+        },
+        {
+          "number": "4",
+          "content": "Ngành: Đông Phương học — Nhật Bản học (từ khóa 2018 trở về trước). Yêu cầu chuẩn đầu ra: Ngoại ngữ: Tiếng Nhật JLPT N3, hoặc J-Test cấp độ D, hoặc NAT-TEST 3Q. Tin học: Chứng chỉ quốc tế MOS (Word, Excel) hoặc Module 7,8,9.",
+          "references": [],
+          "supersedes": [],
+          "points": [],
+          "applicability": {
+            "scope_text": "Ngành: Đông Phương học — Nhật Bản học (từ khóa 2018 trở về trước). Yêu cầu chuẩn đầu ra: Ngoại ngữ: Tiếng Nhật JLPT N3, hoặc J-Test cấp độ D, hoặc NAT-TEST 3Q. Tin học: Chứng chỉ quốc tế MOS (Word, Excel) hoặc Module 7,8,9.",
+            "applies_from": null,
+            "applies_until": "từ khóa 2018 trở về trước",
+            "applies_from_year": null,
+            "applies_until_year": 2018,
+            "majors": [
+              "Đông phương học"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

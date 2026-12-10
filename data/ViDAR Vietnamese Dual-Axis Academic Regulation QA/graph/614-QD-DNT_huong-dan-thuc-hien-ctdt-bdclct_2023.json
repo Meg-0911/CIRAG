@@ -1,0 +1,729 @@
+{
+  "doc_id": "614-QD-DNT_huong-dan-thuc-hien-ctdt-bdclct_2023",
+  "source_file": "614-QD-DNT_huong-dan-thuc-hien-ctdt-bdclct_2023.pdf",
+  "page_count": 8,
+  "pages_with_error": [],
+  "document": {
+    "document_number": "614/QĐ-ĐNT",
+    "issued_date": "2023-05-25",
+    "title": "Ban hành hướng dẫn về thực hiện chương trình đào tạo và bảo đảm chất lượng đào tạo",
+    "issuing_body": "HIỆU TRƯỞNG TRƯỜNG ĐẠI HỌC NGOẠI NGỮ - TIN HỌC THÀNH PHỐ HỒ CHÍ MINH",
+    "legal_basis": [
+      {
+        "document_number": "616/TTg",
+        "date": "26/10/1994",
+        "content": "cho phép thành lập trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh (TP.HCM)"
+      },
+      {
+        "document_number": "99/2019/NĐ-CP",
+        "date": "30/12/2019",
+        "content": "về việc Quy định chi tiết và hướng dẫn thi hành một số điều của Luật sửa đổi, bổ sung một số điều của Luật Giáo dục đại học"
+      },
+      {
+        "document_number": "17/2021/TT-BGDĐT",
+        "date": "22/6/2021",
+        "content": "quy định về chuẩn chương trình đào tạo; xây dựng, thẩm định và ban hành chương trình đào tạo các trình độ của giáo dục đại học"
+      },
+      {
+        "document_number": "01/QĐ-HĐT",
+        "date": "05/01/2021",
+        "content": "về Quy chế tổ chức và hoạt động của Trường Đại học Ngoại ngữ - Tin học TP.HCM"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "chapter": null,
+      "number": 1,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Ban hành kèm theo Quyết định này Hướng dẫn về thực hiện chương trình đào tạo và bảo đảm chất lượng đào tạo đại học của Trường Đại học Ngoại ngữ - Tin học Thành phố Hồ Chí Minh.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 2,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Quyết định này có hiệu lực kể từ ngày ký và thay thế những văn bản trước đây trái với quy định này.",
+          "points": [],
+          "references": [],
+          "supersedes": [
+            {
+              "action": "replaces",
+              "target_document_number": "những văn bản trước đây trái với quy định này",
+              "target_date": null,
+              "target_scope": null
+            }
+          ],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 3,
+      "number_suffix": null,
+      "title": null,
+      "clauses": [
+        {
+          "number": null,
+          "content": "Trưởng các đơn vị và các cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương I QUY ĐỊNH CHUNG",
+      "number": 1,
+      "number_suffix": null,
+      "title": "Phạm vi điều chỉnh và đối tượng áp dụng",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Văn bản này hướng dẫn về thực hiện chương trình đào tạo (CTĐT) đại học và bảo đảm chất lượng đào tạo, bao gồm, các điều kiện về cơ sở vật chất và đội ngũ; kế hoạch giảng dạy và tổ chức giảng dạy; các hoạt động tổ chức kiểm tra, đánh giá người học; thực tập tốt nghiệp, khóa luận tốt nghiệp và các vấn đề liên quan đến tốt nghiệp.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Quy định này áp dụng đối với các cá nhân, đơn vị thuộc trường có liên quan đến công tác thực hiện CTĐT đại học và bảo đảm chất lượng đào tạo đại học.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương I QUY ĐỊNH CHUNG",
+      "number": 2,
+      "number_suffix": null,
+      "title": "Những quy định chung về thực hiện CTĐT và bảo đảm chất lượng đào tạo",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Việc tổ chức thực hiện CTĐT phải luôn hướng đến người học, lấy người học làm trung tâm.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Việc thực hiện CTĐT đảm bảo không ngừng nâng cao chất lượng đào tạo, chất lượng phục vụ người học;",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Đảm bảo các điều kiện về cơ sở vật chất phục vụ đào tạo đáp ứng được nhu cầu người học;",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Đảm bảo ứng dụng tích cực công nghệ trong hoạt động đào tạo;",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Không ngừng xây dựng đội ngũ giảng dạy có tâm và có chuyên môn cao với sự nghiệp giáo dục đại học;",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "6",
+          "content": "Từng bước đưa ngôn ngữ tiếng Anh làm ngôn ngữ chính trong hoạt động giảng dạy các học phần chuyên ngành.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương II CÁC ĐIỀU KIỆN VỀ CƠ SỞ VẬT CHẤT VÀ ĐỘI NGŨ GIẢNG DẠY",
+      "number": 3,
+      "number_suffix": null,
+      "title": "Điều kiện về cơ sở vật chất",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Phòng học phải đảm bảo về số lượng và có trang bị đầy đủ các phương tiện dạy và học gồm máy chiếu, màn hình chiếu hoặc màn hình phẳng, âm thanh trình chiếu video, cổng kết nối internet hoặc wifi miễn phí cho sinh viên và giảng viên; máy điều hòa và bàn ghế đủ tiện nghi phục vụ nhu cầu học tập của sinh viên.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Phòng thực hành máy tính và các phòng thực hành chuyên dụng khác đảm bảo đủ điều kiện tối thiểu để sinh viên thực hành.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Mỗi cơ sở giảng dạy phải có phòng nghỉ hoặc sảnh nghỉ giữa giờ (ít nhất 60 phút) cho sinh viên đảm bảo sạch sẽ và thoáng mát. Phòng nghỉ giảng viên phải có một số trang thiết bị cần thiết để nghỉ ngơi hoặc bàn làm việc, có máy điều hòa và các thiết bị cần thiết khác để giảng viên chuẩn bị bài giảng trước khi lên lớp.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Nhà trường phải đảm bảo có ít nhất 01 hội trường đủ tiện nghi và diện tích để sinh viên tổ chức các hoạt động, các sự kiện về văn hóa, văn nghệ, học tập; có ít nhất 01 sân chơi thể thao cho sinh viên và các phòng hoặc khu thể thao cần thiết khác.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Mỗi cơ sở đào tạo phải đáp ứng các điều kiện về phòng cháy, chữa cháy theo quy định.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương II CÁC ĐIỀU KIỆN VỀ CƠ SỞ VẬT CHẤT VÀ ĐỘI NGŨ GIẢNG DẠY",
+      "number": 4,
+      "number_suffix": null,
+      "title": "Điều kiện về thư viện",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Có đủ loại hình tài nguyên thông tin giáo trình, tài liệu tham khảo, tài liệu nội sinh, tài nguyên thông tin số phù hợp với mỗi chuyên ngành đào tạo của trường. Mỗi học phần có ít nhất một giáo trình hoặc sách là tài liệu chính dùng cho giảng viên, người học trong giảng dạy, học tập và nghiên cứu học phần;",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Mỗi một tên giáo trình hoặc sách làm tài liệu chính của học phần và sách tham khảo phải đảm bảo tỷ lệ 5% số sinh viên học học phần đó.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Tài nguyên thông tin số bảo đảm các quy định về sở hữu trí tuệ, được số hóa giáo trình, tài liệu tham khảo, tài liệu nội sinh.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Thư viện phải đảm bảo đủ diện tích và đủ các phòng chức năng phục vụ nhu cầu học tập cho sinh viên; việc mượn, trả sách, tài liệu phải nhanh chóng, thuận tiện và có kiểm soát.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Thư viện điện tử đảm bảo đủ các thiết bị chuyên dụng bao gồm: làm công tác thư viện; quầy thông tin; thiết bị tra cứu tài nguyên thông tin; hướng dẫn sử dụng thư viện; thiết bị phục vụ trưng bày, giới thiệu tài nguyên thông tin mới và ấn phẩm xuất bản của trường; b) Máy tính kết nối internet, máy in, máy photocopy, máy scan, hệ thống máy chủ, thiết bị lưu trữ dữ liệu, các phương tiện nghe nhìn, các thiết bị an ninh và các thiết bị công nghệ thư viện khác tại các khu vực chức năng của thư viện; c) Có phần mềm ứng dụng trong hoạt động chuyên môn, nghiệp vụ và quản lý thư viện; d) Có cổng thông tin hoặc trang thông tin điện tử cung cấp tra cứu mục lục trực tuyến và các dịch vụ cung cấp tài nguyên thông tin số; e) Các thiết bị khác phục vụ cho công tác hoạt động và quản lý thư viện.",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Tủ, kệ, giá sách, bàn, ghế cho người sử dụng thư viện; bàn, ghế, tủ cho người"
+            },
+            {
+              "letter": "b",
+              "content": "Máy tính kết nối internet, máy in, máy photocopy, máy scan, hệ thống máy chủ, thiết bị lưu trữ dữ liệu, các phương tiện nghe nhìn, các thiết bị an ninh và các thiết bị công nghệ thư viện khác tại các khu vực chức năng của thư viện;"
+            },
+            {
+              "letter": "c",
+              "content": "Có phần mềm ứng dụng trong hoạt động chuyên môn, nghiệp vụ và quản lý thư viện;"
+            },
+            {
+              "letter": "d",
+              "content": "Có cổng thông tin hoặc trang thông tin điện tử cung cấp tra cứu mục lục trực tuyến và các dịch vụ cung cấp tài nguyên thông tin số;"
+            },
+            {
+              "letter": "e",
+              "content": "Các thiết bị khác phục vụ cho công tác hoạt động và quản lý thư viện."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương II CÁC ĐIỀU KIỆN VỀ CƠ SỞ VẬT CHẤT VÀ ĐỘI NGŨ GIẢNG DẠY",
+      "number": 5,
+      "number_suffix": null,
+      "title": "Điều kiện về đội ngũ giảng dạy",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Đội ngũ giảng dạy phải đảm bảo đủ tiêu chuẩn và số lượng theo quy định pháp luật, phù hợp với mỗi ngành đào tạo; xây dựng mức chuẩn tiếng Anh đối với giảng viên dự tuyển và lộ trình để tất cả giảng viên đạt chuẩn.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Đối với các ngành đào tạo ngôn ngữ nước ngoài phải ưu tiên tuyển dụng giảng viên tốt nghiệp ở các trường đại học có uy tín ở nước ngoài.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Mỗi giảng viên giảng dạy không quá 3 môn/học phần trong một học kỳ, trừ các trường hợp đặc biệt do không mời được giảng viên thỉnh giảng.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Mỗi ngành đào tạo phải xây dựng chiến lược phát triển đội ngũ giảng viên đảm bảo nâng tỷ lệ tiến sĩ hàng năm cho đến khi đủ từ 30% giảng viên là tiến sĩ trở lên trong thời gian 10 năm đến 20 năm.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III KẾ HOẠCH GIẢNG DẠY VÀ TỔ CHỨC GIẢNG DẠY, KIỂM TRA, ĐÁNH GIÁ HỌC PHẦN, THỰC TẬP TỐT NGHIỆP, KHÓA LUẬN TỐT NGHIỆP VÀ CÔNG TÁC TỐT NGHIỆP",
+      "number": 6,
+      "number_suffix": null,
+      "title": "Xây dựng kế hoạch giảng dạy",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Kế hoạch giảng dạy từng học kỳ chính (HK1 và HK2) cho cả chương trình phải được xây dựng cùng lúc hoặc ngay sau khi hoàn thành CTĐT.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Vào đầu mỗi học kỳ chính, Phòng ĐTĐH thông báo để các khoa rà soát lại và bố trí số tín chỉ cho mỗi học kỳ. Khi cần thiết có thể mở thêm học kỳ 3 để đảm bảo kịp tiến độ đào tạo theo kế hoạch.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Số tín chỉ của mỗi CTĐT ở mỗi học kỳ chính không quá 27 tín chỉ.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III KẾ HOẠCH GIẢNG DẠY VÀ TỔ CHỨC GIẢNG DẠY, KIỂM TRA, ĐÁNH GIÁ HỌC PHẦN, THỰC TẬP TỐT NGHIỆP, KHÓA LUẬN TỐT NGHIỆP VÀ CÔNG TÁC TỐT NGHIỆP",
+      "number": 7,
+      "number_suffix": null,
+      "title": "Tổ chức lớp học phần",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Một học phần có thể tổ chức thành nhiều lớp học phần tùy thuộc vào số sinh viên của mỗi ngành đào tạo và số sinh viên đăng ký học.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Số lượng sinh viên ở mỗi lớp học phần được giới hạn ở mức tối đa và tối thiểu theo quy định sau đây:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Các học phần về lý luận chính trị, đại cương pháp luật Việt Nam và các học phần đại cương thuộc lĩnh vực khoa học xã hội và nhân văn, có số sinh viên từ 80 đến 120."
+            },
+            {
+              "letter": "b",
+              "content": "Các học phần cơ sở ngành, học phần chung của các ngành ngôn ngữ nước ngoài: từ 60 đến 80 sinh viên."
+            },
+            {
+              "letter": "c",
+              "content": "Học phần chuyên ngành đối với các ngành không phải ngôn ngữ nước ngoài: từ 50 đến 60 sinh viên."
+            },
+            {
+              "letter": "d",
+              "content": "Học phần chuyên ngành của các ngành ngôn ngữ nước ngoài: từ 40 đến 45 sinh viên."
+            },
+            {
+              "letter": "e",
+              "content": "Học phần thực hành trên máy tính: từ 20 đến 40 sinh viên."
+            },
+            {
+              "letter": "f",
+              "content": "Một số học phần đặc thù có số sinh viên của mỗi lớp do khoa quản lý đề xuất, nhà trường xem xét quyết định."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Trường hợp thực tế phòng học ở các cơ sở có số sinh viên không thể đáp ứng theo quy định khoản 2 Điều này thì Phòng ĐTĐH có thể điều chỉnh sĩ số sinh viên của một số lớp học phần cho phù hợp với phòng học.",
+          "points": [],
+          "references": [
+            "khoản 2 Điều này"
+          ],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III KẾ HOẠCH GIẢNG DẠY VÀ TỔ CHỨC GIẢNG DẠY, KIỂM TRA, ĐÁNH GIÁ HỌC PHẦN, THỰC TẬP TỐT NGHIỆP, KHÓA LUẬN TỐT NGHIỆP VÀ CÔNG TÁC TỐT NGHIỆP",
+      "number": 8,
+      "number_suffix": null,
+      "title": "Quy trình xác định khung lớp các học phần",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Trên cơ sở sĩ số sinh viên quy định tại khoản 2 Điều 7, Phòng ĐTĐH tạm phân chia khung lớp học phần cho tất cả các học phần theo kế hoạch mỗi học kỳ.",
+          "points": [],
+          "references": [
+            "khoản 2 Điều 7"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Phòng ĐTĐH sắp xếp tổ chức cuộc họp có lãnh đạo các khoa và Đại diện Ban giám hiệu để thống nhất khung lớp các học phần.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Căn cứ kết luận cuộc họp ở khoản 2 Điều này, Phòng ĐTĐH thông báo số lớp học phần đến từng khoa để bố trí giảng viên.",
+          "points": [],
+          "references": [
+            "khoản 2 Điều này"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Khi có đầy đủ họ tên giảng viên cho mỗi lớp học phần, Phòng ĐTĐH sắp xếp thời khoá biểu trên hệ thống phần mềm dựa trên những quy định chung của trường và chỉ đạo của Ban giám hiệu ở từng năm học.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Phòng ĐTĐH thông báo thời khoá biểu đến từng khoa để rà soát lần cuối trước khi thông báo cho sinh viên đăng ký học phần.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III KẾ HOẠCH GIẢNG DẠY VÀ TỔ CHỨC GIẢNG DẠY, KIỂM TRA, ĐÁNH GIÁ HỌC PHẦN, THỰC TẬP TỐT NGHIỆP, KHÓA LUẬN TỐT NGHIỆP VÀ CÔNG TÁC TỐT NGHIỆP",
+      "number": 9,
+      "number_suffix": null,
+      "title": "Quy trình đăng ký học phần",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Phòng ĐTĐH thông báo cho sinh viên đăng ký học phần trên hệ thống phần mềm, trong đó mỗi học phần phải có đầy đủ các nội dung sau: tên học phần, mã học phần, học phần bắt buộc hoặc tự chọn, số tín chỉ, tiết học, giảng viên giảng dạy.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Khi kết thúc thời gian đăng ký học phần, Phòng ĐTĐH rà soát, kiểm tra các trường hợp sinh viên đăng ký học phần chưa đúng với quy chế đào tạo hoặc nhầm lẫn để thông báo cho sinh viên điều chỉnh kịp thời; kiểm tra sĩ số sinh viên các lớp học phần để điều chỉnh cho phù hợp với thực tế phòng học, sau đó thông báo cho sinh viên biết các trường hợp bị điều chỉnh.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Sau một thời gian hợp lý để điều chỉnh tất cả các vấn đề liên quan đến đăng ký học phần, Phòng ĐTĐH thông báo thời khoá biểu chính thức cho các khoa và giảng viên để truy cập vào tài khoản cá nhân, xem thời khoá biểu giảng dạy; thông báo cho Phòng Thanh tra - Pháp chế để phân công giám thị giám sát.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III KẾ HOẠCH GIẢNG DẠY VÀ TỔ CHỨC GIẢNG DẠY, KIỂM TRA, ĐÁNH GIÁ HỌC PHẦN, THỰC TẬP TỐT NGHIỆP, KHÓA LUẬN TỐT NGHIỆP VÀ CÔNG TÁC TỐT NGHIỆP",
+      "number": 10,
+      "number_suffix": null,
+      "title": "Tổ chức giảng dạy và thanh tra hoạt động giảng dạy",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Các khoa có trách nhiệm thông báo cho giảng viên biết thời gian bắt đầu giảng dạy ít nhất 5 ngày tính đến ngày thứ hai của tuần đầu tiên giảng dạy.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Các khoa, Phòng Thanh tra - Pháp chế có trách nhiệm tổ chức thanh tra giảng dạy theo quy định hiện hành của nhà trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III KẾ HOẠCH GIẢNG DẠY VÀ TỔ CHỨC GIẢNG DẠY, KIỂM TRA, ĐÁNH GIÁ HỌC PHẦN, THỰC TẬP TỐT NGHIỆP, KHÓA LUẬN TỐT NGHIỆP VÀ CÔNG TÁC TỐT NGHIỆP",
+      "number": 11,
+      "number_suffix": null,
+      "title": "Tổ chức kiểm tra, đánh giá học phần",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Kiểm tra quá trình",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Việc tổ chức kiểm tra quá trình phải đúng với đề cương chi tiết môn học;"
+            },
+            {
+              "letter": "b",
+              "content": "Giảng viên phải thông báo cho sinh viên biết điểm quá trình trước khi kết thúc giảng dạy và chịu trách nhiệm về tính khách quan, trung thực của việc cho điểm."
+            },
+            {
+              "letter": "c",
+              "content": "Giảng viên phải ghi điểm quá trình của sinh viên vào danh sách điểm (theo mẫu) gửi cho khoa theo thông báo."
+            },
+            {
+              "letter": "d",
+              "content": "Việc điều chỉnh điểm quá trình chỉ khi có lý do hợp lý, có xác nhận của khoa và trong thời gian không quá 7 ngày kể từ ngày kết thúc giảng dạy."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Việc tổ chức kiểm tra cuối kỳ thực hiện theo quy định hiện hành của nhà trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III KẾ HOẠCH GIẢNG DẠY VÀ TỔ CHỨC GIẢNG DẠY, KIỂM TRA, ĐÁNH GIÁ HỌC PHẦN, THỰC TẬP TỐT NGHIỆP, KHÓA LUẬN TỐT NGHIỆP VÀ CÔNG TÁC TỐT NGHIỆP",
+      "number": 12,
+      "number_suffix": null,
+      "title": "Thực tập tốt nghiệp",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Thực tập tốt nghiệp được xem là học phần bắt buộc trong CTĐT.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Các khoa có trách nhiệm ban hành quy định hướng dẫn cụ thể về thời gian thực tập, điều kiện đơn vị nhận thực tập, nội dung thực tập, hướng dẫn thực tập, báo cáo thực tập, cách đánh giá, cho điểm báo cáo thực tập và các vấn đề cần thiết khác liên quan đến thực tập.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Việc đánh giá, cho điểm bài báo cáo thực tập phải khách quan, trung thực và công tâm.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Nhà trường xử lý nghiêm mọi trường hợp tiêu cực trong đánh giá, cho điểm báo cáo thực tập.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Trong trường hợp cần thiết hoặc theo định hướng phát triển, nhà trường có thể quy định thống nhất về thực tập tốt nghiệp để áp dụng cho tất cả các chương trình đào tạo nhằm tạo nét đặc trưng của nhà trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III KẾ HOẠCH GIẢNG DẠY VÀ TỔ CHỨC GIẢNG DẠY, KIỂM TRA, ĐÁNH GIÁ HỌC PHẦN, THỰC TẬP TỐT NGHIỆP, KHÓA LUẬN TỐT NGHIỆP VÀ CÔNG TÁC TỐT NGHIỆP",
+      "number": 13,
+      "number_suffix": null,
+      "title": "Khóa luận tốt nghiệp",
+      "clauses": [
+        {
+          "number": null,
+          "content": "Khóa luận tốt nghiệp thực hiện theo quy định hiện hành của nhà trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương III KẾ HOẠCH GIẢNG DẠY VÀ TỔ CHỨC GIẢNG DẠY, KIỂM TRA, ĐÁNH GIÁ HỌC PHẦN, THỰC TẬP TỐT NGHIỆP, KHÓA LUẬN TỐT NGHIỆP VÀ CÔNG TÁC TỐT NGHIỆP",
+      "number": 14,
+      "number_suffix": null,
+      "title": "Công tác tốt nghiệp",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Rà soát các điều kiện tốt nghiệp",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Phòng ĐTĐH thông báo cho sinh viên năm cuối nộp các chứng chỉ tiếng Anh, chứng chỉ tin học để xét tốt nghiệp."
+            },
+            {
+              "letter": "b",
+              "content": "Phòng ĐTĐH phối hợp với các khoa trong việc rà soát lập danh sách sinh viên đủ điều kiện tốt nghiệp theo quy định; và thực hiện các thủ tục công nhận tốt nghiệp, in bằng tốt nghiệp và cấp bằng tốt nghiệp hoặc giấy chứng nhận tốt nghiệp tạm thời."
+            },
+            {
+              "letter": "c",
+              "content": "Việc xét tốt nghiệp được thực hiện ít nhất 2 lần trong một năm học."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Tổ chức lễ tốt nghiệp",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Lễ tốt nghiệp được tổ chức ít nhất 1 lần trong một năm học;"
+            },
+            {
+              "letter": "b",
+              "content": "Buổi lễ được tổ chức trang trọng nhằm tôn vinh những tấm gương sinh viên học giỏi, tài năng và đạo đức tốt."
+            },
+            {
+              "letter": "c",
+              "content": "Trung tâm TT-TCSK chịu trách nhiệm tổ chức lễ tốt nghiệp theo chỉ đạo của nhà trường."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương IV TỔ CHỨC THỰC HIỆN",
+      "number": 15,
+      "number_suffix": null,
+      "title": "Tổ chức thực hiện",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Trong quá trình thực hiện chương trình đào tạo, các đơn vị thuộc trường căn cứ vào hướng dẫn này để thực hiện.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Trong trường hợp có nội dung chưa được hướng dẫn cụ thể thì Phòng ĐTĐH có trách nhiệm nghiên cứu, đề xuất và trình Ban giám hiệu xem xét, đồng thời tiến hành các thủ tục sửa đổi, bổ sung hướng dẫn kịp thời.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": "Chương IV TỔ CHỨC THỰC HIỆN",
+      "number": 16,
+      "number_suffix": null,
+      "title": "Hiệu lực áp dụng",
+      "clauses": [
+        {
+          "number": null,
+          "content": "Hướng dẫn này áp dụng từ năm học 2023-2024.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": {
+            "scope_text": "Hướng dẫn này áp dụng từ năm học 2023-2024.",
+            "applies_from": "từ năm học 2023-2024",
+            "applies_until": null,
+            "applies_from_year": 2023,
+            "applies_until_year": null,
+            "majors": []
+          }
+        }
+      ]
+    }
+  ]
+}

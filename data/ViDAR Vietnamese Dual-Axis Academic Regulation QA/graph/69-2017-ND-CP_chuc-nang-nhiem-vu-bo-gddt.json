@@ -1,0 +1,749 @@
+{
+  "doc_id": "69-2017-ND-CP_chuc-nang-nhiem-vu-bo-gddt",
+  "source_file": "69-2017-ND-CP_chuc-nang-nhiem-vu-bo-gddt.pdf",
+  "page_count": 9,
+  "pages_with_error": [],
+  "document": {
+    "document_number": "69/2017/NĐ-CP",
+    "issued_date": "2017-05-25",
+    "title": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giáo dục và Đào tạo",
+    "issuing_body": "Chính phủ",
+    "legal_basis": [
+      {
+        "document_number": "123/2016/NĐ-CP",
+        "date": "2016-09-01",
+        "content": "Nghị định số 123/2016/NĐ-CP ngày 01 tháng 9 năm 2016 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của bộ, cơ quan ngang bộ"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "chapter": null,
+      "number": 1,
+      "number_suffix": null,
+      "title": "Vị trí và chức năng",
+      "clauses": [
+        {
+          "number": null,
+          "content": "Bộ Giáo dục và Đào tạo là cơ quan của Chính phủ, thực hiện chức năng quản lý nhà nước đối với giáo dục mầm non, giáo dục phổ thông, trung cấp sư phạm, cao đẳng sư phạm, giáo dục đại học và các cơ sở giáo dục khác về: Mục tiêu, chương trình, nội dung giáo dục, quy chế thi, tuyển sinh và văn bằng, chứng chỉ; phát triển đội ngũ nhà giáo và cán bộ quản lý giáo dục; cơ sở vật chất và thiết bị trường học; bảo đảm chất lượng, kiểm định chất lượng giáo dục; quản lý nhà nước các dịch vụ sự nghiệp công thuộc phạm vi quản lý nhà nước của bộ.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 2,
+      "number_suffix": null,
+      "title": "Nhiệm vụ và quyền hạn",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Trình Chính phủ các dự án luật, dự thảo nghị quyết của Quốc hội, dự án pháp lệnh, dự thảo nghị quyết của Ủy ban thường vụ Quốc hội, dự thảo nghị định của Chính phủ theo chương trình xây dựng pháp luật hàng năm của bộ đã được phê duyệt và các nghị quyết, dự án, đề án theo sự phân công của Chính phủ, Thủ tướng Chính phủ; cơ chế, chính sách huy động các nguồn lực xã hội để phát triển giáo dục, đào tạo, xây dựng xã hội học tập và phân luồng giáo dục.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Trình Chính phủ, Thủ tướng Chính phủ chiến lược, quy hoạch, kế hoạch phát triển dài hạn, trung hạn, hàng năm và các dự án, công trình quan trọng quốc gia thuộc phạm vi quản lý nhà nước của bộ.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Trình Thủ tướng Chính phủ dự thảo quyết định, chỉ thị, chương trình mục tiêu quốc gia, chương trình quốc gia, chương trình hành động quốc gia và các văn bản khác về ngành, lĩnh vực thuộc phạm vi quản lý nhà nước của bộ hoặc theo phân công của Chính phủ, Thủ tướng Chính phủ.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Ban hành thông tư và các văn bản khác về lĩnh vực thuộc phạm vi quản nhà nước của bộ.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Chỉ đạo, hướng dẫn, tổ chức thực hiện các văn bản quy phạm pháp luật, chiến lược, quy hoạch, kế hoạch, chương trình mục tiêu quốc gia, chương trình quốc gia, chương trình hành động quốc gia, các dự án, công trình quan trọng quốc gia sau khi được phê duyệt; thông tin, tuyên truyền, phổ biến, giáo dục pháp luật về giáo dục, đào tạo.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "6",
+          "content": "Về mục tiêu, chương trình, nội dung giáo dục:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Quy định mục tiêu giáo dục, đào tạo phù hợp với các cấp học và trình độ đào tạo của hệ thống giáo dục quốc dân thuộc phạm vi quản lý nhà nước của bộ;"
+            },
+            {
+              "letter": "b",
+              "content": "Ban hành chương trình giáo dục mầm non, giáo dục phổ thông, giáo dục thường xuyên;"
+            },
+            {
+              "letter": "c",
+              "content": "Ban hành, cập nhật và hướng dẫn danh mục giáo dục, đào tạo cấp IV trình độ trung cấp sư phạm, cao đẳng sư phạm, đại học, thạc sĩ, tiến sĩ; quy chế đào tạo và liên kết đào tạo;"
+            },
+            {
+              "letter": "d",
+              "content": "Quy định khối lượng kiến thức tối thiểu, yêu cầu về năng lực mà người học đạt được sau khi tốt nghiệp trung cấp sư phạm, cao đẳng sư phạm, đại học, thạc sĩ, tiến sĩ; quy trình xây dựng, thẩm định và ban hành chương trình đào tạo trình độ trung cấp sư phạm, cao đẳng sư phạm, đại học, thạc sĩ, tiến sĩ; các môn học bắt buộc trong chương trình đào tạo đối với các trình độ đào tạo của cơ sở giáo dục đại học có vốn đầu tư nước ngoài."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "7",
+          "content": "Về sách giáo khoa, giáo trình, tài liệu:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Quy định việc biên soạn, thẩm định, phê duyệt tài liệu được phép sử dụng; hướng dẫn việc lựa chọn tài liệu trong các cơ sở giáo dục mầm non;"
+            },
+            {
+              "letter": "b",
+              "content": "Quy định tiêu chuẩn, quy trình biên soạn, chỉnh sửa sách giáo khoa; quy định nhiệm vụ, quyền hạn, phương thức hoạt động, tiêu chuẩn, số lượng và cơ cấu thành viên của Hội đồng quốc gia thẩm định sách giáo khoa; ban hành tiêu chí đánh giá sách giáo khoa và phê duyệt sách giáo khoa được phép sử dụng trên cơ sở kết quả thẩm định của Hội đồng quốc gia thẩm định sách giáo khoa; hướng dẫn việc lựa chọn sách giáo khoa trong các cơ sở giáo dục phổ thông;"
+            },
+            {
+              "letter": "c",
+              "content": "Quy định việc tổ chức biên soạn, lựa chọn, thẩm định, duyệt và sử dụng tài liệu giảng dạy, giáo trình đào tạo trình độ trung cấp sư phạm, cao đẳng sư phạm, đại học, thạc sĩ, tiến sĩ; tổ chức biên soạn giáo trình các môn lý luận chính trị, quốc phòng và an ninh để làm tài liệu sử dụng thống nhất trong giảng dạy, học tập trình độ trung cấp sư phạm, cao đẳng sư phạm, đại học, thạc sĩ, tiến sĩ;"
+            },
+            {
+              "letter": "d",
+              "content": "Chỉ đạo tổ chức biên soạn tài liệu xóa mù chữ, giáo dục tiếp tục sau khi biết chữ và các tài liệu giáo dục thường xuyên khác."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "8",
+          "content": "Về quy chế thi, tuyển sinh và văn bằng, chứng chỉ:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Chủ trì xây dựng, trình cơ quan có thẩm quyền ký hiệp định về tương đương văn bằng hoặc công nhận lẫn nhau về văn bằng với các nước, tổ chức quốc tế;"
+            },
+            {
+              "letter": "b",
+              "content": "Ban hành quy chế thi, tuyển sinh; quy định về kiểm tra và đánh giá người học;"
+            },
+            {
+              "letter": "c",
+              "content": "Quy định về mẫu văn bằng, chứng chỉ; việc in và quản lý, cấp phát, thu hồi, hủy bỏ văn bằng, chứng chỉ;"
+            },
+            {
+              "letter": "d",
+              "content": "Quy định việc công nhận văn bằng do cơ sở giáo dục nước ngoài cấp cho người Việt Nam; quy định văn bằng công nhận trình độ kỹ năng thực hành, ứng dụng cho người được đào tạo chuyên sâu sau khi tốt nghiệp đại học ở một số ngành chuyên môn đặc thù;"
+            },
+            {
+              "letter": "đ",
+              "content": "Quy định trách nhiệm và thẩm quyền cấp văn bằng của cơ sở giáo dục đại học Việt Nam khi liên kết đào tạo với cơ sở giáo dục đại học nước ngoài; quy định trách nhiệm của cơ sở giáo dục đại học có vốn đầu tư nước ngoài thực hiện việc cấp văn bằng giáo dục đại học tại Việt Nam."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "9",
+          "content": "Về phát triển đội ngũ nhà giáo và cán bộ quản lý giáo dục:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Quy định chế độ làm việc của nhà giáo và cán bộ quản lý giáo dục; danh mục khung vị trí việc làm và định mức số lượng người làm việc trong các cơ sở giáo dục, đào tạo;"
+            },
+            {
+              "letter": "b",
+              "content": "Quy định tiêu chuẩn người đứng đầu, cấp phó người đứng đầu các cơ sở giáo dục mầm non, phổ thông, giáo dục thường xuyên, trường trung cấp sư phạm, cao đẳng sư phạm; xây dựng trình Thủ tướng Chính phủ ban hành tiêu chuẩn người đứng đầu, cấp phó người đứng đầu các cơ sở giáo dục đại học; hướng dẫn tiêu chuẩn chức danh Giám đốc, Phó Giám đốc Sở Giáo dục và Đào tạo, Trưởng phòng, Phó trưởng phòng Giáo dục và Đào tạo; quy định chuẩn nghề nghiệp nhà giáo;"
+            },
+            {
+              "letter": "c",
+              "content": "Xây dựng trình Thủ tướng Chính phủ quy định tiêu chuẩn, thủ tục bổ nhiệm, miễn nhiệm chức danh giáo sư, phó giáo sư;"
+            },
+            {
+              "letter": "d",
+              "content": "Chủ trì, phối hợp với Bộ Nội vụ ban hành quy chế thi, xét thăng hạng chức danh nghề nghiệp viên chức thuộc phạm vi quản lý nhà nước của bộ;"
+            },
+            {
+              "letter": "đ",
+              "content": "Quản lý, hướng dẫn thực hiện các chính sách về đào tạo, bồi dưỡng, đãi ngộ đối với nhà giáo và cán bộ quản lý giáo dục; theo dõi, giám sát tình hình thực hiện tuyển dụng, sử dụng nhà giáo và cán bộ quản lý giáo dục tại các bộ, ngành và địa phương."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "10",
+          "content": "Quản lý cơ sở vật chất và thiết bị trường học:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Xây dựng công bố theo thẩm quyền hoặc đề nghị cơ quan có thẩm quyền công bố tiêu chuẩn, quy chuẩn về cơ sở vật chất, thiết bị trường học và vệ sinh học đường;"
+            },
+            {
+              "letter": "b",
+              "content": "Quản lý cơ sở vật chất, thiết bị trường học trong lĩnh vực giáo dục, đào tạo thuộc phạm vi quản lý nhà nước của bộ."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "11",
+          "content": "Quản lý tài chính, tài sản và đầu tư công:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Lập dự toán ngân sách hàng năm, kế hoạch tài chính - ngân sách nhà nước 3 năm của bộ; quản lý tài sản các cơ quan, đơn vị trực thuộc bộ theo quy định của pháp luật;"
+            },
+            {
+              "letter": "b",
+              "content": "Xây dựng, trình cấp có thẩm quyền ban hành chế độ, tiêu chuẩn, định mức chi ngân sách thuộc lĩnh vực giáo dục, đào tạo; cơ chế thu, sử dụng giá dịch vụ trong lĩnh vực giáo dục, đào tạo đối với các loại hình trường thuộc phạm vi quản lý nhà nước của bộ;"
+            },
+            {
+              "letter": "c",
+              "content": "Theo dõi, kiểm tra tình hình thực hiện ngân sách thuộc lĩnh vực giáo dục, đào tạo tại các bộ, ngành và địa phương;"
+            },
+            {
+              "letter": "d",
+              "content": "Ban hành, hướng dẫn việc thực hiện tiêu chuẩn, quy chuẩn, định mức kinh tế - kỹ thuật trong lĩnh vực giáo dục, đào tạo;"
+            },
+            {
+              "letter": "đ",
+              "content": "Lập kế hoạch đầu tư công của bộ, quyết định chủ trương đầu tư, quyết định đầu tư chương trình, dự án thuộc phạm vi quản lý theo quy định của Luật đầu tư công; quản lý, triển khai các dự án đầu tư cho giáo dục, đào tạo theo quy định của pháp luật; theo dõi, đánh giá, giám sát tình hình thực hiện kế hoạch, chương trình, dự án thuộc phạm vi quản lý và thực hiện nhiệm vụ, quyền hạn khác trong lĩnh vực đầu tư công do Chính phủ, Thủ tướng Chính phủ giao hoặc theo quy định của pháp luật;"
+            },
+            {
+              "letter": "e",
+              "content": "Chủ trì, phối hợp với Bộ Tài chính xây dựng, trình cấp có thẩm quyền ban hành chính sách học bổng. Phối hợp với Bộ Tài chính xây dựng, trình cấp có thẩm quyền ban hành chính sách tín dụng ưu đãi cho học sinh, sinh viên, gia đình chính sách và các chính sách khác đối với người học."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "12",
+          "content": "Bảo đảm chất lượng giáo dục:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Ban hành chuẩn quốc gia đối với cơ sở giáo dục, đào tạo thuộc phạm vi quản lý nhà nước của bộ theo khung cơ cấu hệ thống giáo dục quốc dân và khung trình độ quốc gia Việt Nam; hướng dẫn chi tiết thực hiện phân tầng, xếp hạng các cơ sở giáo dục đại học định hướng nghiên cứu, định hướng ứng dụng; điều kiện đảm bảo chất lượng tối thiểu để thực hiện chương trình đào tạo;"
+            },
+            {
+              "letter": "b",
+              "content": "Xây dựng, trình Chính phủ quy định điều kiện, thẩm quyền, thủ tục cấp, thu hồi giấy chứng nhận đăng ký hoạt động hoặc giấy chứng nhận đăng ký bổ sung hoạt động giáo dục trình độ trung cấp sư phạm, cao đẳng sư phạm; điều kiện và thủ tục cho phép hoạt động đào tạo, đình chỉ hoạt động đào tạo đối với các trường đại học, học viện, đại học và cơ sở giáo dục đại học có vốn đầu tư nước ngoài;"
+            },
+            {
+              "letter": "c",
+              "content": "Quyết định cho phép hoạt động đào tạo, đình chỉ hoạt động đào tạo đối với các trường đại học, học viện, viện nghiên cứu khoa học được phép đào tạo trình độ tiến sĩ và cơ sở giáo dục đại học có vốn đầu tư nước ngoài. Quy định cụ thể điều kiện, trình tự, thủ tục mở hoặc đình chỉ hoạt động của ngành đào tạo trình độ đại học và ngành hoặc chuyên ngành đào tạo trình độ thạc sĩ, tiến sĩ; quyết định cho phép mở hoặc đình chỉ hoạt động của ngành đào tạo trình độ đại học, ngành hoặc chuyên ngành đào tạo trình độ thạc sĩ, tiến sĩ;"
+            },
+            {
+              "letter": "d",
+              "content": "Quy định về việc xác định chỉ tiêu tuyển sinh trình độ trung cấp sư phạm, cao đẳng sư phạm, đại học, thạc sĩ, tiến sĩ;"
+            },
+            {
+              "letter": "đ",
+              "content": "Chỉ đạo, hướng dẫn công tác đảm bảo chất lượng giáo dục trong các cơ sở giáo dục, đào tạo thuộc phạm vi quản lý nhà nước của bộ."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "13",
+          "content": "Kiểm định chất lượng giáo dục:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Quy định tiêu chuẩn đánh giá chất lượng giáo dục; quy trình và chu kỳ kiểm định chất lượng giáo dục ở các cấp học và các trình độ đào tạo thuộc phạm vi quản lý nhà nước của bộ;"
+            },
+            {
+              "letter": "b",
+              "content": "Xây dựng, trình Chính phủ quy định điều kiện thành lập, giải thể, nhiệm vụ, quyền hạn của tổ chức kiểm định chất lượng giáo dục;"
+            },
+            {
+              "letter": "c",
+              "content": "Quy định việc cấp và thu hồi giấy chứng nhận kiểm định chất lượng giáo dục;"
+            },
+            {
+              "letter": "d",
+              "content": "Chỉ đạo, hướng dẫn công tác kiểm định chất lượng cơ sở giáo dục, đào tạo, chương trình giáo dục, đào tạo thuộc phạm vi quản lý nhà nước của bộ."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "14",
+          "content": "Quản lý cơ sở giáo dục, đào tạo:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Ban hành điều lệ, quy chế trường mầm non, trường tiểu học, trường trung học cơ sở, trường trung học phổ thông, trường phổ thông có nhiều cấp học, cơ sở giáo dục thường xuyên, trường chuyên biệt, trường trung cấp sư phạm, trường cao đẳng sư phạm và các cơ sở giáo dục khác thuộc phạm vi quản lý nhà nước của bộ;"
+            },
+            {
+              "letter": "b",
+              "content": "Xây dựng trình Thủ tướng Chính phủ phê duyệt quy hoạch mạng lưới các cơ sở giáo dục đại học và mạng lưới cơ sở đào tạo giáo viên;"
+            },
+            {
+              "letter": "c",
+              "content": "Xây dựng trình Chính phủ quy định điều kiện và thủ tục thành lập hoặc cho phép thành lập, sáp nhập, chia, tách giải thể các cơ sở giáo dục, đào tạo thuộc phạm vi quản lý nhà nước của bộ; chức năng, nhiệm vụ, quyền hạn của đại học quốc gia. Xây dựng trình Thủ tướng Chính phủ ban hành quy chế tổ chức và hoạt động của đại học quốc gia và các cơ sở giáo dục đại học thành viên."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "15",
+          "content": "Quyết định và chỉ đạo thực hiện chương trình cải cách hành chính của bộ theo mục tiêu và nội dung chương trình cải cách hành chính nhà nước đã được Chính phủ, Thủ tướng Chính phủ phê duyệt.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "16",
+          "content": "Hợp tác quốc tế:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Quản lý, hướng dẫn cơ sở giáo dục đào tạo thuộc thẩm quyền quản lý nhà nước thực hiện hợp tác quốc tế trong giảng dạy, đào tạo, xây dựng cơ sở vật chất kỹ thuật, nghiên cứu khoa học và chuyển giao công nghệ; ban hành hoặc trình cấp có thẩm quyền ban hành quy định về quản lý hoạt động của cơ sở giáo dục nước ngoài tại Việt Nam;"
+            },
+            {
+              "letter": "b",
+              "content": "Ban hành quy chế quản lý người nước ngoài học tập tại các cơ sở giáo dục ở Việt Nam. Hướng dẫn việc dạy và học tiếng Việt cho người nước ngoài và người Việt Nam ở nước ngoài."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "17",
+          "content": "Về hoạt động khoa học và công nghệ, bảo vệ môi trường:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Xây dựng trình cấp có thẩm quyền ban hành chính sách phát triển khoa học và công nghệ, giáo dục bảo vệ môi trường trong các cơ sở giáo dục, đào tạo;"
+            },
+            {
+              "letter": "b",
+              "content": "Phê duyệt và tổ chức thực hiện các đề án, dự án phát triển khoa học và công nghệ, giáo dục bảo vệ môi trường trong các cơ sở giáo dục, đào tạo trực thuộc bộ."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "18",
+          "content": "Về dịch vụ sự nghiệp công:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Quy định tiêu chí, tiêu chuẩn chất lượng dịch vụ sự nghiệp công; cơ chế giám sát, đánh giá hiệu quả hoạt động của đơn vị sự nghiệp công trong lĩnh vực giáo dục, đào tạo;"
+            },
+            {
+              "letter": "b",
+              "content": "Hướng dẫn thực hiện chính sách, pháp luật và hỗ trợ các tổ chức thực hiện các hoạt động sự nghiệp dịch vụ công trong lĩnh vực thuộc phạm vi quản lý nhà nước của bộ."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "19",
+          "content": "Về công tác thống kê, xây dựng dữ liệu ngành:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Tổ chức, chỉ đạo thực hiện công tác thống kê; thu thập, tổng hợp, phân tích, quản lý và lưu trữ thông tin thống kê; xây dựng, ban hành hệ thống chỉ tiêu thống kê và chế độ báo cáo thống kê ngành giáo dục, đào tạo;"
+            },
+            {
+              "letter": "b",
+              "content": "Xây dựng cơ sở dữ liệu ngành giáo dục, đào tạo."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "20",
+          "content": "Về công nghệ thông tin:",
+          "points": [
+            {
+              "letter": "a",
+              "content": "Xây dựng trình cấp có thẩm quyền ban hành chính sách về ứng dụng công nghệ thông tin trong lĩnh vực giáo dục, đào tạo;"
+            },
+            {
+              "letter": "b",
+              "content": "Phê duyệt và tổ chức thực hiện các đề án, dự án về tăng cường ứng dụng công nghệ thông tin trong các cơ sở giáo dục, đào tạo."
+            }
+          ],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "21",
+          "content": "Quản lý tổ chức bộ máy, biên chế, cán bộ, công chức, viên chức người lao động; thực hiện chính sách tiền lương và các chế độ, chính sách khác đối với cán bộ, công chức, viên chức thuộc phạm vi quản lý nhà nước của bộ theo quy định của pháp luật.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "22",
+          "content": "Thanh tra; kiểm tra; giải quyết khiếu nại, tố cáo; phòng, chống tham nhũng; thực hành tiết kiệm, chống lãng phí và xử lý vi phạm theo quy định của pháp luật.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "23",
+          "content": "Thực hiện các nhiệm vụ, quyền hạn khác do Chính phủ, Thủ tướng Chính phủ giao hoặc theo quy định của pháp luật.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 3,
+      "number_suffix": null,
+      "title": "Cơ cấu tổ chức",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Vụ Giáo dục Mầm non.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Vụ Giáo dục Tiểu học.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "3",
+          "content": "Vụ Giáo dục Trung học.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "4",
+          "content": "Vụ Giáo dục Đại học.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "5",
+          "content": "Vụ Giáo dục dân tộc.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "6",
+          "content": "Vụ Giáo dục thường xuyên.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "7",
+          "content": "Vụ Giáo dục Quốc phòng và An ninh.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "8",
+          "content": "Vụ Giáo dục Chính trị và Công tác học sinh, sinh viên.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "9",
+          "content": "Vụ Giáo dục thể chất.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "10",
+          "content": "Vụ Tổ chức cán bộ.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "11",
+          "content": "Vụ Kế hoạch - Tài chính.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "12",
+          "content": "Vụ Khoa học, Công nghệ và Môi trường.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "13",
+          "content": "Vụ Pháp chế.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "14",
+          "content": "Vụ Thi đua - Khen thưởng.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "15",
+          "content": "Văn phòng.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "16",
+          "content": "Thanh tra.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "17",
+          "content": "Cục Quản lý chất lượng.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "18",
+          "content": "Cục Nhà giáo và Cán bộ quản lý giáo dục.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "19",
+          "content": "Cục Công nghệ thông tin.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "20",
+          "content": "Cục Hợp tác quốc tế.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "21",
+          "content": "Cục Cơ sở vật chất.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "22",
+          "content": "Viện Khoa học Giáo dục Việt Nam.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "23",
+          "content": "Học viện Quản lý giáo dục.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "24",
+          "content": "Trường Cán bộ quản lý giáo dục thành phố Hồ Chí Minh.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "25",
+          "content": "Báo Giáo dục và Thời đại.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "26",
+          "content": "Tạp chí Giáo dục.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": null,
+          "content": "Các đơn vị quy định từ khoản 1 đến khoản 21 Điều này là các đơn vị giúp Bộ trưởng thực hiện chức năng quản lý nhà nước; các đơn vị quy định từ khoản 22 đến khoản 26 Điều này là các đơn vị sự nghiệp trực thuộc phục vụ chức năng quản lý nhà nước của bộ.",
+          "points": [],
+          "references": [
+            "khoản 1 đến khoản 21 Điều này",
+            "khoản 22 đến khoản 26 Điều này"
+          ],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": null,
+          "content": "Bộ trưởng Bộ Giáo dục và Đào tạo trình Thủ tướng Chính phủ ban hành danh sách các đơn vị sự nghiệp công lập thuộc bộ.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": null,
+          "content": "Bộ trưởng Bộ Giáo dục và Đào tạo ban hành quyết định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của các Vụ, Cục, Thanh tra, Văn phòng, đơn vị sự nghiệp công lập và các đơn vị khác thuộc bộ theo quy định của pháp luật.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": null,
+          "content": "Văn phòng có 06 phòng.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": null,
+          "content": "Thanh tra, Cục Quản lý chất lượng, Cục Hợp tác quốc tế có 04 phòng.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": null,
+          "content": "Cục Công nghệ thông tin, Cục Nhà giáo và Cán bộ quản lý giáo dục, Cục Cơ sở vật chất có 03 phòng.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 4,
+      "number_suffix": null,
+      "title": "Hiệu lực thi hành",
+      "clauses": [
+        {
+          "number": "1",
+          "content": "Nghị định này có hiệu lực thi hành từ ngày ký ban hành.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        },
+        {
+          "number": "2",
+          "content": "Nghị định này thay thế Nghị định số 32/2008/NĐ-CP ngày 19 tháng 3 năm 2008 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giáo dục và Đào tạo.",
+          "points": [],
+          "references": [],
+          "supersedes": [
+            {
+              "action": "replaces",
+              "target_document_number": "32/2008/NĐ-CP",
+              "target_date": "2008-03-19",
+              "target_scope": null
+            }
+          ],
+          "applicability": null
+        }
+      ]
+    },
+    {
+      "chapter": null,
+      "number": 5,
+      "number_suffix": null,
+      "title": "Trách nhiệm thi hành",
+      "clauses": [
+        {
+          "number": null,
+          "content": "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này./.",
+          "points": [],
+          "references": [],
+          "supersedes": [],
+          "applicability": null
+        }
+      ]
+    }
+  ]
+}
