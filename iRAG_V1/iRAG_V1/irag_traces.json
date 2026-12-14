@@ -1,0 +1,2312 @@
+[
+  {
+    "id": "01899ad3-1544-4a3f-80d0-78807558bf96",
+    "question": "Film điện ảnh mà Margalit Ruth \"Maggie\" Gyllenhaal nhận được vai phụ độc lập vào năm 2001 có kinh phí là 4,5 triệu USD phải không?",
+    "steps": [
+      {
+        "query": "Film điện ảnh mà Margalit Ruth \"Maggie\" Gyllenhaal nhận được vai phụ độc lập vào năm 2001 có kinh phí là 4,5 triệu USD phải không?",
+        "titles": [
+          "Maggie Gyllenhaal",
+          "Donnie Darko"
+        ],
+        "rejected": [
+          {
+            "title": "Donnie Darko",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "0 | Newmarket Films | phân phối | bộ phim Donnie Darko"
+          },
+          {
+            "title": "Donnie Darko",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "2 | Bộ phim Donnie Darko | thu về | 4,1 triệu đôla trên toàn cầu"
+          },
+          {
+            "title": "Donnie Darko",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "3 | Giới phê bình | khen ngợi | bộ phim Donnie Darko"
+          }
+        ],
+        "fallback": false,
+        "candidates": [
+          {
+            "title": "Maggie Gyllenhaal",
+            "sent_id": 0,
+            "subject": "Margalit Ruth \"Maggie\" Gyllenhaal",
+            "relation": "sinh",
+            "object": "ngày 16 tháng 11 năm 1977"
+          },
+          {
+            "title": "Maggie Gyllenhaal",
+            "sent_id": 2,
+            "subject": "Maggie Gyllenhaal",
+            "relation": "vai diễn đột phá",
+            "object": "thư ký"
+          },
+          {
+            "title": "Donnie Darko",
+            "sent_id": 4,
+            "subject": "Bộ phim Donnie Darko",
+            "relation": "phát hành",
+            "object": "bản Director's Cut"
+          }
+        ],
+        "selected": [
+          {
+            "title": "Maggie Gyllenhaal",
+            "sent_id": 0,
+            "subject": "Margalit Ruth \"Maggie\" Gyllenhaal",
+            "relation": "sinh",
+            "object": "ngày 16 tháng 11 năm 1977"
+          },
+          {
+            "title": "Maggie Gyllenhaal",
+            "sent_id": 2,
+            "subject": "Maggie Gyllenhaal",
+            "relation": "vai diễn đột phá",
+            "object": "thư ký"
+          },
+          {
+            "title": "Donnie Darko",
+            "sent_id": 4,
+            "subject": "Bộ phim Donnie Darko",
+            "relation": "phát hành",
+            "object": "bản Director's Cut"
+          }
+        ],
+        "next_query": ""
+      }
+    ],
+    "sources": {
+      "Donnie Darko": [
+        "Ban đầu, bộ phim dự kiến phát hành đĩa phim luôn trước khi được phân phối bởi hãng Newmarket Films.",
+        "Kinh phí làm phim này là 4,5 triệu USD và được quay trong vòng 28 ngày.",
+        "Không như dự kiến, bộ phim chỉ thu về 4,1 triệu trên toàn cầu.",
+        "Mặc dù vậy, bộ phim nhận được rất nhiều lời khen ngợi từ giới phê bình và lượng người xem tăng rất nhanh.",
+        "Do đó năm 2004, bộ phim phát hành bản Director's Cut."
+      ],
+      "Maggie Gyllenhaal": [
+        "Margalit Ruth \"Maggie\" Gyllenhaal ( JIL-ən-hawl; sinh ngày 16 tháng 11 năm 1977) là một nữ diễn viên người Mỹ.",
+        "Cô khởi đầu sự nghiệp điện ảnh với các bộ phim được đạo diễn bởi cha mình, Stephen Gyllenhaal, và nhận được vai phụ trong phim điện ảnh độc lập Donnie Darko (2001), bộ phim với em trai cô Jake Gyllenhaal đóng vai chính.",
+        "Vai diễn đột phá của cô là vai thư ký trong phim."
+      ]
+    },
+    "prediction": "không",
+    "unresolved_query": ""
+  },
+  {
+    "id": "2cde448c-733b-49aa-a468-2a8154eb8ece",
+    "question": "Giải thưởng mà Mario J. Molina nhận năm 1995 được trao bởi Viện phim Mỹ phải không?",
+    "steps": [
+      {
+        "query": "Giải thưởng mà Mario J. Molina nhận năm 1995 được trao bởi Viện phim Mỹ phải không?",
+        "titles": [
+          "Mario J. Molina",
+          "Giải Primetime Emmy"
+        ],
+        "rejected": [
+          {
+            "title": "Mario J. Molina",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "3 | Mario José Molina-Pasquel Molina | nhận năm 1974 | tầng ozone"
+          },
+          {
+            "title": "Giải Primetime Emmy",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "2 | Giải Primetime Emmy | được trao | Viện Nghệ thuật và khoa học truyền hình"
+          }
+        ],
+        "fallback": false,
+        "candidates": [
+          {
+            "title": "Mario J. Molina",
+            "sent_id": 0,
+            "subject": "Mario José Molina-Pasquel Molina",
+            "relation": "sinh",
+            "object": "19 tháng 3 năm 1943"
+          },
+          {
+            "title": "Mario J. Molina",
+            "sent_id": 1,
+            "subject": "Mario José Molina-Pasquel Molina",
+            "relation": "nhận năm 1995",
+            "object": "giải Nobel Hóa học"
+          },
+          {
+            "title": "Mario J. Molina",
+            "sent_id": 2,
+            "subject": "Mario José Molina-Pasquel Molina",
+            "relation": "nhận năm 1974",
+            "object": "các CFC"
+          },
+          {
+            "title": "Giải Primetime Emmy",
+            "sent_id": 0,
+            "subject": "Giải Primetime Emmy",
+            "relation": "là",
+            "object": "giải thưởng Mỹ"
+          },
+          {
+            "title": "Giải Primetime Emmy",
+            "sent_id": 1,
+            "subject": "Giải Primetime Emmy",
+            "relation": "tương đương với",
+            "object": "Giải Oscar"
+          },
+          {
+            "title": "Giải Primetime Emmy",
+            "sent_id": 3,
+            "subject": "Giải Primetime Emmy",
+            "relation": "lên sóng",
+            "object": "giữa tháng 9"
+          },
+          {
+            "title": "Giải Primetime Emmy",
+            "sent_id": 4,
+            "subject": "Giải Primetime Emmy",
+            "relation": "luân phiên",
+            "object": "4 nhà đài lớn"
+          },
+          {
+            "title": "Giải Primetime Emmy",
+            "sent_id": 5,
+            "subject": "Giải Primetime Emmy",
+            "relation": "dời",
+            "object": "cuối tháng 8"
+          }
+        ],
+        "selected": [
+          {
+            "title": "Mario J. Molina",
+            "sent_id": 1,
+            "subject": "Mario José Molina-Pasquel Molina",
+            "relation": "nhận năm 1995",
+            "object": "giải Nobel Hóa học"
+          }
+        ],
+        "next_query": ""
+      }
+    ],
+    "sources": {
+      "Giải Primetime Emmy": [
+        "Giải Primetime Emmy (tựa gốc: Primetime Emmy Award) là giải thưởng Mỹ được trao tặng bởi Viện Nghệ thuật và khoa học truyền hình nhằm công nhận những thành tựu chương trình truyền hình trong giờ vàng tại Mỹ.",
+        "Giải thưởng thuộc giải Emmy, được xem là tương đương với Giải Oscar (điện ảnh), Giải Grammy (âm nhạc) và Giải Tony (sân khấu).",
+        "Trao lần đầu vào năm 1949, giải thưởng thường được nhắc đến đơn giản là \"Giải Emmy\" trước khi tách ra với Giải Daytime Emmy được tổ chức vào thập niên 1970.",
+        "Giải thưởng thường lên sóng vào giữa tháng 9, vào ngày Chủ nhật trước khi mùa chiếu truyền hình Thu bắt đầu.",
+        "Giải thường luân phiên giữa 4 nhà đài lớn (CBS, ABC, NBC và Fox).",
+        "Vào năm 2006, 2010 và 2014, giải dời lên cuối tháng 8 để tránh sự kiện Sunday Night NFL Football của đài NBC."
+      ],
+      "Mario J. Molina": [
+        "Mario José Molina-Pasquel Molina (sinh 19 tháng 3 năm 1943) là nhà hóa học người Mỹ gốc Mexico.",
+        "Ông nhận Giải Nobel Hóa học năm 1995 khi là một trong ba người (còn lại là F. Sherwood Rowland và Paul J. Crutzen) nghiên cứu sự hình thành và phân hủy tầng ozone.",
+        "Ông và Rowland nhận biết các CFC có khả năng phá hủy tầng ôzôn vào năm 1974.",
+        "Đây là cơ sở quan trọng để các loại tủ lạnh ngày nay không sử dụng chất làm lạnh này."
+      ]
+    },
+    "prediction": "không",
+    "unresolved_query": ""
+  },
+  {
+    "id": "e76e5f39-2e27-45bf-896b-9ed13b1492f5",
+    "question": "Bảng xếp hạng mà phiên bản \"I Will Always Love You\" của Parton đạt vị trí số một liệt kê danh sách 60 ca khúc phải không?",
+    "steps": [
+      {
+        "query": "Bảng xếp hạng mà phiên bản \"I Will Always Love You\" của Parton đạt vị trí số một liệt kê danh sách 60 ca khúc phải không?",
+        "titles": [
+          "I Will Always Love You",
+          "Hot Country Songs"
+        ],
+        "rejected": [
+          {
+            "title": "I Will Always Love You",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "3 | phiên bản \"I Will Always Love You\" | đạt vị trí số một | Billboard Hot Country Songs"
+          }
+        ],
+        "fallback": false,
+        "candidates": [
+          {
+            "title": "I Will Always Love You",
+            "sent_id": 0,
+            "subject": "I Will Always Love You",
+            "relation": "được viết",
+            "object": "Dolly Parton"
+          },
+          {
+            "title": "I Will Always Love You",
+            "sent_id": 1,
+            "subject": "phiên bản nhạc đồng quê của bà",
+            "relation": "nội dung",
+            "object": "lời chia tay"
+          },
+          {
+            "title": "I Will Always Love You",
+            "sent_id": 2,
+            "subject": "phiên bản \"I Will Always Love You\"",
+            "relation": "gặt hái",
+            "object": "nhiều thành công thương mại"
+          },
+          {
+            "title": "Hot Country Songs",
+            "sent_id": 0,
+            "subject": "Hot Country Songs",
+            "relation": "là tên",
+            "object": "một bảng xếp hạng"
+          },
+          {
+            "title": "Hot Country Songs",
+            "sent_id": 1,
+            "subject": "Hot Country Songs",
+            "relation": "liệt kê",
+            "object": "danh sách 60 bài hát"
+          },
+          {
+            "title": "Hot Country Songs",
+            "sent_id": 2,
+            "subject": "Hot Country Songs",
+            "relation": "không tính",
+            "object": "các ca khúc nhạc số"
+          }
+        ],
+        "selected": [
+          {
+            "title": "Hot Country Songs",
+            "sent_id": 1,
+            "subject": "Hot Country Songs",
+            "relation": "liệt kê",
+            "object": "danh sách 60 bài hát"
+          }
+        ],
+        "next_query": ""
+      }
+    ],
+    "sources": {
+      "Hot Country Songs": [
+        "Hot Country Songs là tên một bảng xếp hạng được phát hành hàng tuần bởi tạp chí âm nhạc Billboard ở Hoa Kỳ.",
+        "Bảng xếp hạng này liệt kê danh sách 60 bài hát thể loại nhạc đồng quê phổ biến nhất tại Hoa Kỳ, dựa trên tần suất phát thanh và doanh số đĩa.",
+        "Bảng xếp hạng không tính các ca khúc nhạc số (nhạc tải về), tuy nhiên, các bài hát được phát hành dưới dạng nhạc số khi có đủ lượt phát thanh vẫn được lọt vào bảng xếp hạng này."
+      ],
+      "I Will Always Love You": [
+        "\"I Will Always Love You\" là một bài hát được viết bởi ca sĩ kiêm nhạc sĩ người Mỹ Dolly Parton vào năm 1973.",
+        "Phiên bản nhạc đồng quê của bà được phát hành làm đĩa đơn vào năm 1974 với nội dung được viết như là lời chia tay đối với người cố vấn cho sự nghiệp âm nhạc của Parton trong 7 năm, Porter Wagoner, sau quyết định theo đuổi sự nghiệp hát đơn của bà.",
+        "Phiên bản \"I Will Always Love You\" của Parton đã gặt hái nhiều thành công thương mại, đạt vị trí số một trên bảng xếp hạng Billboard Hot Country Songs ở hai thời điểm khác nhau.",
+        "Nó lần đầu tiên đạt vị trí quán quân vào tháng 6 năm 1974, và sau đó đạt được thành tích này một lần nữa vào tháng 10 năm 1982, với bản thu âm lại của bà cho nhạc phim The Best Little Whorehouse in Texas, giúp Parton trở thành nghệ sĩ đầu tiên trong lịch sử đạt được vị trí số một với hai lần khác nhau cho cùng một bài hát."
+      ]
+    },
+    "prediction": "đúng",
+    "unresolved_query": ""
+  },
+  {
+    "id": "a44c8fcb-670d-4c76-a2e0-d7e577e689e7",
+    "question": "Đất nước của Kailash Satyarthi tiếp giáp với biển Ả Rập ở phía Tây – Nam phải không?",
+    "steps": [
+      {
+        "query": "Đất nước của Kailash Satyarthi tiếp giáp với biển Ả Rập ở phía Tây – Nam phải không?",
+        "titles": [
+          "Địa lý Ấn Độ",
+          "Ai Cập"
+        ],
+        "rejected": [
+          {
+            "title": "Địa lý Ấn Độ",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "0 | Ấn Độ | có diện tích | 3.287.263 km2"
+          },
+          {
+            "title": "Ai Cập",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "0 | Ai Cập | giáp | Địa Trung Hải"
+          },
+          {
+            "title": "Ai Cập",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "0 | Ai Cập | giáp | Dải Gaza"
+          },
+          {
+            "title": "Ai Cập",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "0 | Ai Cập | giáp | Israel"
+          },
+          {
+            "title": "Ai Cập",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "0 | Ai Cập | giáp | vịnh Aqaba"
+          },
+          {
+            "title": "Ai Cập",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "0 | Ai Cập | giáp | biển Đỏ"
+          },
+          {
+            "title": "Ai Cập",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "0 | Ai Cập | giáp | Sudan"
+          },
+          {
+            "title": "Ai Cập",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "0 | Ai Cập | giáp | Libya"
+          }
+        ],
+        "fallback": false,
+        "candidates": [
+          {
+            "title": "Địa lý Ấn Độ",
+            "sent_id": 0,
+            "subject": "Ấn Độ",
+            "relation": "giáp về phía",
+            "object": "Biển Ả Rập"
+          },
+          {
+            "title": "Địa lý Ấn Độ",
+            "sent_id": 1,
+            "subject": "Ấn Độ",
+            "relation": "phần đất liền chiếm",
+            "object": "90,44%"
+          },
+          {
+            "title": "Địa lý Ấn Độ",
+            "sent_id": 1,
+            "subject": "Ấn Độ",
+            "relation": "diện tích mặt nước chiếm",
+            "object": "9,56%"
+          },
+          {
+            "title": "Ai Cập",
+            "sent_id": 2,
+            "subject": "Ai Cập",
+            "relation": "có biên giới hàng hải",
+            "object": "Jordan"
+          },
+          {
+            "title": "Ai Cập",
+            "sent_id": 2,
+            "subject": "Ai Cập",
+            "relation": "có biên giới hàng hải",
+            "object": "Ả Rập Xê Út"
+          }
+        ],
+        "selected": [
+          {
+            "title": "Địa lý Ấn Độ",
+            "sent_id": 0,
+            "subject": "Ấn Độ",
+            "relation": "giáp về phía",
+            "object": "Biển Ả Rập"
+          }
+        ],
+        "next_query": ""
+      }
+    ],
+    "sources": {
+      "Địa lý Ấn Độ": [
+        "Ấn Độ giáp Biển Ả Rập về phía Tây Nam và giáp Vịnh Bengal về phía Đông và Đông Nam .",
+        "Ấn Độ có diện tích 3.287.263 km2 , xếp thứ 7 trên thế giới về diện tích , trong đó phần đất liền chiếm 90,44% , diện tích mặt nước chiếm 9,56% ."
+      ],
+      "Ai Cập": [
+        "Ai Cập (tiếng Ả Rập: مِصر‎ Miṣr, tiếng Ả Rập Ai Cập: مَصر‎ Maṣr, tiếng Copt: Ⲭⲏⲙⲓ Khēmi), tên chính thức là nước Cộng hòa Ả Rập Ai Cập, là một quốc gia liên lục địa có phần lớn lãnh thổ nằm tại Bắc Phi, cùng với bán đảo Sinai thuộc Tây Á.",
+        "Ai Cập giáp Địa Trung Hải, có biên giới với Dải Gaza và Israel về phía đông bắc, giáp vịnh Aqaba về phía đông, biển Đỏ về phía đông và nam, Sudan về phía nam, và Libya về phía tây.",
+        "Ngoài ra, Ai Cập có biên giới hàng hải với Jordan và Ả Rập Xê Út qua vịnh Aqaba và biển Đỏ."
+      ]
+    },
+    "prediction": "không",
+    "unresolved_query": ""
+  },
+  {
+    "id": "bb92ce72-6506-4f16-bfcd-f7a5445be8cc",
+    "question": "Quốc gia có tỉnh Kon Tum có tên gọi chính thức là Cộng hòa Xã hội chủ nghĩa Việt Nam phải không?",
+    "steps": [
+      {
+        "query": "Quốc gia có tỉnh Kon Tum có tên gọi chính thức là Cộng hòa Xã hội chủ nghĩa Việt Nam phải không?",
+        "titles": [
+          "Các tên gọi của nước Việt Nam",
+          "Quốc hội Việt Nam khóa II"
+        ],
+        "rejected": [],
+        "fallback": false,
+        "candidates": [
+          {
+            "title": "Các tên gọi của nước Việt Nam",
+            "sent_id": 0,
+            "subject": "nhà Nguyễn",
+            "relation": "chính thức xuất hiện",
+            "object": "quốc hiệu Việt Nam"
+          },
+          {
+            "title": "Các tên gọi của nước Việt Nam",
+            "sent_id": 1,
+            "subject": "Vua Gia Long",
+            "relation": "đề nghị",
+            "object": "nhà Thanh"
+          },
+          {
+            "title": "Các tên gọi của nước Việt Nam",
+            "sent_id": 1,
+            "subject": "Vua Gia Long",
+            "relation": "lý lẽ",
+            "object": "\" Nam \""
+          },
+          {
+            "title": "Các tên gọi của nước Việt Nam",
+            "sent_id": 2,
+            "subject": "Nam Việt",
+            "relation": "trùng với",
+            "object": "quốc hiệu của quốc gia cổ Nam Việt"
+          },
+          {
+            "title": "Quốc hội Việt Nam khóa II",
+            "sent_id": 0,
+            "subject": "Quốc hội Việt Nam khóa II",
+            "relation": "là",
+            "object": "Quốc hội nhiệm kỳ thứ hai của nước Việt Nam Dân chủ Cộng hòa"
+          },
+          {
+            "title": "Quốc hội Việt Nam khóa II",
+            "sent_id": 1,
+            "subject": "Quốc hội thứ hai",
+            "relation": "được bầu",
+            "object": "ngày 8 tháng 5 năm 1960"
+          }
+        ],
+        "selected": [
+          {
+            "title": "Các tên gọi của nước Việt Nam",
+            "sent_id": 0,
+            "subject": "nhà Nguyễn",
+            "relation": "chính thức xuất hiện",
+            "object": "quốc hiệu Việt Nam"
+          }
+        ],
+        "next_query": ""
+      }
+    ],
+    "sources": {
+      "Các tên gọi của nước Việt Nam": [
+        "Quốc hiệu Việt Nam chính thức xuất hiện vào thời nhà Nguyễn .",
+        "Vua Gia Long đã đề nghị nhà Thanh công nhận quốc hiệu Nam Việt , với lý lẽ rằng \" Nam \" có ý nghĩa \" An Nam \" còn \" Việt \" có ý nghĩa \" Việt Thường \" .",
+        "Tuy nhiên , tên Nam Việt trùng với quốc hiệu của quốc gia cổ Nam Việt thời nhà Triệu , gồm cả Quảng Đông và Quảng Tây của Trung Hoa lúc bấy giờ ."
+      ],
+      "Quốc hội Việt Nam khóa II": [
+        "Quốc hội Việt Nam khóa II (nhiệm kỳ 1960–1964) là Quốc hội nhiệm kỳ thứ hai của nước Việt Nam Dân chủ Cộng hòa và là Quốc hội đầu tiên hoạt động trong thời kỳ đất nước bị chia cắt.",
+        "Quốc hội thứ hai được bầu ngày 8 tháng 5 năm 1960 và diễn ra trong 8 kỳ họp, có vai trò quan trọng thực thi các quyết sách trong thời kỳ xây dựng chủ nghĩa xã hội ở miền Bắc Việt Nam và kiện toàn các cơ quan trọng yếu trong bộ máy nhà nước."
+      ]
+    },
+    "prediction": "không",
+    "unresolved_query": ""
+  },
+  {
+    "id": "da87ad49-a284-4411-a1c2-6b74438fe031",
+    "question": "Đại học mà Charles Townes từng sử dụng các que hồng ngọc để tạo laser đỏ được thành lập năm 1754 phải không?",
+    "steps": [
+      {
+        "query": "Đại học mà Charles Townes từng sử dụng các que hồng ngọc để tạo laser đỏ được thành lập năm 1754 phải không?",
+        "titles": [
+          "Charles Townes",
+          "Việt \r\nNam"
+        ],
+        "rejected": [],
+        "fallback": false,
+        "candidates": [
+          {
+            "title": "Charles Townes",
+            "sent_id": 0,
+            "subject": "Charles Hard Townes",
+            "relation": "sinh",
+            "object": "28 tháng 7 năm 1915"
+          },
+          {
+            "title": "Charles Townes",
+            "sent_id": 1,
+            "subject": "Charles Hard Townes",
+            "relation": "đoạt năm 1964",
+            "object": "giải Nobel Vật lý"
+          },
+          {
+            "title": "Charles Townes",
+            "sent_id": 2,
+            "subject": "Charles Hard Townes",
+            "relation": "sử dụng",
+            "object": "que hồng ngọc"
+          },
+          {
+            "title": "Charles Townes",
+            "sent_id": 3,
+            "subject": "Charles Hard Townes",
+            "relation": "cùng với",
+            "object": "George Beadle"
+          },
+          {
+            "title": "Charles Townes",
+            "sent_id": 3,
+            "subject": "Charles Hard Townes",
+            "relation": "cùng với",
+            "object": "Charles Draper"
+          },
+          {
+            "title": "Charles Townes",
+            "sent_id": 3,
+            "subject": "Charles Hard Townes",
+            "relation": "cùng với",
+            "object": "John Enders"
+          },
+          {
+            "title": "Charles Townes",
+            "sent_id": 3,
+            "subject": "Charles Hard Townes",
+            "relation": "cùng với",
+            "object": "Donald A. Glaser"
+          },
+          {
+            "title": "Việt \r\nNam",
+            "sent_id": 0,
+            "subject": "Việt Nam",
+            "relation": "là",
+            "object": "quốc tự"
+          }
+        ],
+        "selected": [
+          {
+            "title": "Charles Townes",
+            "sent_id": 0,
+            "subject": "Charles Hard Townes",
+            "relation": "sinh",
+            "object": "28 tháng 7 năm 1915"
+          },
+          {
+            "title": "Charles Townes",
+            "sent_id": 2,
+            "subject": "Charles Hard Townes",
+            "relation": "sử dụng",
+            "object": "que hồng ngọc"
+          }
+        ],
+        "next_query": ""
+      }
+    ],
+    "sources": {
+      "Việt \r\nNam": [
+        "Chữ nôm là chữ viết do dân tộc ta sáng tạo ra từng được sử dụng làm quốc tự"
+      ],
+      "Charles Townes": [
+        "Charles Hard Townes (sinh 28 tháng 7 năm 1915 - mất 27 tháng 1, năm 2015) là nhà vật lý người Mỹ.",
+        "Ông đoạt Giải Nobel Vật lý năm 1964 chung với Nicolay Gennadiyevich Basov và Aleksandr Mikhailovich Prokhorov nhờ những nghiên cứu cơ bản trong lĩnh vực điện lượng tử dẫn đến việc chế tạo các máy tạo dao động và máy khuếch đại dựa trên nguyên lý maser-laser.",
+        "Ông đã sử dung các que hồng ngọc để tạo laser đỏ và maser (các que đó được sử dụng như là thiết bị tích tụ năng lượng để tạo ra tia laser) khi ông còn công tác tại Đại học Columbia.",
+        "Ông cùng với George Beadle, Charles Draper, John Enders, Donald A. Glaser, Joshua Lederberg, Willard Libby, Linus Pauling, Edward Purcell, Isidor Rabi, Emilio Segrè, William Shockley, Edward Teller, James Van Allen và Robert Woodward trở thành đại diện của các nhà khoa học Hoa Kỳ, các nhân vật của năm 1960."
+      ]
+    },
+    "prediction": "không đủ thông tin",
+    "unresolved_query": ""
+  },
+  {
+    "id": "a3df861d-a056-4f93-8f88-f2a9e4dcb9fd",
+    "question": "Châu lục có đất nước mà Albert Schweitzer đã có khoảng 50 năm chữa bệnh cho người dân đứng thứ hai trên thế giới về dân số phải không?",
+    "steps": [
+      {
+        "query": "Châu lục có đất nước mà Albert Schweitzer đã có khoảng 50 năm chữa bệnh cho người dân đứng thứ hai trên thế giới về dân số phải không?",
+        "titles": [
+          "Albert Schweitzer",
+          "Châu Phi"
+        ],
+        "rejected": [
+          {
+            "title": "Châu Phi",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "0 | Châu Phi | chiếm | 19% đất đai của Trái Đất"
+          },
+          {
+            "title": "Châu Phi",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "1 | Châu Phi | chiếm | 17,52% dân số thế giới"
+          }
+        ],
+        "fallback": false,
+        "candidates": [
+          {
+            "title": "Albert Schweitzer",
+            "sent_id": 0,
+            "subject": "Albert Schweitzer",
+            "relation": "sinh",
+            "object": "14 tháng 1 năm 1875"
+          },
+          {
+            "title": "Albert Schweitzer",
+            "sent_id": 1,
+            "subject": "Albert Schweitzer",
+            "relation": "nhận năm 1952",
+            "object": "giải Nô-ben Hoà bình"
+          },
+          {
+            "title": "Albert Schweitzer",
+            "sent_id": 2,
+            "subject": "Albert Schweitzer",
+            "relation": "chữa bệnh",
+            "object": "người dân Ga-bông"
+          },
+          {
+            "title": "Albert Schweitzer",
+            "sent_id": 3,
+            "subject": "Albert Schweitzer",
+            "relation": "được chôn",
+            "object": "tại đây"
+          },
+          {
+            "title": "Châu Phi",
+            "sent_id": 2,
+            "subject": "Châu Phi",
+            "relation": "sinh sống",
+            "object": "1.384.087.771 người"
+          }
+        ],
+        "selected": [
+          {
+            "title": "Albert Schweitzer",
+            "sent_id": 2,
+            "subject": "Albert Schweitzer",
+            "relation": "chữa bệnh",
+            "object": "người dân Ga-bông"
+          }
+        ],
+        "next_query": ""
+      }
+    ],
+    "sources": {
+      "Albert Schweitzer": [
+        "Albert Schweitzer (phiên âm tiếng Việt là Anbớt Sutơ (14 tháng 1 năm 1875 - 4 tháng 9 năm 1965) là một tiến sĩ, thầy thuốc, nhà triết học, thần học người Đức, sau mang quốc tịch Pháp.",
+        "Ông đoạt Giải Goethe năm 1928 và giải Nô-ben Hoà bình năm 1952 vì đã có công lớn trong giúp đỡ người Châu Phi, bất chấp gian khổ, bệnh tật.",
+        "Ông đã có khoảng 50 năm chữa bệnh cho người dân Ga-bông, một đất nước nằm ở miền Tây Trung Phi.",
+        "Khi mất, ông cũng được chôn tại đây."
+      ],
+      "Châu Phi": [
+        "Châu Phi hay Phi Châu (l'Afrique, Africa) là châu lục đứng thứ hai trên thế giới về dân số (sau châu Á), thứ ba về diện tích (sau châu Á và châu Mỹ).",
+        "Với diện tích khoảng 29.661.703 km² (11.452.448 mi²) (chưa bao gồm cả các đảo cận kề) chiếm 19% đất đai của Trái Đất.",
+        "Với 1.384.087.771 người sinh sống ở 54 quốc gia tính đến 2021, châu Phi chiếm khoảng 17,52% dân số thế giới"
+      ]
+    },
+    "prediction": "không",
+    "unresolved_query": ""
+  },
+  {
+    "id": "b330842e-47e3-4ae6-a4a2-dae7f8a17d1c",
+    "question": "Giải bóng đá UEFA Cup Winners' Cup mà Manchester City F.C. đã 1 lần đoạt cúp tổ chức từ năm 1960 phải không?",
+    "steps": [
+      {
+        "query": "Giải bóng đá UEFA Cup Winners' Cup mà Manchester City F.C. đã 1 lần đoạt cúp tổ chức từ năm 1960 phải không?",
+        "titles": [
+          "Manchester City F.C.",
+          "UEFA Cup Winners' Cup"
+        ],
+        "rejected": [
+          {
+            "title": "Manchester City F.C.",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "0 | Manchester City F.C. | vô địch bóng đá Anh | 7 lần"
+          },
+          {
+            "title": "Manchester City F.C.",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "0 | Manchester City F.C. | vô địch Cúp FA | 6 lần"
+          },
+          {
+            "title": "Manchester City F.C.",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "0 | Manchester City F.C. | vô địch Cúp Liên đoàn bóng đá Anh | 8 lần"
+          },
+          {
+            "title": "Manchester City F.C.",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "0 | Manchester City F.C. | vô địch Siêu cúp nước Anh | 6 lần"
+          },
+          {
+            "title": "Manchester City F.C.",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "0 | Manchester City F.C. | đoạt Cúp C2 châu Âu | 1 lần"
+          },
+          {
+            "title": "UEFA Cup Winners' Cup",
+            "attempt": 1,
+            "reason": "Cần bốn trường có nội dung",
+            "line": "NONE"
+          }
+        ],
+        "fallback": false,
+        "candidates": [
+          {
+            "title": "Manchester City F.C.",
+            "sent_id": 0,
+            "subject": "Manchester City F.C.",
+            "relation": "có trụ sở tại",
+            "object": "thành phố Manchester"
+          },
+          {
+            "title": "UEFA Cup Winners' Cup",
+            "sent_id": 0,
+            "subject": "UEFA Cup Winners' Cup",
+            "relation": "là tên thường gọi",
+            "object": "Cúp C2"
+          },
+          {
+            "title": "UEFA Cup Winners' Cup",
+            "sent_id": 1,
+            "subject": "UEFA Cup Winners' Cup",
+            "relation": "tổ chức từ năm",
+            "object": "1960"
+          },
+          {
+            "title": "UEFA Cup Winners' Cup",
+            "sent_id": 1,
+            "subject": "UEFA Cup Winners' Cup",
+            "relation": "sáp nhập vào",
+            "object": "Cúp UEFA"
+          }
+        ],
+        "selected": [
+          {
+            "title": "Manchester City F.C.",
+            "sent_id": 0,
+            "subject": "Manchester City F.C.",
+            "relation": "có trụ sở tại",
+            "object": "thành phố Manchester"
+          },
+          {
+            "title": "UEFA Cup Winners' Cup",
+            "sent_id": 0,
+            "subject": "UEFA Cup Winners' Cup",
+            "relation": "là tên thường gọi",
+            "object": "Cúp C2"
+          },
+          {
+            "title": "UEFA Cup Winners' Cup",
+            "sent_id": 1,
+            "subject": "UEFA Cup Winners' Cup",
+            "relation": "tổ chức từ năm",
+            "object": "1960"
+          },
+          {
+            "title": "UEFA Cup Winners' Cup",
+            "sent_id": 1,
+            "subject": "UEFA Cup Winners' Cup",
+            "relation": "sáp nhập vào",
+            "object": "Cúp UEFA"
+          }
+        ],
+        "next_query": ""
+      }
+    ],
+    "sources": {
+      "Manchester City F.C.": [
+        "Câu lạc bộ bóng đá Manchester City (tiếng Anh: Manchester City Football Club) là một câu lạc bộ bóng đá chuyên nghiệp có trụ sở tại thành phố Manchester, nước Anh.",
+        "Tính tới nay, Manchester City đã có 7 lần vô địch bóng đá Anh, 6 lần vô địch Cúp FA, 8 lần vô địch Cúp Liên đoàn bóng đá Anh, 6 lần vô địch Siêu cúp nước Anh và 1 lần đoạt Cúp C2 châu Âu."
+      ],
+      "UEFA Cup Winners' Cup": [
+        "Cúp các câu lạc bộ đoạt cúp bóng đá quốc gia châu Âu (tiếng Anh: UEFA Cup Winners' Cup; tên thường gọi: Cúp C2) là giải bóng đá hàng năm do Liên đoàn bóng đá châu Âu tổ chức cho các câu lạc bộ vô địch cúp quốc gia ở châu Âu.",
+        "Giải tổ chức từ năm 1960 và sáp nhập vào Cúp UEFA năm 1999."
+      ]
+    },
+    "prediction": "đúng",
+    "unresolved_query": ""
+  },
+  {
+    "id": "35cc910c-0b00-45c2-b1c5-09103c549ade",
+    "question": "Bộ phim giúp Robert Zemeckis giành giải Oscar cho đạo diễn xuất sắc nhất nói về cuộc đời của một người có chỉ số IQ là 75 phải không?",
+    "steps": [
+      {
+        "query": "Bộ phim giúp Robert Zemeckis giành giải Oscar cho đạo diễn xuất sắc nhất nói về cuộc đời của một người có chỉ số IQ là 75 phải không?",
+        "titles": [
+          "Forrest Gump",
+          "Robert Zemeckis"
+        ],
+        "rejected": [
+          {
+            "title": "Forrest Gump",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "4 | Forrest Gump | thâu tóm | giải thưởng 4 giải Oscar"
+          },
+          {
+            "title": "Robert Zemeckis",
+            "attempt": 1,
+            "reason": "Cần bốn trường có nội dung",
+            "line": "2 |"
+          },
+          {
+            "title": "Robert Zemeckis",
+            "attempt": 1,
+            "reason": "Cần bốn trường có nội dung",
+            "line": "3 |"
+          },
+          {
+            "title": "Robert Zemeckis",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "4 | Robert Lee Zemeckis | đạo diễn | phim Forrest Gump"
+          },
+          {
+            "title": "Robert Zemeckis",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "5 | Robert Lee Zemeckis | đạo diễn | những bộ phim mang tính đa thể loại"
+          }
+        ],
+        "fallback": false,
+        "candidates": [
+          {
+            "title": "Forrest Gump",
+            "sent_id": 0,
+            "subject": "Forrest Gump",
+            "relation": "là về",
+            "object": "cuộc đời của Forrest Gump"
+          },
+          {
+            "title": "Forrest Gump",
+            "sent_id": 2,
+            "subject": "Forrest Gump",
+            "relation": "được chuyển thể từ",
+            "object": "tác phẩm văn học cùng tên của Winston Groom"
+          },
+          {
+            "title": "Forrest Gump",
+            "sent_id": 3,
+            "subject": "Forrest Gump",
+            "relation": "đem về",
+            "object": "doanh thu kỷ lục 677 triệu USD"
+          },
+          {
+            "title": "Robert Zemeckis",
+            "sent_id": 0,
+            "subject": "Robert Lee Zemeckis",
+            "relation": "sinh",
+            "object": "ngày 14 tháng 5 năm 1952"
+          }
+        ],
+        "selected": [
+          {
+            "title": "Forrest Gump",
+            "sent_id": 0,
+            "subject": "Forrest Gump",
+            "relation": "là về",
+            "object": "cuộc đời của Forrest Gump"
+          }
+        ],
+        "next_query": "Cuộc đời của Forrest Gump có người có chỉ số IQ là 75 không?"
+      },
+      {
+        "query": "Cuộc đời của Forrest Gump có người có chỉ số IQ là 75 không?",
+        "titles": [
+          "William Wyler",
+          "Sandra Bullock"
+        ],
+        "rejected": [
+          {
+            "title": "William Wyler",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "1 | William Wyler | là | một đạo diễn tiên phong về phim ảnh"
+          },
+          {
+            "title": "William Wyler",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "2 | William Wyler | nhận năm 1946 | giải Phim xuất sắc nhất"
+          },
+          {
+            "title": "Sandra Bullock",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "2 | Sandra Annette Bullock | góp mặt trong phim | The Heat"
+          },
+          {
+            "title": "Sandra Bullock",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "8 | Sandra Annette Bullock | được đề cử | Giải Oscar cho nữ diễn viên chính xuất sắc nhất"
+          }
+        ],
+        "fallback": false,
+        "candidates": [
+          {
+            "title": "William Wyler",
+            "sent_id": 0,
+            "subject": "William Wyler",
+            "relation": "sinh",
+            "object": "01/07/1902"
+          },
+          {
+            "title": "William Wyler",
+            "sent_id": 2,
+            "subject": "William Wyler",
+            "relation": "nhận năm 1946",
+            "object": "giải Đạo diễn xuất sắc nhất"
+          },
+          {
+            "title": "William Wyler",
+            "sent_id": 2,
+            "subject": "William Wyler",
+            "relation": "nhận năm 1959",
+            "object": "giải Đạo diễn xuất sắc nhất"
+          },
+          {
+            "title": "William Wyler",
+            "sent_id": 3,
+            "subject": "William Wyler",
+            "relation": "giành được năm 1936",
+            "object": "đề cử Oscar"
+          },
+          {
+            "title": "Sandra Bullock",
+            "sent_id": 0,
+            "subject": "Sandra Annette Bullock",
+            "relation": "sinh",
+            "object": "ngày 26 tháng 7 năm 1964"
+          },
+          {
+            "title": "Sandra Bullock",
+            "sent_id": 3,
+            "subject": "Sandra Annette Bullock",
+            "relation": "được xếp hạng",
+            "object": "14 trong danh sách các nữ ngôi sao giàu có nhất trong ngành giải trí"
+          },
+          {
+            "title": "Sandra Bullock",
+            "sent_id": 4,
+            "subject": "Sandra Annette Bullock",
+            "relation": "tham gia",
+            "object": "hai bộ phim The Proposal và The Blind Side"
+          },
+          {
+            "title": "Sandra Bullock",
+            "sent_id": 5,
+            "subject": "Sandra Annette Bullock",
+            "relation": "nhận giải",
+            "object": "giải Oscar và giải Quả cầu vàng"
+          },
+          {
+            "title": "Sandra Bullock",
+            "sent_id": 6,
+            "subject": "Sandra Annette Bullock",
+            "relation": "được ghi nhận trong",
+            "object": "Sách Kỷ lục Guinness"
+          },
+          {
+            "title": "Sandra Bullock",
+            "sent_id": 7,
+            "subject": "Sandra Annette Bullock",
+            "relation": "góp mặt trong phim",
+            "object": "Gravity"
+          },
+          {
+            "title": "Sandra Bullock",
+            "sent_id": 9,
+            "subject": "Sandra Annette Bullock",
+            "relation": "được đề cử",
+            "object": "Giải Quả cầu vàng cho nữ diễn viên phim chính kịch xuất sắc nhất"
+          }
+        ],
+        "selected": [
+          {
+            "title": "William Wyler",
+            "sent_id": 2,
+            "subject": "William Wyler",
+            "relation": "nhận năm 1946",
+            "object": "giải Đạo diễn xuất sắc nhất"
+          }
+        ],
+        "next_query": "Cuộc đời của Forrest Gump có người có chỉ số IQ là 75 không?"
+      }
+    ],
+    "sources": {
+      "Forrest Gump": [
+        "Forrest Gump là một bộ phim điện ảnh của Mỹ nói về cuộc đời của Forrest Gump, một người có chỉ số IQ là 75.",
+        "Nội dung của bộ phim trải dài xuyên suốt một thời kỳ lịch sử của nước Mỹ.",
+        "Bộ phim được chuyển thể từ một tác phẩm văn học cùng tên của Winston Groom.",
+        "Khi bộ phim được công chiếu vào năm 1994 nó đã đem về một doanh thu kỷ lục 677 triệu USD.",
+        "Ngoài doanh thu thương mại bộ phim còn thâu tóm rất nhiều giải thưởng, trong đó phải kể đến 4 giải Oscar cho Phim hay nhất, Đạo diễn xuất sắc nhất, Nam diễn viên chính xuất sắc nhất… Đây là lần thứ hai liên tiếp nam diễn viên Tom Hanks đoạt giải Oscar."
+      ],
+      "Robert Zemeckis": [
+        "Robert Lee Zemeckis (sinh ngày 14 tháng 5 năm 1952) là một nhà làm phim và nhà biên kịch người Mỹ.",
+        "Zemeckis được xem là một trong những \"người kể chuyện trực quan\" vĩ đại nhất trong việc làm phim và là một nhà tiên phong trong việc sử dụng hiệu ứng hình ảnh.",
+        "Ông đã chỉ đạo một số trong những phim bom tấn lớn nhất trong vài thập kỷ qua.",
+        "Ông lần đầu tiên thu hút sự chú ý của công chúng trong năm 1980 khi đạo diễn phim Romancing the Stone (1984) và chuỗi phim hài khoa học viễn tưởng Back to the Future, cũng như phim hoạt hình hài hành động Who Framed Roger Rabbit (1988).",
+        "Trong những năm 1990, ông chuyển sang đa dạng hóa kịch bản, đáng chú ý nhất là phim năm 1994 Forrest Gump, nhờ đó ông đã giành giải Oscar cho đạo diễn xuất sắc nhất.",
+        "Những bộ phim ông đã đạo diễn mang tính đa thể loại cho cả người lớn và gia đình."
+      ],
+      "William Wyler": [
+        "William Wyler (01/07/1902 – 27/07/1981) là một đạo diễn tiên phong về phim ảnh, nhà sản xuất và biên kịch người Mỹ gốc Alsace (thuộc Pháp).",
+        "Ông là một trong những biểu tượng của nền công nghiệp phim Hollywood.",
+        "Các tác phẩm nổi tiếng của ông gồm Ben-Hur (1959), The Best Years of Our Lives (1946), và Mrs. Miniver (1942) đã mang đến cho ông giải Đạo diễn xuất sắc nhất và Phim xuất sắc nhất, Giải thưởng điện ảnh Oscar.",
+        "Năm 1936, ông giành được đề cử Oscar đầu tiên trong vai trò đạo diễn phim Dodsworth (phim có Walter Huston và Mary Astor thủ vai chính), đánh dấu 20 năm cống hiến không ngừng của ông cho nền điện ảnh."
+      ],
+      "Sandra Bullock": [
+        "Sandra Annette Bullock (phát âm /ˈbʊlək/; sinh ngày 26 tháng 7 năm 1964) là một nữ diễn viên người Mỹ.",
+        "Cô bắt đầu nổi danh trong thập niên 1990, sau khi tham gia diễn xuất trong một vài bộ phim thu được thành công như Demolition Man (1993), Speed (1994), The Net (1995), While You Were Sleeping (1995), A Time to Kill (1996), và Hope Floats (1998).",
+        "Sang thiên niên kỷ mới, Bullock tiếp tục xây dựng sự nghiệp của mình với các vai diễn trong phim Miss Congeniality (2000) và Crash (2004), bộ phim nhận được sự khen ngợi từ giới phê bình.",
+        "Năm 2007, cô được xếp hạng 14 trong danh sách các nữ ngôi sao giàu có nhất trong ngành giải trí với tài sản ước tính 85 triệu đô-la Mỹ.",
+        "Năm 2009 được ghi nhận là một trong những năm thành công nhất trong sự nghiệp của Bullock khi cô tham gia hai bộ phim The Proposal và The Blind Side đều thu được thành công về thương mại.",
+        "Với The Blind Side, cô gặt hái được nhiều giải thưởng điện ảnh ở hạng mục Nữ diễn viên chính xuất sắc nhất trong đó có giải Oscar và giải Quả cầu vàng.",
+        "Cô hiện là nữ diễn viên duy nhất đoạt hai giải thưởng trái ngược là Oscar (Nữ diễn viên chính xuất sắc nhất) và giải Mâm xôi vàng (Nữ diễn viên dở nhất cho All About Steve) trong cùng một năm.Cô được ghi nhận trong Sách Kỷ lục Guinness bản năm 2012 là nữ diễn viên có thu nhập cao nhất, với 56 triệu đô-la.",
+        "Năm 2013, cô góp mặt trong phim The Heat, đây là bộ phim hài thành công nhất về mặt tài chính trong năm tại phòng vé của Mỹ, và phim Gravity, được phát hành vào ngày 4 tháng 10 năm 2013 để trùng với thời điểm bắt đầu Tuần lễ Không gian Thế giới (World Space Week).",
+        "Không chỉ là một trong những bộ phim có doanh thu cao nhất trong năm, Gravity còn là bộ phim thành công nhất của Bullock về mặt thương mại lẫn nghệ thuật.",
+        "Vai diễn Tiến sĩ Ryan Stone trong Gravity giúp Bullock được đề cử Giải Oscar cho nữ diễn viên chính xuất sắc nhất, Giải BFCA cho nữ diễn viên chính xuất sắc nhất, Giải SAG cho nữ diễn viên chính xuất sắc nhất, Giải BAFTA cho nữ diễn viên chính xuất sắc nhất và Giải Quả cầu vàng cho nữ diễn viên phim chính kịch xuất sắc nhất."
+      ]
+    },
+    "prediction": "không",
+    "unresolved_query": "Cuộc đời của Forrest Gump có người có chỉ số IQ là 75 không?"
+  },
+  {
+    "id": "e02425a6-850a-4e22-af71-9e527c2246b0",
+    "question": "Quốc gia có câu lạc bộ Real Madrid C.F. có tên gọi chính thức là Vương quốc Tây Ban Nha phải không?",
+    "steps": [
+      {
+        "query": "Quốc gia có câu lạc bộ Real Madrid C.F. có tên gọi chính thức là Vương quốc Tây Ban Nha phải không?",
+        "titles": [
+          "Real Madrid C.F.",
+          "Tây Ban Nha"
+        ],
+        "rejected": [
+          {
+            "title": "Real Madrid C.F.",
+            "attempt": 1,
+            "reason": "Cần bốn trường có nội dung",
+            "line": "1 | Real Madrid | là câu lạc bộ bóng đá xuất sắc nhất thế kỷ 20 | của | FIFA"
+          },
+          {
+            "title": "Real Madrid C.F.",
+            "attempt": 1,
+            "reason": "Cần bốn trường có nội dung",
+            "line": "2 | Real Madrid | đã được phong tặng | tước hiệu real | bởi vua Alfonso XIII"
+          },
+          {
+            "title": "Real Madrid C.F.",
+            "attempt": 1,
+            "reason": "Cần bốn trường có nội dung",
+            "line": "3 | Real Madrid | đã chơi những trận đấu | tại | Sân vận động Santiago Bernabéu"
+          },
+          {
+            "title": "Real Madrid C.F.",
+            "attempt": 1,
+            "reason": "Cần bốn trường có nội dung",
+            "line": "4 | Real Madrid | các thành viên của Real Madrid | đã sở hữu và điều hành | câu lạc bộ"
+          },
+          {
+            "title": "Tây Ban Nha",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "0 | Tây Ban Nha | có chủ quyền với lãnh thổ | -"
+          },
+          {
+            "title": "Tây Ban Nha",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "2 | Tây Ban Nha | giáp với | Bồ Đào Nha"
+          },
+          {
+            "title": "Tây Ban Nha",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "2 | Tây Ban Nha | giáp với | Đại Tây Dương"
+          }
+        ],
+        "fallback": false,
+        "candidates": [
+          {
+            "title": "Real Madrid C.F.",
+            "sent_id": 0,
+            "subject": "Real Madrid Club de Fútbol",
+            "relation": "có nghĩa là",
+            "object": "Câu lạc bộ bóng đá Hoàng gia Madrid"
+          },
+          {
+            "title": "Tây Ban Nha",
+            "sent_id": 1,
+            "subject": "Tây Ban Nha",
+            "relation": "giáp với",
+            "object": "Địa Trung Hải"
+          },
+          {
+            "title": "Tây Ban Nha",
+            "sent_id": 1,
+            "subject": "Tây Ban Nha",
+            "relation": "giáp với",
+            "object": "vịnh Biscay"
+          },
+          {
+            "title": "Tây Ban Nha",
+            "sent_id": 1,
+            "subject": "Tây Ban Nha",
+            "relation": "giáp với",
+            "object": "Pháp"
+          },
+          {
+            "title": "Tây Ban Nha",
+            "sent_id": 1,
+            "subject": "Tây Ban Nha",
+            "relation": "giáp với",
+            "object": "Andorra"
+          },
+          {
+            "title": "Tây Ban Nha",
+            "sent_id": 3,
+            "subject": "Tây Ban Nha",
+            "relation": "có diện tích",
+            "object": "505.990 km²"
+          },
+          {
+            "title": "Tây Ban Nha",
+            "sent_id": 4,
+            "subject": "Tây Ban Nha",
+            "relation": "có dân số",
+            "object": "hơn 47 triệu người"
+          },
+          {
+            "title": "Tây Ban Nha",
+            "sent_id": 5,
+            "subject": "Tây Ban Nha",
+            "relation": "thủ đô và thành phố lớn nhất",
+            "object": "Madrid"
+          }
+        ],
+        "selected": [
+          {
+            "title": "Real Madrid C.F.",
+            "sent_id": 0,
+            "subject": "Real Madrid Club de Fútbol",
+            "relation": "có nghĩa là",
+            "object": "Câu lạc bộ bóng đá Hoàng gia Madrid"
+          },
+          {
+            "title": "Tây Ban Nha",
+            "sent_id": 1,
+            "subject": "Tây Ban Nha",
+            "relation": "giáp với",
+            "object": "Địa Trung Hải"
+          },
+          {
+            "title": "Tây Ban Nha",
+            "sent_id": 1,
+            "subject": "Tây Ban Nha",
+            "relation": "giáp với",
+            "object": "vịnh Biscay"
+          },
+          {
+            "title": "Tây Ban Nha",
+            "sent_id": 1,
+            "subject": "Tây Ban Nha",
+            "relation": "giáp với",
+            "object": "Pháp"
+          },
+          {
+            "title": "Tây Ban Nha",
+            "sent_id": 1,
+            "subject": "Tây Ban Nha",
+            "relation": "giáp với",
+            "object": "Andorra"
+          },
+          {
+            "title": "Tây Ban Nha",
+            "sent_id": 3,
+            "subject": "Tây Ban Nha",
+            "relation": "có diện tích",
+            "object": "505.990 km²"
+          },
+          {
+            "title": "Tây Ban Nha",
+            "sent_id": 4,
+            "subject": "Tây Ban Nha",
+            "relation": "có dân số",
+            "object": "hơn 47 triệu người"
+          },
+          {
+            "title": "Tây Ban Nha",
+            "sent_id": 5,
+            "subject": "Tây Ban Nha",
+            "relation": "thủ đô và thành phố lớn nhất",
+            "object": "Madrid"
+          }
+        ],
+        "next_query": ""
+      }
+    ],
+    "sources": {
+      "Tây Ban Nha": [
+        "Tây Ban Nha (tiếng Tây Ban Nha: España [esˈpaɲa]  ( nghe)), tên gọi chính thức là Vương quốc Tây Ban Nha (tiếng Tây Ban Nha: Reino de España), là một quốc gia có chủ quyền với lãnh thổ chủ yếu nằm trên bán đảo Iberia tại phía Tây Nam châu Âu.",
+        "Phần đại lục của Tây Ban Nha giáp với Địa Trung Hải về phía Đông và phía Nam, giáp với vịnh Biscay cùng Pháp và Andorra về phía Bắc và Đông Bắc; còn phía Tây và Tây Bắc giáp với Bồ Đào Nha và Đại Tây Dương.",
+        "Tây Ban Nha có biên giới với Maroc thông qua các lãnh thổ nhỏ của nước này trên lục địa châu Phi, khoảng 5% dân số Tây Ban Nha sống tại các lãnh thổ thuộc châu Phi của nước này, hầu hết tập trung tại quần đảo Canaria.",
+        "Với khoảng Tây Ban Nha có diện tích 505.990 km², là quốc gia rộng lớn nhất vùng Nam Âu, đứng thứ nhì tại Tây Âu và Liên minh châu Âu (EU).",
+        "Với dân số vào khoảng hơn 47 triệu người (ước tính trong năm 2020), Tây Ban Nha là quốc gia đông dân thứ 6 tại châu Âu, và đứng thứ 3 trong Liên minh châu Âu.",
+        "Thủ đô và thành phố lớn nhất của Tây Ban Nha là Madrid; các khu vực đô thị lớn khác gồm: Barcelona, Valencia, Sevilla, Bilbao và Málaga."
+      ],
+      "Real Madrid C.F.": [
+        "Real Madrid Club de Fútbol (phát âm tiếng Tây Ban Nha: [reˈal maˈðɾið ˈkluβ ðe ˈfuðβol]  ( nghe), có nghĩa là Câu lạc bộ bóng đá Hoàng gia Madrid), thường được gọi là Real Madrid, là một câu lạc bộ bóng đá chuyên nghiệp của Tây Ban Nha có trụ sở tại Madrid.",
+        "Real Madrid là Câu lạc bộ bóng đá xuất sắc nhất thế kỷ 20 của FIFA và được đánh giá là đội bóng vĩ đại nhất mọi thời đại.Được thành lập vào ngày 6 tháng 3 năm 1902 với tên gọi Câu lạc bộ bóng đá Madrid, câu lạc bộ có truyền thống mặc bộ trang phục sân nhà màu trắng kể từ khi thành lập.",
+        "Tước hiệu real trong tiếng Tây Ban Nha có nghĩa là \"hoàng gia\" được vua Alfonso XIII phong tặng cho câu lạc bộ vào năm 1920 cùng với vương miện hoàng gia trên huy hiệu.",
+        "Câu lạc bộ đã chơi những trận đấu trên sân nhà tại Sân vận động Santiago Bernabéu có sức chứa 81.044 chỗ ngồi ở trung tâm thành phố Madrid kể từ năm 1947.",
+        "Không giống như hầu hết các câu lạc bộ thể thao châu Âu khác, các thành viên của Real Madrid (socios) đã sở hữu và điều hành câu lạc bộ trong suốt quá trình hình thành và phát triển."
+      ]
+    },
+    "prediction": "không",
+    "unresolved_query": ""
+  },
+  {
+    "id": "86c91a7f-2bd1-416d-81f1-f9a1ca622bae",
+    "question": "Quê hương của trọng tài quốc tế Stanley Rous có biên giới trên bộ với các nước Scotland về phía bắc và Wales về phía tây phải không?",
+    "steps": [
+      {
+        "query": "Quê hương của trọng tài quốc tế Stanley Rous có biên giới trên bộ với các nước Scotland về phía bắc và Wales về phía tây phải không?",
+        "titles": [
+          "Anh",
+          "Stanley Rous"
+        ],
+        "rejected": [
+          {
+            "title": "Anh",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "0 | Anh | tách biệt qua biển Bắc | châu Âu lục địa"
+          },
+          {
+            "title": "Anh",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "3 | Anh | giáp biển | Biển Celtic"
+          },
+          {
+            "title": "Stanley Rous",
+            "attempt": 1,
+            "reason": "Chỉ số câu không hợp lệ",
+            "line": "3 | Stanley Rous | nghỉ hưu | 11 tháng 6 năm 1974"
+          }
+        ],
+        "fallback": false,
+        "candidates": [
+          {
+            "title": "Anh",
+            "sent_id": 1,
+            "subject": "Anh",
+            "relation": "có biên giới",
+            "object": "Scotland"
+          },
+          {
+            "title": "Anh",
+            "sent_id": 2,
+            "subject": "Anh",
+            "relation": "giáp biển",
+            "object": "Biển Ireland"
+          },
+          {
+            "title": "Anh",
+            "sent_id": 4,
+            "subject": "Anh",
+            "relation": "chiếm diện tích",
+            "object": "đảo Anh"
+          },
+          {
+            "title": "Stanley Rous",
+            "sent_id": 0,
+            "subject": "Stanley Rous",
+            "relation": "sinh",
+            "object": "25 tháng 4 năm 1895"
+          }
+        ],
+        "selected": [
+          {
+            "title": "Anh",
+            "sent_id": 1,
+            "subject": "Anh",
+            "relation": "có biên giới",
+            "object": "Scotland"
+          }
+        ],
+        "next_query": ""
+      }
+    ],
+    "sources": {
+      "Anh": [
+        "Anh (tiếng Anh: England, ) là một quốc gia thuộc Vương quốc Liên hiệp Anh và Bắc Ireland.",
+        "Quốc gia này có biên giới trên bộ với Scotland về phía bắc và với Wales về phía tây.",
+        "Biển Ireland nằm về phía tây bắc và biển Celtic nằm về phía tây nam của Anh.",
+        "Anh tách biệt khỏi châu Âu lục địa qua biển Bắc về phía đông và eo biển Manche về phía nam.",
+        "Anh nằm tại miền trung và miền nam đảo Anh và chiếm khoảng 5/8 diện tích của đảo; ngoài ra còn có trên 100 đảo nhỏ."
+      ],
+      "Stanley Rous": [
+        "Sir Stanley Ford Rous, CBE (25 tháng 4 năm 1895 - 18 tháng 7 năm 1986) là một trọng tài quốc tế người Anh và là chủ tịch thứ sáu của FIFA từ năm 1961 đến năm 1974.",
+        "Rous đã tái tranh cử chủ tịch FIFA năm 1974, nhưng bị João Havelange đánh bại.",
+        "Khi nghỉ hưu, vào ngày 11 tháng 6 năm 1974, ông được đề cử làm Chủ tịch danh dự của FIFA."
+      ]
+    },
+    "prediction": "không",
+    "unresolved_query": ""
+  },
+  {
+    "id": "80d3f28d-a903-4834-ad07-d044adfb44ac",
+    "question": "Giải bóng đá Sylvain Wiltord giành được hai danh hiệu là hạng đấu cao thứ nhất của hệ thống các giải bóng đá ở Anh phải không?",
+    "steps": [
+      {
+        "query": "Giải bóng đá Sylvain Wiltord giành được hai danh hiệu là hạng đấu cao thứ nhất của hệ thống các giải bóng đá ở Anh phải không?",
+        "titles": [
+          "Sylvain Wiltord",
+          "Cúp Liên đoàn bóng đá Pháp"
+        ],
+        "rejected": [
+          {
+            "title": "Cúp Liên đoàn bóng đá Pháp",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "0 | Cúp Liên đoàn bóng đá Pháp | được biết đến bên ngoài Pháp | Cúp bóng đá Pháp"
+          }
+        ],
+        "fallback": false,
+        "candidates": [
+          {
+            "title": "Sylvain Wiltord",
+            "sent_id": 0,
+            "subject": "Sylvain Wiltord",
+            "relation": "sinh",
+            "object": "10 tháng 5 năm 1974"
+          },
+          {
+            "title": "Cúp Liên đoàn bóng đá Pháp",
+            "sent_id": 1,
+            "subject": "Giải đấu",
+            "relation": "thành lập",
+            "object": "1993"
+          }
+        ],
+        "selected": [
+          {
+            "title": "Sylvain Wiltord",
+            "sent_id": 0,
+            "subject": "Sylvain Wiltord",
+            "relation": "sinh",
+            "object": "10 tháng 5 năm 1974"
+          },
+          {
+            "title": "Cúp Liên đoàn bóng đá Pháp",
+            "sent_id": 1,
+            "subject": "Giải đấu",
+            "relation": "thành lập",
+            "object": "1993"
+          }
+        ],
+        "next_query": ""
+      }
+    ],
+    "sources": {
+      "Cúp Liên đoàn bóng đá Pháp": [
+        "Coupe de la Ligue (phát âm tiếng Pháp: [kup də la liɡ]), được biết đến bên ngoài Pháp là Cúp Liên đoàn bóng đá Pháp, là một giải đấu cúp loại trực tiếp ở bóng đá Pháp do Ligue de Football Professionnel tổ chức.",
+        "Giải đấu được thành lập vào 1993 và không như Cúp bóng đá Pháp, giải chỉ dành cho các câu lạc bộ chuyên nghiệp ở Pháp thi đấu ở ba hạng đấu bóng đá hàng đầu của quốc gia, mặc dù giải hạng ba không phải toàn chuyên nghiệp."
+      ],
+      "Sylvain Wiltord": [
+        "Sylvain Wiltord (sinh 10 tháng 5 năm 1974) là một cựu cầu thủ bóng đá người Pháp đã chơi như một tiền vệ cánh.",
+        "Điểm nổi bật trong sự nghiệp của câu lạc bộ của anh bao gồm thời kỳ bốn mùa của anh tại Arsenal, nơi anh đã giành được hai danh hiệu Premier League và hai Cup FA.",
+        "Anh cũng giành được chiến thắng Ligue một trong mỗi ba mùa tiếp theo của mình tại Lyon."
+      ]
+    },
+    "prediction": "không",
+    "unresolved_query": ""
+  },
+  {
+    "id": "ab5b27f1-48a9-4654-a1c7-e95a69771f90",
+    "question": "Thủ đô của đất nước của Giacinto Facchetti không phải Roma?",
+    "steps": [
+      {
+        "query": "Thủ đô của đất nước của Giacinto Facchetti không phải Roma?",
+        "titles": [
+          "Giacinto Facchetti",
+          "Trần Bình Trọng"
+        ],
+        "rejected": [
+          {
+            "title": "Trần Bình Trọng",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "0 | Trần Bình Trọng | mắng | “Ta thà làm ma nước Nam, chứ không thèm làm vương đất Bắc”"
+          },
+          {
+            "title": "Trần Bình Trọng",
+            "attempt": 2,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "0 | danh tướng Trần Bình Trọng | mắng | “Ta thà làm ma nước Nam, chứ không thèm làm vương đất Bắc”"
+          }
+        ],
+        "fallback": false,
+        "candidates": [
+          {
+            "title": "Giacinto Facchetti",
+            "sent_id": 0,
+            "subject": "Giacinto Facchetti",
+            "relation": "sinh",
+            "object": "18 tháng 7 năm 1942"
+          },
+          {
+            "title": "Giacinto Facchetti",
+            "sent_id": 2,
+            "subject": "Giacinto Facchetti",
+            "relation": "ghi bàn",
+            "object": "75"
+          },
+          {
+            "title": "Giacinto Facchetti",
+            "sent_id": 3,
+            "subject": "Giacinto Facchetti",
+            "relation": "ghi bàn",
+            "object": "những bàn thắng quan trọng"
+          },
+          {
+            "title": "Giacinto Facchetti",
+            "sent_id": 1,
+            "subject": "Giacinto Facchetti",
+            "relation": "làm chủ tịch",
+            "object": "câu lạc bộ Inter Milan"
+          },
+          {
+            "title": "Giacinto Facchetti",
+            "sent_id": 0,
+            "subject": "Giacinto Facchetti",
+            "relation": "mất",
+            "object": "4 tháng 9 năm 2006"
+          },
+          {
+            "title": "Giacinto Facchetti",
+            "sent_id": 3,
+            "subject": "Giacinto Facchetti",
+            "relation": "thi đấu",
+            "object": "đội tuyển quốc gia"
+          },
+          {
+            "title": "Giacinto Facchetti",
+            "sent_id": 2,
+            "subject": "Giacinto Facchetti",
+            "relation": "chơi cho",
+            "object": "Inter"
+          }
+        ],
+        "selected": [
+          {
+            "title": "Giacinto Facchetti",
+            "sent_id": 0,
+            "subject": "Giacinto Facchetti",
+            "relation": "sinh",
+            "object": "18 tháng 7 năm 1942"
+          }
+        ],
+        "next_query": "Thủ đô của đất nước của Giacinto Facchetti là gì?"
+      },
+      {
+        "query": "Thủ đô của đất nước của Giacinto Facchetti là gì?",
+        "titles": [
+          "Iraq",
+          "Thủ đô Việt Nam"
+        ],
+        "rejected": [
+          {
+            "title": "Iraq",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "0 | Baghdad | nằm ở | Thủ đô Iraq"
+          },
+          {
+            "title": "Iraq",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "1 | Basra | ở | phía nam Iraq"
+          },
+          {
+            "title": "Iraq",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "1 | Mosul | ở | phía bắc Iraq"
+          }
+        ],
+        "fallback": false,
+        "candidates": [
+          {
+            "title": "Iraq",
+            "sent_id": 2,
+            "subject": "Iraq",
+            "relation": "được coi là",
+            "object": "một trong số 15 quốc gia thuộc \"cái nôi của nhân loại\""
+          },
+          {
+            "title": "Thủ đô Việt Nam",
+            "sent_id": 0,
+            "subject": "Thủ đô Việt Nam",
+            "relation": "là",
+            "object": "thành phố Hà Nội"
+          },
+          {
+            "title": "Thủ đô Việt Nam",
+            "sent_id": 1,
+            "subject": "Thủ đô Việt Nam",
+            "relation": "là",
+            "object": "danh sách các kinh đô / thủ đô"
+          }
+        ],
+        "selected": [
+          {
+            "title": "Thủ đô Việt Nam",
+            "sent_id": 1,
+            "subject": "Thủ đô Việt Nam",
+            "relation": "là",
+            "object": "danh sách các kinh đô / thủ đô"
+          }
+        ],
+        "next_query": "Thủ đô của đất nước của Giacinto Facchetti là gì?"
+      }
+    ],
+    "sources": {
+      "Iraq": [
+        "Thủ đô Baghdad nằm ở phần trung tâm đất nước trên bờ sông Tigris .",
+        "Các thành phố lớn khác như Basra ở phía nam , Mosul ở phía bắc .",
+        "Iraq được coi là một trong số 15 quốc gia thuộc \" cái nôi của nhân loại \" ."
+      ],
+      "Trần Bình Trọng": [
+        "Trong lịch sử nước Việt ta còn ghi lại rất nhiều câu nói bất hủ của các bậc anh hùng dân tộc, làm rạng danh nước nhà.",
+        "Một trong những câu nói bất hủ phải kể đến là lời mắng: “Ta thà làm ma nước Nam, chứ không thèm làm vương đất Bắc” của danh tướng Trần Bình Trọng thời nhà Trần."
+      ],
+      "Thủ đô Việt Nam": [
+        "Thủ đô Việt Nam hiện nay là thành phố Hà Nội .",
+        "Sau đây là danh sách các kinh đô / thủ đô - hiểu theo nghĩa rộng - là các trung tâm chính trị của chính thể nhà nước trong lịch sử Việt Nam , và cả của các vương quốc cổ / cựu quốc gia từng tồn tại trên lãnh thổ Việt Nam ngày nay ."
+      ],
+      "Giacinto Facchetti": [
+        "Giacinto Facchetti (18 tháng 7 năm 1942 – 4 tháng 9 năm 2006) là một cựu cầu thủ bóng đá Ý.",
+        "Từ tháng 1 năm 2004 đến khi mất, ông là chủ tịch của câu lạc bộ Inter Milan, câu lạc bộ mà hầu như ông đã cống hiến cả sự nghiệp của mình trong thập niên 1960-1970.",
+        "Ông chơi cho Inter 634 trận và ghi được 75 bàn, được biết đến là một hậu vệ cánh nổi tiếng với lối tranh cướp bóng quyết liệt và có tốc độ tuyệt vời.",
+        "Facchetti đã thi đấu hết mình cho câu lạc bộ cũng như đội tuyển quốc gia và đã ghi được những bàn thắng quan trọng."
+      ]
+    },
+    "prediction": "đúng",
+    "unresolved_query": "Thủ đô của đất nước của Giacinto Facchetti là gì?"
+  },
+  {
+    "id": "5c1ab703-6f88-4260-9f2d-d0c4cd61cf74",
+    "question": "Đại học Steven Chu từng là giáo sư vật lý và sinh học phân tử và tế bào là viện đại học thứ đầu tiên của hệ thống Viện Đại học California phải không?",
+    "steps": [
+      {
+        "query": "Đại học Steven Chu từng là giáo sư vật lý và sinh học phân tử và tế bào là viện đại học thứ đầu tiên của hệ thống Viện Đại học California phải không?",
+        "titles": [
+          "Steven Chu",
+          "Đại học California tại Berkeley"
+        ],
+        "rejected": [
+          {
+            "title": "Steven Chu",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "2 | Steven Chu | làm | Bộ trưởng Năng lượng"
+          }
+        ],
+        "fallback": false,
+        "candidates": [
+          {
+            "title": "Steven Chu",
+            "sent_id": 0,
+            "subject": "Steven Chu",
+            "relation": "sinh",
+            "object": "ngày 28 tháng 2 năm 1948"
+          },
+          {
+            "title": "Steven Chu",
+            "sent_id": 1,
+            "subject": "Steven Chu",
+            "relation": "nhận năm 1997",
+            "object": "giải Nobel vật lý"
+          },
+          {
+            "title": "Steven Chu",
+            "sent_id": 3,
+            "subject": "Steven Chu",
+            "relation": "ủng hộ",
+            "object": "việc nghiên cứu các loại năng lượng thay thế"
+          },
+          {
+            "title": "Đại học California tại Berkeley",
+            "sent_id": 0,
+            "subject": "Đại học California-Berkeley",
+            "relation": "là",
+            "object": "viện đại học công lập uy tín hàng đầu"
+          },
+          {
+            "title": "Đại học California tại Berkeley",
+            "sent_id": 1,
+            "subject": "Đại học California-Berkeley",
+            "relation": "là",
+            "object": "viện đại học đầu tiên và nổi tiếng nhất của hệ thống Viện Đại học California"
+          }
+        ],
+        "selected": [
+          {
+            "title": "Đại học California tại Berkeley",
+            "sent_id": 1,
+            "subject": "Đại học California-Berkeley",
+            "relation": "là",
+            "object": "viện đại học đầu tiên và nổi tiếng nhất của hệ thống Viện Đại học California"
+          }
+        ],
+        "next_query": ""
+      }
+    ],
+    "sources": {
+      "Đại học California tại Berkeley": [
+        "Viện Đại học California-Berkeley (tiếng Anh: University of California, Berkeley; gọi tắt là Cal, UCB, UC Berkeley, hay Berkeley), còn gọi là Đại học California-Berkeley, là một viện đại học công lập uy tín hàng đầu nằm trong khu vực vịnh San Francisco, tại thành phố Berkeley, California.",
+        "Đây là viện đại học đầu tiên và nổi tiếng nhất của hệ thống Viện Đại học California, một trong ba hệ thống giáo dục công lập của tiểu bang, bao gồm hệ thống California State University và California Community College."
+      ],
+      "Steven Chu": [
+        "Steven Chu (tên tiếng Trung: 朱棣文, pinyin: Zhū Dìwén; Chu Lệ Văn) sinh ngày 28 tháng 2 năm 1948) là một nhà vật lý người Mỹ và hiện là Bộ trưởng Năng lượng thứ 12 của quốc gia này.",
+        "Tiến sĩ Châu được biết đến với nghiên cứu trong việc làm lạnh hạt nguyên tử bằng cách dùng ánh sáng laser, công trình này đã giúp ông dành giải Nobel vật lý năm 1997 cùng với Claude Cohen-Tannoudji và William Daniel Phillips.",
+        "Khi được bổ nhiệm làm bộ trưởng bộ năng lượng, ông đang là giáo sư vật lý và sinh học phân tử và tế bào tại Đại học California, Berkeley và là giám đốc của phòng thí nghiệm quốc gia Lawrence Berkeley.",
+        "Ông là người ủng hộ việc nghiên cứu các loại năng lượng thay thế và năng lượng nguyên tử, ông cho rằng việc chuyển dần từ việc sử dụng nhiên liệu hóa thạch sang các loại năng lượng mới là cần thiết trong việc đối phó với sự nóng lên của Trái Đất."
+      ]
+    },
+    "prediction": "không",
+    "unresolved_query": ""
+  },
+  {
+    "id": "a4eebf8a-8ebf-4d8c-b9c4-3e300c1c3e5e",
+    "question": "Ca khúc Blowin' in the Wind trở thành thánh ca cho phong trào dân quyền được phát hành năm 1900 phải không?",
+    "steps": [
+      {
+        "query": "Ca khúc Blowin' in the Wind trở thành thánh ca cho phong trào dân quyền được phát hành năm 1900 phải không?",
+        "titles": [
+          "Blowin' in the Wind",
+          "Bob Dylan"
+        ],
+        "rejected": [
+          {
+            "title": "Blowin' in the Wind",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "3 | Blowin' in the Wind | được xếp hạng | số 14 trong danh sách \"500 bài hát vĩ đại nhất\" của Rolling Stone"
+          },
+          {
+            "title": "Bob Dylan",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "2 | Bob Dylan | viết | lời bài hát"
+          }
+        ],
+        "fallback": false,
+        "candidates": [
+          {
+            "title": "Blowin' in the Wind",
+            "sent_id": 0,
+            "subject": "Blowin' in the Wind",
+            "relation": "là đĩa đơn",
+            "object": "album The Freewheelin' Bob Dylan"
+          },
+          {
+            "title": "Blowin' in the Wind",
+            "sent_id": 2,
+            "subject": "Blowin' in the Wind",
+            "relation": "là bài hát",
+            "object": "câu hát điệp khúc \"The answer, my friend, is blowin' in the wind\""
+          },
+          {
+            "title": "Blowin' in the Wind",
+            "sent_id": 3,
+            "subject": "Blowin' in the Wind",
+            "relation": "có tên trong Grammy Hall of Fame",
+            "object": "năm 1994"
+          },
+          {
+            "title": "Bob Dylan",
+            "sent_id": 0,
+            "subject": "Robert Allen Zimmerman",
+            "relation": "sinh",
+            "object": "ngày 24 tháng 5 năm 1941"
+          },
+          {
+            "title": "Bob Dylan",
+            "sent_id": 2,
+            "subject": "Bob Dylan",
+            "relation": "là",
+            "object": "phần lớn các sản phẩm nổi tiếng nhất"
+          }
+        ],
+        "selected": [
+          {
+            "title": "Blowin' in the Wind",
+            "sent_id": 0,
+            "subject": "Blowin' in the Wind",
+            "relation": "là đĩa đơn",
+            "object": "album The Freewheelin' Bob Dylan"
+          },
+          {
+            "title": "Blowin' in the Wind",
+            "sent_id": 2,
+            "subject": "Blowin' in the Wind",
+            "relation": "là bài hát",
+            "object": "câu hát điệp khúc \"The answer, my friend, is blowin' in the wind\""
+          },
+          {
+            "title": "Bob Dylan",
+            "sent_id": 2,
+            "subject": "Bob Dylan",
+            "relation": "là",
+            "object": "phần lớn các sản phẩm nổi tiếng nhất"
+          }
+        ],
+        "next_query": ""
+      }
+    ],
+    "sources": {
+      "Bob Dylan": [
+        "Robert Allen Zimmerman (sinh ngày 24 tháng 5 năm 1941), thường được biết đến với nghệ danh Bob Dylan, là một nam ca sĩ kiêm sáng tác nhạc, tác giả và nghệ sĩ thị giác người Mỹ.",
+        "Được coi là một trong những nhạc sĩ vĩ đại nhất mọi thời đại, Dylan là một nhân vật quan trọng của nền văn hóa đại chúng trong hơn 50 năm.",
+        "Phần lớn các sản phẩm nổi tiếng nhất của ông bắt nguồn từ những năm 1960, khi các bài hát như \"Blowin' in the Wind\" (1963) và \"The Times They Are a-Changin'\" (1964) trở thành thánh ca cho phong trào dân quyền và phản chiến.",
+        "Lời bài hát của ông trong thời kỳ này chủ yếu nói về các vấn đề chính trị, xã hội, triết học, văn học, thách thức những quy chuẩn nhạc pop và thu hút sự phản kháng văn hóa đang phát triển."
+      ],
+      "Blowin' in the Wind": [
+        "\"Blowin' in the Wind\" là đĩa đơn của ca sĩ-nhạc sĩ Bob Dylan nằm trong album The Freewheelin' Bob Dylan được phát hành vào năm 1963.",
+        "Mặc dù được coi là một trong những bài hát của phong trào phản kháng và được xem là thánh ca của phong trào tranh đấu cho dân quyền, \"Blowin' in the Wind\" đề cập nhiều câu hỏi tu từ liên quan tới hòa bình, chiến tranh và tự do.",
+        "Câu hát điệp khúc \"The answer, my friend, is blowin' in the wind\" từng được miêu tả như \"một sự mơ hồ khó diễn đạt: hoặc là câu trả lời nó hiển hiện trước mắt, hoặc là nó chỉ nằm vô định trong cơn gió\".",
+        "Năm 1994, ca khúc này có tên trong Grammy Hall of Fame và tới năm 2004, nó được xếp hạng số 14 trong danh sách \"500 bài hát vĩ đại nhất\" của tạp chí Rolling Stone."
+      ]
+    },
+    "prediction": "không",
+    "unresolved_query": ""
+  },
+  {
+    "id": "b3d0f205-5e10-4c5a-bb93-0193f25f0da4",
+    "question": "David Crosby nhỏ tuổi hơn Fernando Luiz Roza phải không?",
+    "steps": [
+      {
+        "query": "David Crosby nhỏ tuổi hơn Fernando Luiz Roza phải không?",
+        "titles": [
+          "Fernando Luiz Roza",
+          "David Crosby"
+        ],
+        "rejected": [],
+        "fallback": false,
+        "candidates": [
+          {
+            "title": "Fernando Luiz Roza",
+            "sent_id": 0,
+            "subject": "Fernando Luiz Roza",
+            "relation": "sinh",
+            "object": "ngày 4 tháng 5 năm 1985"
+          },
+          {
+            "title": "Fernando Luiz Roza",
+            "sent_id": 1,
+            "subject": "Fernando Luiz Roza",
+            "relation": "bắt đầu sự nghiệp",
+            "object": "Atlético Paranaense"
+          },
+          {
+            "title": "Fernando Luiz Roza",
+            "sent_id": 2,
+            "subject": "Fernando Luiz Roza",
+            "relation": "nổi bật với",
+            "object": "tốc độ nhanh và khả năng sút xa"
+          },
+          {
+            "title": "Fernando Luiz Roza",
+            "sent_id": 3,
+            "subject": "Fernando Luiz Roza",
+            "relation": "được mô tả",
+            "object": "tiền vệ phòng ngự với lối chơi box to box"
+          },
+          {
+            "title": "Fernando Luiz Roza",
+            "sent_id": 4,
+            "subject": "Fernando Luiz Roza",
+            "relation": "có đóng góp quan trọng",
+            "object": "bẻ gãy các pha tấn công của đối phương cũng như tạo cơ hội ghi bàn cho đồng đội"
+          },
+          {
+            "title": "David Crosby",
+            "sent_id": 0,
+            "subject": "David Van Cortlandt Crosby",
+            "relation": "sinh",
+            "object": "ngày 14 tháng 8 năm 1941"
+          }
+        ],
+        "selected": [
+          {
+            "title": "David Crosby",
+            "sent_id": 0,
+            "subject": "David Van Cortlandt Crosby",
+            "relation": "sinh",
+            "object": "ngày 14 tháng 8 năm 1941"
+          }
+        ],
+        "next_query": "David Van Cortlandt Crosby sinh vào ngày nào?"
+      },
+      {
+        "query": "David Van Cortlandt Crosby sinh vào ngày nào?",
+        "titles": [
+          "David Luiz",
+          "David Bowie"
+        ],
+        "rejected": [
+          {
+            "title": "David Luiz",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "2 | David Luiz | nắm giữ | kỷ lục hậu vệ có giá trị chuyển nhượng cao nhất lịch sử"
+          }
+        ],
+        "fallback": false,
+        "candidates": [
+          {
+            "title": "David Luiz",
+            "sent_id": 0,
+            "subject": "David Luiz Moreira Marinho",
+            "relation": "sinh",
+            "object": "ngày 22 tháng 4 năm 1987"
+          },
+          {
+            "title": "David Bowie",
+            "sent_id": 0,
+            "subject": "David Bowie",
+            "relation": "tên thật",
+            "object": "David Robert Jones"
+          },
+          {
+            "title": "David Bowie",
+            "sent_id": 2,
+            "subject": "David Bowie",
+            "relation": "qua đời",
+            "object": "10 tháng 1 năm 2016"
+          }
+        ],
+        "selected": [
+          {
+            "title": "David Luiz",
+            "sent_id": 0,
+            "subject": "David Luiz Moreira Marinho",
+            "relation": "sinh",
+            "object": "ngày 22 tháng 4 năm 1987"
+          }
+        ],
+        "next_query": "Fernando Luiz Roza sinh vào ngày nào?"
+      }
+    ],
+    "sources": {
+      "David Luiz": [
+        "David Luiz Moreira Marinho (sinh ngày 22 tháng 4 năm 1987 tại Diadema, São Paulo, Brasil), thường gọi là David Luiz, là cầu thủ bóng đá người Brasil thi đấu ở vị trí trung vệ cho câu lạc bộ Flamengo.",
+        "Anh cũng cũng có thể thi đấu ở vị trí hậu vệ cánh trái và tiền vệ phòng ngự.",
+        "Anh từng nắm giữ kỷ lục là hậu vệ có giá trị chuyển nhượng cao nhất lịch sử là 50 triệu bảng Anh.Khởi đầu sự nghiệp tại Vitória, Luiz chuyển đến Benfica vào tháng 1 năm 2007 và có bốn năm thi đấu tại đây.",
+        "Tháng 1 năm 2011, anh chuyển đến Chelsea và một năm sau đó đã cùng câu lạc bộ giành cú đúp danh hiệu UEFA Champions League và Cúp FA.",
+        "Tháng 6 năm 2014, anh đến Pháp thi đấu cho Paris Saint-Germain và giành được hai chức vô địch Ligue 1 trước khi quay trở lại Chelsea hai năm sau đó."
+      ],
+      "Fernando Luiz Roza": [
+        "Fernando Luiz Roza (sinh ngày 4 tháng 5 năm 1985), hay thường gọi Fernandinho (phát âm tiếng Bồ Đào Nha: [feʁnɐ̃ˈdʒĩj̃u]; nghĩa là 'Fernando nhỏ'), là một cầu thủ bóng đá người Brazil đang chơi cho Manchester City.",
+        "Anh bắt đầu sự nghiệp tại đội bóng Brazil Atlético Paranaense trước khi chuyển sang Shakhtar Donetsk năm 2005.",
+        "Anh nổi bật với tốc độ nhanh và khả năng sút xa.",
+        "Anh được mô tả là một \"tiền vệ phòng ngự với lối chơi box to box, nghĩa là tham gia nhiều trong cả phòng ngự cũng như tấn công.",
+        "Với những cú sút sấm sét và khả năng chuyền dài, Fernandinho có đóng góp quan trọng trong việc bẻ gãy các pha tấn công của đối phương cũng như tạo cơ hội ghi bàn cho đồng đội.",
+        "\""
+      ],
+      "David Bowie": [
+        "David Bowie (phát âm /ˈboʊ.iː/; tên thật David Robert Jones; 8 tháng 1 năm 1947 – 10 tháng 1 năm 2016) là ca sĩ, nhạc sĩ, diễn viên, nhà sản xuất âm nhạc người Anh.",
+        "Với gần 5 thập kỉ không ngừng tự làm mới hình ảnh và sáng tác trong lĩnh vực âm nhạc đại chúng, David Bowie và các sáng tác của ông, đặc biệt trong thập niên 70 của thế kỉ XX, được coi là có tầm ảnh hưởng rộng lớn.",
+        "Ông cũng được nhớ đến bởi chất giọng đặc biệt  và chiều sâu tư duy trong sáng tác.Ngày 10 tháng 1 năm 2016, Bowie qua đời sau 18 tháng chống chọi với căn bệnh ung thư."
+      ],
+      "David Crosby": [
+        "David Van Cortlandt Crosby (sinh ngày 14 tháng 8 năm 1941) là nhạc sĩ, nghệ sĩ guitar và ca sĩ người Mỹ.",
+        "Ngoài sự nghiệp solo, ông còn là thành viên sáng lập của các ban nhạc The Byrds, Crosby, Stills & Nash (sau này có thêm Neil Young để trở thành Crosby, Stills, Nash and Young) và nhóm CPR."
+      ]
+    },
+    "prediction": "không đủ thông tin",
+    "unresolved_query": "Fernando Luiz Roza sinh vào ngày nào?"
+  },
+  {
+    "id": "fdccac3c-6665-4536-a2ae-902d58e3ec1a",
+    "question": "Giải đấu Giải bóng đá Ngoại hạng Anh mà Alex Oxlade-Chamberlain từng thi đấu có tên gọi EPL phải không?",
+    "steps": [
+      {
+        "query": "Giải đấu Giải bóng đá Ngoại hạng Anh mà Alex Oxlade-Chamberlain từng thi đấu có tên gọi EPL phải không?",
+        "titles": [
+          "Alex Oxlade-Chamberlain",
+          "Giải bóng đá Ngoại hạng Anh"
+        ],
+        "rejected": [],
+        "fallback": false,
+        "candidates": [
+          {
+            "title": "Alex Oxlade-Chamberlain",
+            "sent_id": 0,
+            "subject": "Alexander Mark David Oxlade-Chamberlain",
+            "relation": "sinh",
+            "object": "ngày 15 tháng 8 năm 1993"
+          },
+          {
+            "title": "Alex Oxlade-Chamberlain",
+            "sent_id": 1,
+            "subject": "Anh",
+            "relation": "có thể thi đấu ở vị trí",
+            "object": "tiền vệ cánh hoặc tiền vệ trung tâm"
+          },
+          {
+            "title": "Giải bóng đá Ngoại hạng Anh",
+            "sent_id": 0,
+            "subject": "Giải bóng đá Ngoại hạng Anh",
+            "relation": "thường được biết đến với tên gọi",
+            "object": "English Premier League hoặc EPL"
+          },
+          {
+            "title": "Giải bóng đá Ngoại hạng Anh",
+            "sent_id": 1,
+            "subject": "Giải bóng đá Ngoại hạng Anh",
+            "relation": "sử dụng hệ thống thăng hạng và xuống hạng",
+            "object": "English Football League (EFL)"
+          },
+          {
+            "title": "Giải bóng đá Ngoại hạng Anh",
+            "sent_id": 2,
+            "subject": "Giải bóng đá Ngoại hạng Anh",
+            "relation": "mùa giải kéo dài",
+            "object": "từ tháng 8 đến tháng 5"
+          },
+          {
+            "title": "Giải bóng đá Ngoại hạng Anh",
+            "sent_id": 3,
+            "subject": "Giải bóng đá Ngoại hạng Anh",
+            "relation": "các trận đấu diễn ra",
+            "object": "vào chiều Thứ Bảy và Chủ Nhật"
+          }
+        ],
+        "selected": [
+          {
+            "title": "Giải bóng đá Ngoại hạng Anh",
+            "sent_id": 0,
+            "subject": "Giải bóng đá Ngoại hạng Anh",
+            "relation": "thường được biết đến với tên gọi",
+            "object": "English Premier League hoặc EPL"
+          }
+        ],
+        "next_query": ""
+      }
+    ],
+    "sources": {
+      "Giải bóng đá Ngoại hạng Anh": [
+        "Giải bóng đá Ngoại hạng Anh (tiếng Anh: Premier League), thường được biết đến với tên gọi English Premier League hoặc EPL, là hạng đấu cao nhất của hệ thống các giải bóng đá ở Anh.",
+        "Gồm 20 câu lạc bộ, giải đấu sử dụng hệ thống thăng hạng và xuống hạng với English Football League (EFL).",
+        "Mùa giải kéo dài từ tháng 8 đến tháng 5 với mỗi đội chơi 38 trận đấu (đấu với 19 đội khác trên sân nhà và sân khách).",
+        "Đa số các trận đấu được diễn ra vào chiều Thứ Bảy và Chủ Nhật."
+      ],
+      "Alex Oxlade-Chamberlain": [
+        "Alexander Mark David Oxlade-Chamberlain (; sinh ngày 15 tháng 8 năm 1993) là một cầu thủ bóng đá người Anh hiện đang thi đấu ở vị trí tiền vệ cho câu lạc bộ Liverpool tại Giải ngoại hạng Anh.",
+        "Anh có thể thi đấu ở vị trí tiền vệ cánh hoặc tiền vệ trung tâm."
+      ]
+    },
+    "prediction": "đúng",
+    "unresolved_query": ""
+  },
+  {
+    "id": "33e4fafc-ca89-4999-a65c-ceb72f1ca88e",
+    "question": "Thành phố có Fulham F.C. là câu lạc bộ bóng đá chuyên nghiệp lâu đời nhất được người La Mã lập ra 2000 năm trước đây phải không?",
+    "steps": [
+      {
+        "query": "Thành phố có Fulham F.C. là câu lạc bộ bóng đá chuyên nghiệp lâu đời nhất được người La Mã lập ra 2000 năm trước đây phải không?",
+        "titles": [
+          "Fulham F.C.",
+          "Cúp Liên đoàn bóng đá Pháp"
+        ],
+        "rejected": [
+          {
+            "title": "Cúp Liên đoàn bóng đá Pháp",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "0 | Cúp Liên đoàn bóng đá Pháp | được biết đến bên ngoài Pháp | Cúp bóng đá Pháp"
+          }
+        ],
+        "fallback": false,
+        "candidates": [
+          {
+            "title": "Fulham F.C.",
+            "sent_id": 0,
+            "subject": "Fulham F.C.",
+            "relation": "là",
+            "object": "câu lạc bộ bóng đá chuyên nghiệp của Anh"
+          },
+          {
+            "title": "Fulham F.C.",
+            "sent_id": 1,
+            "subject": "Fulham F.C.",
+            "relation": "thành lập",
+            "object": "năm 1879"
+          },
+          {
+            "title": "Fulham F.C.",
+            "sent_id": 2,
+            "subject": "Fulham F.C.",
+            "relation": "sân nhà",
+            "object": "sân Craven Cottage"
+          },
+          {
+            "title": "Fulham F.C.",
+            "sent_id": 3,
+            "subject": "Fulham F.C.",
+            "relation": "sân tập",
+            "object": "công viên Motspur"
+          },
+          {
+            "title": "Cúp Liên đoàn bóng đá Pháp",
+            "sent_id": 1,
+            "subject": "Giải đấu",
+            "relation": "thành lập",
+            "object": "1993"
+          }
+        ],
+        "selected": [
+          {
+            "title": "Fulham F.C.",
+            "sent_id": 0,
+            "subject": "Fulham F.C.",
+            "relation": "là",
+            "object": "câu lạc bộ bóng đá chuyên nghiệp của Anh"
+          },
+          {
+            "title": "Fulham F.C.",
+            "sent_id": 1,
+            "subject": "Fulham F.C.",
+            "relation": "thành lập",
+            "object": "năm 1879"
+          }
+        ],
+        "next_query": ""
+      }
+    ],
+    "sources": {
+      "Fulham F.C.": [
+        "Câu lạc bộ bóng đá Fulham là một câu lạc bộ bóng đá chuyên nghiệp của Anh đặt tại Fulham.",
+        "Thành lập năm 1879, Fulham hiện là CLB bóng đá chuyên nghiệp lâu đời nhất ở Luân Đôn.",
+        "Sân nhà hiện tại của Fulham là sân Craven Cottage, sân vận động này trở thành sân nhà của CLB từ 1896, sân nằm cạnh sông Thames ở Fulham.",
+        "Sân tập của Fulham nằm tại công viên Motspur."
+      ],
+      "Cúp Liên đoàn bóng đá Pháp": [
+        "Coupe de la Ligue (phát âm tiếng Pháp: [kup də la liɡ]), được biết đến bên ngoài Pháp là Cúp Liên đoàn bóng đá Pháp, là một giải đấu cúp loại trực tiếp ở bóng đá Pháp do Ligue de Football Professionnel tổ chức.",
+        "Giải đấu được thành lập vào 1993 và không như Cúp bóng đá Pháp, giải chỉ dành cho các câu lạc bộ chuyên nghiệp ở Pháp thi đấu ở ba hạng đấu bóng đá hàng đầu của quốc gia, mặc dù giải hạng ba không phải toàn chuyên nghiệp."
+      ]
+    },
+    "prediction": "không",
+    "unresolved_query": ""
+  },
+  {
+    "id": "b481c878-4849-4225-8021-9cb37f5fefa3",
+    "question": "Câu lạc bộ có sân nhà mới là Arena AufSchalke có trụ sở ở Luân Đôn phải không?",
+    "steps": [
+      {
+        "query": "Câu lạc bộ có sân nhà mới là Arena AufSchalke có trụ sở ở Luân Đôn phải không?",
+        "titles": [
+          "Arena AufSchalke",
+          "Queens Park Rangers F.C."
+        ],
+        "rejected": [
+          {
+            "title": "Queens Park Rangers F.C.",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "5 | Queens Park Rangers | trở lại thi đấu | giải 2014-15"
+          }
+        ],
+        "fallback": false,
+        "candidates": [
+          {
+            "title": "Arena AufSchalke",
+            "sent_id": 0,
+            "subject": "Veltins-Arena",
+            "relation": "được gọi là",
+            "object": "Arena AufSchalke"
+          },
+          {
+            "title": "Arena AufSchalke",
+            "sent_id": 1,
+            "subject": "Veltins-Arena",
+            "relation": "khánh thành",
+            "object": "ngày 13 tháng 8 năm 2001"
+          },
+          {
+            "title": "Arena AufSchalke",
+            "sent_id": 2,
+            "subject": "Veltins-Arena",
+            "relation": "sân nhà mới",
+            "object": "FC Schalke 04"
+          },
+          {
+            "title": "Queens Park Rangers F.C.",
+            "sent_id": 0,
+            "subject": "Queens Park Rangers F.C.",
+            "relation": "là",
+            "object": "câu lạc bộ bóng đá chuyên nghiệp Anh"
+          },
+          {
+            "title": "Queens Park Rangers F.C.",
+            "sent_id": 1,
+            "subject": "Loftus Road",
+            "relation": "có",
+            "object": "sức chứa 18,360 khán giả"
+          },
+          {
+            "title": "Queens Park Rangers F.C.",
+            "sent_id": 2,
+            "subject": "Queens Park Rangers",
+            "relation": "có biệt danh",
+            "object": "The Hoops"
+          },
+          {
+            "title": "Queens Park Rangers F.C.",
+            "sent_id": 3,
+            "subject": "Queens Park Rangers",
+            "relation": "đối thủ truyền thống",
+            "object": "Brentford"
+          },
+          {
+            "title": "Queens Park Rangers F.C.",
+            "sent_id": 3,
+            "subject": "Queens Park Rangers",
+            "relation": "đối thủ truyền thống",
+            "object": "Fulham"
+          },
+          {
+            "title": "Queens Park Rangers F.C.",
+            "sent_id": 4,
+            "subject": "Queens Park Rangers",
+            "relation": "phải xuống hạng nhất",
+            "object": "mùa sau"
+          }
+        ],
+        "selected": [
+          {
+            "title": "Arena AufSchalke",
+            "sent_id": 2,
+            "subject": "Veltins-Arena",
+            "relation": "sân nhà mới",
+            "object": "FC Schalke 04"
+          }
+        ],
+        "next_query": ""
+      }
+    ],
+    "sources": {
+      "Arena AufSchalke": [
+        "Arena AufSchalke (phát âm tiếng Đức: [aˌʁeːna ʔaʊfˈʃalkə]), hiện được gọi là Veltins-Arena ([ˈfɛltɪnsʔaˌʁeːna]) vì lý do tài trợ, là một sân vận động bóng đá trong nhà ở Gelsenkirchen, Nordrhein-Westfalen, Đức.",
+        "Sân được khánh thành vào ngày 13 tháng 8 năm 2001.",
+        "Đây là sân nhà mới của câu lạc bộ Bundesliga FC Schalke 04."
+      ],
+      "Queens Park Rangers F.C.": [
+        "Câu lạc bộ bóng đá Queens Park Rangers thường được gọi tắt là QPR là một câu lạc bộ bóng đá chuyên nghiệp Anh đặt trụ sở tại thủ đô Luân Đôn nước Anh.",
+        "Sân nhà của câu lạc bộ là Loftus Road với sức chứa 18,360 khán giả.",
+        "Biệt danh của câu lạc bộ là The Hoops (những vành đai sắt).",
+        "Các đối thủ truyền thống của Queens Park Rangers là 2 câu lạc bộ Brentford và Fulham.",
+        "Mùa bóng 2012-13 câu lạc bộ đã thi đấu tại Giải bóng đá Ngoại hạng Anh và vừa phải xuống hạng nhất kể từ mùa sau.",
+        "Mùa bóng 2014-15 câu lạc bộ đã trở lại thi đấu tại giải."
+      ]
+    },
+    "prediction": "không",
+    "unresolved_query": ""
+  },
+  {
+    "id": "914ab8be-6ee4-46df-89fc-d96fb5b4aef7",
+    "question": "Đội bóng Teddy Sheringham từng làm đội trưởng có biểu tượng hình chú gà trống đứng trên hình quả bóng phải không?",
+    "steps": [
+      {
+        "query": "Đội bóng Teddy Sheringham từng làm đội trưởng có biểu tượng hình chú gà trống đứng trên hình quả bóng phải không?",
+        "titles": [
+          "Tottenham Hotspur F.C.",
+          "Teddy Sheringham"
+        ],
+        "rejected": [],
+        "fallback": false,
+        "candidates": [
+          {
+            "title": "Tottenham Hotspur F.C.",
+            "sent_id": 0,
+            "subject": "Tottenham Hotspur F.C.",
+            "relation": "có trụ sở tại",
+            "object": "Luân Đôn"
+          },
+          {
+            "title": "Tottenham Hotspur F.C.",
+            "sent_id": 1,
+            "subject": "Sân vận động Tottenham Hotspur",
+            "relation": "là sân nhà",
+            "object": "tháng 4 năm 2019"
+          },
+          {
+            "title": "Tottenham Hotspur F.C.",
+            "sent_id": 2,
+            "subject": "Khu sân tập",
+            "relation": "nằm tại",
+            "object": "Bulls Cross"
+          },
+          {
+            "title": "Tottenham Hotspur F.C.",
+            "sent_id": 3,
+            "subject": "ENIC",
+            "relation": "là chủ sở hữu",
+            "object": "câu lạc bộ"
+          },
+          {
+            "title": "Tottenham Hotspur F.C.",
+            "sent_id": 4,
+            "subject": "Tottenham Hotspur F.C.",
+            "relation": "chọn màu áo",
+            "object": "trắng với quần xanh lam"
+          },
+          {
+            "title": "Tottenham Hotspur F.C.",
+            "sent_id": 5,
+            "subject": "Tottenham Hotspur F.C.",
+            "relation": "biểu tượng",
+            "object": "hình chú gà trống đứng trên hình quả bóng"
+          },
+          {
+            "title": "Teddy Sheringham",
+            "sent_id": 0,
+            "subject": "Teddy Sheringham",
+            "relation": "sinh",
+            "object": "ngày 2 tháng 4 năm 1966"
+          }
+        ],
+        "selected": [
+          {
+            "title": "Tottenham Hotspur F.C.",
+            "sent_id": 5,
+            "subject": "Tottenham Hotspur F.C.",
+            "relation": "biểu tượng",
+            "object": "hình chú gà trống đứng trên hình quả bóng"
+          }
+        ],
+        "next_query": ""
+      }
+    ],
+    "sources": {
+      "Teddy Sheringham": [
+        "Edward Paul \"Teddy\" Sheringham (sinh ngày 2 tháng 4 năm 1966) là một cựu cầu thủ bóng đá người Anh.",
+        "Ông đã từng là thành viên đội tuyển bóng đá quốc gia Anh, từng là đội trưởng của câu lạc bộ Tottenham Hotspurs và là một trong những cầu thủ của câu lạc bộ Manchester United trong mùa bóng 1998-1999, mùa bóng lịch sử với 3 chức vô địch Ngoại hạng Anh, cúp FA và UEFA Champions League."
+      ],
+      "Tottenham Hotspur F.C.": [
+        "Câu lạc bộ bóng đá Tottenham Hotspur (tiếng Anh: Tottenham Hotspur Football Club), thường được gọi là Tottenham () hoặc Spurs, là một câu lạc bộ bóng đá chuyên nghiệp của Anh có trụ sở tại Luân Đôn, thủ đô Vương quốc Liên hiệp Anh và Bắc Ireland.",
+        "Sân nhà của họ kể từ tháng 4 năm 2019 là Sân vận động Tottenham Hotspur thay thế cho White Hart Lane đã bị phá dỡ trước đó.",
+        "Khu sân tập của họ nằm tại Bulls Cross, thuộc Khu Enfield của Luân Đôn.",
+        "Tập đoàn ENIC là chủ sở hữu câu lạc bộ.",
+        "Tottenham chọn màu áo trắng với quần xanh lam kể từ mùa giải 1898-99.",
+        "Biểu tượng của đội bóng là hình chú gà trống đứng trên hình quả bóng, đi kèm với khẩu hiệu tiếng Latinh Audere est Facere (Dám nghĩ dám làm)."
+      ]
+    },
+    "prediction": "đúng",
+    "unresolved_query": ""
+  }
+]

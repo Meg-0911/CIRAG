@@ -1,0 +1,54 @@
+CIRAG — HƯỚNG DẪN SỬ DỤNG THÀNH PHẦN DÙNG CHUNG
+
+Giải nén ZIP, giữ nguyên thư mục baseline/.
+Cài dependency trên Colab/Kaggle GPU:
+    %pip install -r baseline/requirements.txt
+
+Ví dụ dùng trong notebook:
+    from baseline.shared import rank_passages, QwenGenerator
+
+    # passages lấy từ mỗi mẫu trong data/VIMQA/questions.json.
+    # Mỗi đoạn gồm title và sentences; danh sách giữ nguyên đủ 10 đoạn.
+    first = rank_passages(question, passages, top_k=2)
+
+    # next_query do phần iRAG sinh ra.
+    second = rank_passages(
+        next_query, passages, top_k=2,
+        excluded_titles=[p['title'] for p in first]
+    )
+
+    # Chỉ khởi tạo model một lần khi đã bật GPU.
+    generator = QwenGenerator()
+    response = generator.generate(prompt)
+
+Đầu ra rank_passages: danh sách dict có title, sentences, passage_index,
+score, rank. rank là hạng trên toàn bộ 10 đoạn trước khi lọc đoạn đã lấy.
+sent_id dùng enumerate(passage['sentences']), bắt đầu từ 0.
+
+Cấu hình chung:
+- BM25Okapi, rank-bm25 0.2.2, k1=1.5, b=0.75, epsilon=0.25.
+- Chuẩn NFC, chữ thường, token chữ/số Unicode; giữ dấu tiếng Việt.
+- Chấm BM25 trên title + toàn bộ sentences; hòa điểm giữ thứ tự gốc.
+- Lượt hai vẫn chấm trên 10 đoạn gốc rồi bỏ đoạn đã lấy để giữ IDF.
+- Qwen/Qwen2.5-3B-Instruct, revision:
+  aa8e72537993ba99e69dfaafa59ed015b17504d1
+- Trọng số gốc FP16 trên GPU, do_sample=False, num_beams=1,
+  tối đa 96 token mới mỗi lần gọi. Cùng system prompt trong shared.py.
+
+Phần iRAG triển khai thêm: prompt trích/chọn bộ ba, sinh truy vấn lượt hai,
+và trả lời từ bộ ba. Mỗi bộ ba giữ title và sent_id của câu nguồn.
+Chỉ dùng questions.json khi truy xuất/sinh; references.json dùng sau để chấm.
+Mỗi câu lấy tối đa 2 đoạn lượt đầu + 2 đoạn mới lượt sau.
+
+Đầu ra irag_predictions.json theo WORK_PLAN.md:
+    id, prediction, retrieved_titles, elapsed_seconds
+
+Trạng thái bàn giao: BM25 đã chạy trên 20 câu và kiểm thử luồng đã đạt.
+Chưa chạy Qwen thật trên GPU; ZIP này là mã dùng chung, không phải kết quả
+thực nghiệm đã hoàn tất. Notebook baseline tự chứa được gửi kèm để tham khảo.
+
+Nguồn:
+https://github.com/Meg-0911/CIRAG
+https://github.com/dorianbrown/rank_bm25
+https://huggingface.co/Qwen/Qwen2.5-3B-Instruct
+https://huggingface.co/datasets/nguyenlab/vimqa

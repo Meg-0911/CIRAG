@@ -1,0 +1,188 @@
+[
+  {
+    "id": "01899ad3-1544-4a3f-80d0-78807558bf96",
+    "prediction": "không",
+    "retrieved_titles": [
+      "Maggie Gyllenhaal",
+      "Donnie Darko"
+    ],
+    "elapsed_seconds": 7.0571
+  },
+  {
+    "id": "2cde448c-733b-49aa-a468-2a8154eb8ece",
+    "prediction": "không",
+    "retrieved_titles": [
+      "Mario J. Molina",
+      "Giải Primetime Emmy"
+    ],
+    "elapsed_seconds": 9.0659
+  },
+  {
+    "id": "e76e5f39-2e27-45bf-896b-9ed13b1492f5",
+    "prediction": "đúng",
+    "retrieved_titles": [
+      "I Will Always Love You",
+      "Hot Country Songs"
+    ],
+    "elapsed_seconds": 5.7001
+  },
+  {
+    "id": "a44c8fcb-670d-4c76-a2e0-d7e577e689e7",
+    "prediction": "không",
+    "retrieved_titles": [
+      "Địa lý Ấn Độ",
+      "Ai Cập"
+    ],
+    "elapsed_seconds": 8.6257
+  },
+  {
+    "id": "bb92ce72-6506-4f16-bfcd-f7a5445be8cc",
+    "prediction": "không",
+    "retrieved_titles": [
+      "Các tên gọi của nước Việt Nam",
+      "Quốc hội Việt Nam khóa II"
+    ],
+    "elapsed_seconds": 5.908
+  },
+  {
+    "id": "da87ad49-a284-4411-a1c2-6b74438fe031",
+    "prediction": "không đủ thông tin",
+    "retrieved_titles": [
+      "Charles Townes",
+      "Việt \r\nNam"
+    ],
+    "elapsed_seconds": 5.9836
+  },
+  {
+    "id": "a3df861d-a056-4f93-8f88-f2a9e4dcb9fd",
+    "prediction": "không",
+    "retrieved_titles": [
+      "Albert Schweitzer",
+      "Châu Phi"
+    ],
+    "elapsed_seconds": 6.6838
+  },
+  {
+    "id": "b330842e-47e3-4ae6-a4a2-dae7f8a17d1c",
+    "prediction": "đúng",
+    "retrieved_titles": [
+      "Manchester City F.C.",
+      "UEFA Cup Winners' Cup"
+    ],
+    "elapsed_seconds": 8.34
+  },
+  {
+    "id": "35cc910c-0b00-45c2-b1c5-09103c549ade",
+    "prediction": "không",
+    "retrieved_titles": [
+      "Forrest Gump",
+      "Robert Zemeckis",
+      "William Wyler",
+      "Sandra Bullock"
+    ],
+    "elapsed_seconds": 22.339
+  },
+  {
+    "id": "e02425a6-850a-4e22-af71-9e527c2246b0",
+    "prediction": "không",
+    "retrieved_titles": [
+      "Real Madrid C.F.",
+      "Tây Ban Nha"
+    ],
+    "elapsed_seconds": 13.0325
+  },
+  {
+    "id": "86c91a7f-2bd1-416d-81f1-f9a1ca622bae",
+    "prediction": "không",
+    "retrieved_titles": [
+      "Anh",
+      "Stanley Rous"
+    ],
+    "elapsed_seconds": 5.7768
+  },
+  {
+    "id": "80d3f28d-a903-4834-ad07-d044adfb44ac",
+    "prediction": "không",
+    "retrieved_titles": [
+      "Sylvain Wiltord",
+      "Cúp Liên đoàn bóng đá Pháp"
+    ],
+    "elapsed_seconds": 3.4002
+  },
+  {
+    "id": "ab5b27f1-48a9-4654-a1c7-e95a69771f90",
+    "prediction": "đúng",
+    "retrieved_titles": [
+      "Giacinto Facchetti",
+      "Trần Bình Trọng",
+      "Iraq",
+      "Thủ đô Việt Nam"
+    ],
+    "elapsed_seconds": 14.6665
+  },
+  {
+    "id": "5c1ab703-6f88-4260-9f2d-d0c4cd61cf74",
+    "prediction": "không",
+    "retrieved_titles": [
+      "Steven Chu",
+      "Đại học California tại Berkeley"
+    ],
+    "elapsed_seconds": 6.0841
+  },
+  {
+    "id": "a4eebf8a-8ebf-4d8c-b9c4-3e300c1c3e5e",
+    "prediction": "không",
+    "retrieved_titles": [
+      "Blowin' in the Wind",
+      "Bob Dylan"
+    ],
+    "elapsed_seconds": 7.3897
+  },
+  {
+    "id": "b3d0f205-5e10-4c5a-bb93-0193f25f0da4",
+    "prediction": "không đủ thông tin",
+    "retrieved_titles": [
+      "Fernando Luiz Roza",
+      "David Crosby",
+      "David Luiz",
+      "David Bowie"
+    ],
+    "elapsed_seconds": 12.5688
+  },
+  {
+    "id": "fdccac3c-6665-4536-a2ae-902d58e3ec1a",
+    "prediction": "đúng",
+    "retrieved_titles": [
+      "Alex Oxlade-Chamberlain",
+      "Giải bóng đá Ngoại hạng Anh"
+    ],
+    "elapsed_seconds": 7.2675
+  },
+  {
+    "id": "33e4fafc-ca89-4999-a65c-ceb72f1ca88e",
+    "prediction": "không",
+    "retrieved_titles": [
+      "Fulham F.C.",
+      "Cúp Liên đoàn bóng đá Pháp"
+    ],
+    "elapsed_seconds": 5.1803
+  },
+  {
+    "id": "b481c878-4849-4225-8021-9cb37f5fefa3",
+    "prediction": "không",
+    "retrieved_titles": [
+      "Arena AufSchalke",
+      "Queens Park Rangers F.C."
+    ],
+    "elapsed_seconds": 8.5428
+  },
+  {
+    "id": "914ab8be-6ee4-46df-89fc-d96fb5b4aef7",
+    "prediction": "đúng",
+    "retrieved_titles": [
+      "Tottenham Hotspur F.C.",
+      "Teddy Sheringham"
+    ],
+    "elapsed_seconds": 6.1838
+  }
+]

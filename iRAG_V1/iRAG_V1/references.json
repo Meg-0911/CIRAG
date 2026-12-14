@@ -1,0 +1,327 @@
+[
+  {
+    "id": "01899ad3-1544-4a3f-80d0-78807558bf96",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Maggie Gyllenhaal",
+        "sent_id": 0,
+        "text": "Margalit Ruth \"Maggie\" Gyllenhaal ( JIL-ən-hawl; sinh ngày 16 tháng 11 năm 1977) là một nữ diễn viên người Mỹ."
+      },
+      {
+        "title": "Maggie Gyllenhaal",
+        "sent_id": 1,
+        "text": "Cô khởi đầu sự nghiệp điện ảnh với các bộ phim được đạo diễn bởi cha mình, Stephen Gyllenhaal, và nhận được vai phụ trong phim điện ảnh độc lập Donnie Darko (2001), bộ phim với em trai cô Jake Gyllenhaal đóng vai chính."
+      },
+      {
+        "title": "Donnie Darko",
+        "sent_id": 1,
+        "text": "Kinh phí làm phim này là 4,5 triệu USD và được quay trong vòng 28 ngày."
+      }
+    ]
+  },
+  {
+    "id": "2cde448c-733b-49aa-a468-2a8154eb8ece",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "Mario J. Molina",
+        "sent_id": 1,
+        "text": "Ông nhận Giải Nobel Hóa học năm 1995 khi là một trong ba người (còn lại là F. Sherwood Rowland và Paul J. Crutzen) nghiên cứu sự hình thành và phân hủy tầng ozone."
+      },
+      {
+        "title": "Giải Nobel hóa học",
+        "sent_id": 0,
+        "text": "Giải Nobel Hoá học (tiếng Thụy Điển: Nobelpriset i kemi) được trao hàng năm bởi Viện hàn lâm khoa học Thụy Điển cho các nhà khoa học trong lĩnh vực hoá học."
+      }
+    ]
+  },
+  {
+    "id": "e76e5f39-2e27-45bf-896b-9ed13b1492f5",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "I Will Always Love You",
+        "sent_id": 2,
+        "text": "Phiên bản \"I Will Always Love You\" của Parton đã gặt hái nhiều thành công thương mại, đạt vị trí số một trên bảng xếp hạng Billboard Hot Country Songs ở hai thời điểm khác nhau."
+      },
+      {
+        "title": "Hot Country Songs",
+        "sent_id": 1,
+        "text": "Bảng xếp hạng này liệt kê danh sách 60 bài hát thể loại nhạc đồng quê phổ biến nhất tại Hoa Kỳ, dựa trên tần suất phát thanh và doanh số đĩa."
+      }
+    ]
+  },
+  {
+    "id": "a44c8fcb-670d-4c76-a2e0-d7e577e689e7",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Kailash Satyarthi",
+        "sent_id": 0,
+        "text": "Kailash Satyarthi (tiếng Hindi: कैलाश सत्यार्थी) (sinh ngày 11 tháng 1 năm 1954) là một nhà hoạt động vì quyền của trẻ em người Ấn Độ, và một người đoạt giải Nobel Hòa bình năm 2014."
+      },
+      {
+        "title": "Ấn Độ",
+        "sent_id": 2,
+        "text": "Ấn Độ tiếp giáp với Ấn Độ Dương ở phía Nam, biển Ả Rập ở phía Tây – Nam và vịnh Bengal ở phía Đông – Nam, Ấn Độ có đường biên giới trên bộ với Pakistan ở phía Tây; với Trung Quốc, Nepal và Bhutan ở phía Đông – Bắc và Myanmar cùng Bangladesh ở phía Đông."
+      }
+    ]
+  },
+  {
+    "id": "bb92ce72-6506-4f16-bfcd-f7a5445be8cc",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Kon Tum",
+        "sent_id": 0,
+        "text": "Kon Tum là một tỉnh nằm ở phía bắc Tây Nguyên, Việt Nam."
+      },
+      {
+        "title": "Việt Nam",
+        "sent_id": 0,
+        "text": "Việt Nam, tên gọi chính thức là Cộng hòa Xã hội chủ nghĩa Việt Nam, là quốc gia nằm ở cực Đông của bán đảo Đông Dương thuộc khu vực Đông Nam Á, giáp với Lào, Campuchia, Trung Quốc, biển Đông và vịnh Thái Lan."
+      }
+    ]
+  },
+  {
+    "id": "da87ad49-a284-4411-a1c2-6b74438fe031",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Charles Townes",
+        "sent_id": 2,
+        "text": "Ông đã sử dung các que hồng ngọc để tạo laser đỏ và maser (các que đó được sử dụng như là thiết bị tích tụ năng lượng để tạo ra tia laser) khi ông còn công tác tại Đại học Columbia."
+      },
+      {
+        "title": "Đại học Columbia",
+        "sent_id": 2,
+        "text": "Trường được thành lập vào năm 1754 với tên King's College dưới hiến chương hoàng gia của vua George đệ Nhị của Vương quốc Anh, và là một trong ba trường đại học duy nhất tại Hoa Kỳ được thành lập dưới đặc quyền này."
+      }
+    ]
+  },
+  {
+    "id": "a3df861d-a056-4f93-8f88-f2a9e4dcb9fd",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Albert Schweitzer",
+        "sent_id": 2,
+        "text": "Ông đã có khoảng 50 năm chữa bệnh cho người dân Ga-bông, một đất nước nằm ở miền Tây Trung Phi."
+      },
+      {
+        "title": "Châu Phi",
+        "sent_id": 0,
+        "text": "Châu Phi hay Phi Châu (l'Afrique, Africa) là châu lục đứng thứ hai trên thế giới về dân số (sau châu Á), thứ ba về diện tích (sau châu Á và châu Mỹ)."
+      }
+    ]
+  },
+  {
+    "id": "b330842e-47e3-4ae6-a4a2-dae7f8a17d1c",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Manchester City F.C.",
+        "sent_id": 1,
+        "text": "Tính tới nay, Manchester City đã có 7 lần vô địch bóng đá Anh, 6 lần vô địch Cúp FA, 8 lần vô địch Cúp Liên đoàn bóng đá Anh, 6 lần vô địch Siêu cúp nước Anh và 1 lần đoạt Cúp C2 châu Âu."
+      },
+      {
+        "title": "UEFA Cup Winners' Cup",
+        "sent_id": 1,
+        "text": "Giải tổ chức từ năm 1960 và sáp nhập vào Cúp UEFA năm 1999."
+      }
+    ]
+  },
+  {
+    "id": "35cc910c-0b00-45c2-b1c5-09103c549ade",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Robert Zemeckis",
+        "sent_id": 4,
+        "text": "Trong những năm 1990, ông chuyển sang đa dạng hóa kịch bản, đáng chú ý nhất là phim năm 1994 Forrest Gump, nhờ đó ông đã giành giải Oscar cho đạo diễn xuất sắc nhất."
+      },
+      {
+        "title": "Forrest Gump",
+        "sent_id": 0,
+        "text": "Forrest Gump là một bộ phim điện ảnh của Mỹ nói về cuộc đời của Forrest Gump, một người có chỉ số IQ là 75."
+      }
+    ]
+  },
+  {
+    "id": "e02425a6-850a-4e22-af71-9e527c2246b0",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Real Madrid C.F.",
+        "sent_id": 0,
+        "text": "Real Madrid Club de Fútbol (phát âm tiếng Tây Ban Nha: [reˈal maˈðɾið ˈkluβ ðe ˈfuðβol]  ( nghe), có nghĩa là Câu lạc bộ bóng đá Hoàng gia Madrid), thường được gọi là Real Madrid, là một câu lạc bộ bóng đá chuyên nghiệp của Tây Ban Nha có trụ sở tại Madrid."
+      },
+      {
+        "title": "Tây Ban Nha",
+        "sent_id": 0,
+        "text": "Tây Ban Nha (tiếng Tây Ban Nha: España [esˈpaɲa]  ( nghe)), tên gọi chính thức là Vương quốc Tây Ban Nha (tiếng Tây Ban Nha: Reino de España), là một quốc gia có chủ quyền với lãnh thổ chủ yếu nằm trên bán đảo Iberia tại phía Tây Nam châu Âu."
+      }
+    ]
+  },
+  {
+    "id": "86c91a7f-2bd1-416d-81f1-f9a1ca622bae",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Stanley Rous",
+        "sent_id": 0,
+        "text": "Sir Stanley Ford Rous, CBE (25 tháng 4 năm 1895 - 18 tháng 7 năm 1986) là một trọng tài quốc tế người Anh và là chủ tịch thứ sáu của FIFA từ năm 1961 đến năm 1974."
+      },
+      {
+        "title": "Anh",
+        "sent_id": 1,
+        "text": "Quốc gia này có biên giới trên bộ với Scotland về phía bắc và với Wales về phía tây."
+      }
+    ]
+  },
+  {
+    "id": "80d3f28d-a903-4834-ad07-d044adfb44ac",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Sylvain Wiltord",
+        "sent_id": 1,
+        "text": "Điểm nổi bật trong sự nghiệp của câu lạc bộ của anh bao gồm thời kỳ bốn mùa của anh tại Arsenal, nơi anh đã giành được hai danh hiệu Premier League và hai Cup FA."
+      },
+      {
+        "title": "Giải bóng đá Ngoại hạng Anh",
+        "sent_id": 0,
+        "text": "Giải bóng đá Ngoại hạng Anh (tiếng Anh: Premier League), thường được biết đến với tên gọi English Premier League hoặc EPL, là hạng đấu cao nhất của hệ thống các giải bóng đá ở Anh."
+      }
+    ]
+  },
+  {
+    "id": "ab5b27f1-48a9-4654-a1c7-e95a69771f90",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "Giacinto Facchetti",
+        "sent_id": 0,
+        "text": "Giacinto Facchetti (18 tháng 7 năm 1942 – 4 tháng 9 năm 2006) là một cựu cầu thủ bóng đá Ý."
+      },
+      {
+        "title": "Ý",
+        "sent_id": 6,
+        "text": "Thủ đô của Ý là Roma, các vùng đô thị lớn khác là Milano, Napoli, Torino."
+      }
+    ]
+  },
+  {
+    "id": "5c1ab703-6f88-4260-9f2d-d0c4cd61cf74",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Steven Chu",
+        "sent_id": 2,
+        "text": "Khi được bổ nhiệm làm bộ trưởng bộ năng lượng, ông đang là giáo sư vật lý và sinh học phân tử và tế bào tại Đại học California, Berkeley và là giám đốc của phòng thí nghiệm quốc gia Lawrence Berkeley."
+      },
+      {
+        "title": "Đại học California tại Berkeley",
+        "sent_id": 1,
+        "text": "Đây là viện đại học đầu tiên và nổi tiếng nhất của hệ thống Viện Đại học California, một trong ba hệ thống giáo dục công lập của tiểu bang, bao gồm hệ thống California State University và California Community College."
+      }
+    ]
+  },
+  {
+    "id": "a4eebf8a-8ebf-4d8c-b9c4-3e300c1c3e5e",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "Bob Dylan",
+        "sent_id": 2,
+        "text": "Phần lớn các sản phẩm nổi tiếng nhất của ông bắt nguồn từ những năm 1960, khi các bài hát như \"Blowin' in the Wind\" (1963) và \"The Times They Are a-Changin'\" (1964) trở thành thánh ca cho phong trào dân quyền và phản chiến."
+      },
+      {
+        "title": "Blowin' in the Wind",
+        "sent_id": 0,
+        "text": "\"Blowin' in the Wind\" là đĩa đơn của ca sĩ-nhạc sĩ Bob Dylan nằm trong album The Freewheelin' Bob Dylan được phát hành vào năm 1963."
+      }
+    ]
+  },
+  {
+    "id": "b3d0f205-5e10-4c5a-bb93-0193f25f0da4",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "David Crosby",
+        "sent_id": 0,
+        "text": "David Van Cortlandt Crosby (sinh ngày 14 tháng 8 năm 1941) là nhạc sĩ, nghệ sĩ guitar và ca sĩ người Mỹ."
+      },
+      {
+        "title": "Fernando Luiz Roza",
+        "sent_id": 0,
+        "text": "Fernando Luiz Roza (sinh ngày 4 tháng 5 năm 1985), hay thường gọi Fernandinho (phát âm tiếng Bồ Đào Nha: [feʁnɐ̃ˈdʒĩj̃u]; nghĩa là 'Fernando nhỏ'), là một cầu thủ bóng đá người Brazil đang chơi cho Manchester City."
+      }
+    ]
+  },
+  {
+    "id": "fdccac3c-6665-4536-a2ae-902d58e3ec1a",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Alex Oxlade-Chamberlain",
+        "sent_id": 0,
+        "text": "Alexander Mark David Oxlade-Chamberlain (; sinh ngày 15 tháng 8 năm 1993) là một cầu thủ bóng đá người Anh hiện đang thi đấu ở vị trí tiền vệ cho câu lạc bộ Liverpool tại Giải ngoại hạng Anh."
+      },
+      {
+        "title": "Giải bóng đá Ngoại hạng Anh",
+        "sent_id": 0,
+        "text": "Giải bóng đá Ngoại hạng Anh (tiếng Anh: Premier League), thường được biết đến với tên gọi English Premier League hoặc EPL, là hạng đấu cao nhất của hệ thống các giải bóng đá ở Anh."
+      }
+    ]
+  },
+  {
+    "id": "33e4fafc-ca89-4999-a65c-ceb72f1ca88e",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Fulham F.C.",
+        "sent_id": 1,
+        "text": "Thành lập năm 1879, Fulham hiện là CLB bóng đá chuyên nghiệp lâu đời nhất ở Luân Đôn."
+      },
+      {
+        "title": "Luân Đôn",
+        "sent_id": 1,
+        "text": "Luân Đôn được người La Mã lập ra 2000 năm trước đây với tên gọi đầu tiên là Londinium (Luân Đôn thuộc La Mã)."
+      }
+    ]
+  },
+  {
+    "id": "b481c878-4849-4225-8021-9cb37f5fefa3",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "Arena AufSchalke",
+        "sent_id": 2,
+        "text": "Đây là sân nhà mới của câu lạc bộ Bundesliga FC Schalke 04."
+      },
+      {
+        "title": "FC Schalke 04",
+        "sent_id": 0,
+        "text": "Fußballclub Gelsenkirchen-Schalke 04, thường được biết tới với cái tên Schalke 04 (\"Schalke null vier\"), là một đội bóng Đức có trụ sở ở Gelsenkirchen, phía bắc vùng Rhine-Westphalia."
+      }
+    ]
+  },
+  {
+    "id": "914ab8be-6ee4-46df-89fc-d96fb5b4aef7",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Teddy Sheringham",
+        "sent_id": 1,
+        "text": "Ông đã từng là thành viên đội tuyển bóng đá quốc gia Anh, từng là đội trưởng của câu lạc bộ Tottenham Hotspurs và là một trong những cầu thủ của câu lạc bộ Manchester United trong mùa bóng 1998-1999, mùa bóng lịch sử với 3 chức vô địch Ngoại hạng Anh, cúp FA và UEFA Champions League."
+      },
+      {
+        "title": "Tottenham Hotspur F.C.",
+        "sent_id": 5,
+        "text": "Biểu tượng của đội bóng là hình chú gà trống đứng trên hình quả bóng, đi kèm với khẩu hiệu tiếng Latinh Audere est Facere (Dám nghĩ dám làm)."
+      }
+    ]
+  }
+]

@@ -1,37 +1,75 @@
-# Kế hoạch đề xuất cho LM06
+# LM06 · Đánh giá đợt 1 và kế hoạch benchmark
 
-Câu hỏi thực nghiệm đề xuất là liệu truy xuất lặp bằng bộ ba có giúp trả lời đúng nhiều câu hỏi hơn RAG văn bản một lượt trên cùng tập câu hỏi và cùng các đoạn ứng viên hay không.
+**Đã duyệt cấu hình benchmark ngày 14/12/2026.** Đề xuất đưa lượt chạy so sánh đầu tiên lên **15–16/12**, sớm hơn lịch cũ 21–24/12. TV2 cần chạy Qwen thật để hoàn tất baseline. TV3 giữ nguyên iRAG V1 cho lượt so sánh đầu tiên. Hai bên chuẩn bị notebook song song, chưa cần chờ V2.
 
-## Hướng đề xuất
+**Câu hỏi thực nghiệm.** Trên cùng câu hỏi VIMQA và 10 đoạn ứng viên, iRAG dùng bộ ba và tối đa hai lượt có cải thiện EM/F1 so với BM25 lấy bốn đoạn một lượt rồi trả lời bằng văn bản gốc không? So sánh này đo tác động chung của số lượt, cách biểu diễn và lượng ngữ cảnh thực dùng. Cùng giới hạn bốn đoạn vẫn có thể khác số lần gọi mô hình và thời gian.
 
-| Hạng mục | Đề xuất |
-| --- | --- |
-| Dữ liệu | Nhóm đã chọn **VIMQA tiếng Việt**. Mỗi hệ thống nhận cùng câu hỏi và 10 đoạn ứng viên. Đáp án và nhãn câu bằng chứng chỉ dùng khi chọn mẫu hoặc chấm. [Tập train trong repo](../data/VIMQA/train.parquet) · [Nguồn VIMQA](https://huggingface.co/datasets/nguyenlab/vimqa) |
-| Baseline và iRAG | Baseline dùng BM25 xếp hạng đoạn một lượt rồi sinh đáp án. iRAG dùng cùng bộ truy xuất và bộ sinh, trích các bộ ba có nguồn từ đoạn tìm được, dùng câu hỏi gốc và bộ ba đã giữ để đặt truy vấn tiếp. Thử tối đa 2 lượt, sau đó sinh đáp án từ các bộ ba. Phạm vi ban đầu tập trung vào vòng lặp ICI giản lược. Chỉ cân nhắc mở rộng sang câu nguồn sau khi hai cách đã chạy được. |
-| Mô hình và nơi chạy | Ứng viên đầu tiên là Qwen2.5-3B-Instruct từ Hugging Face. Ưu tiên suy luận trực tiếp trong notebook GPU miễn phí trên Kaggle hoặc Google Colab, hoặc trên Hugging Face nếu có GPU miễn phí. Máy cá nhân dùng để soạn và kiểm tra mẫu nhỏ. API là tùy chọn trong hạn mức miễn phí. [Model card](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct) |
-| Đánh giá | Đề xuất thử 20 câu từ `train` để kiểm tra chất lượng bộ ba và đo thời gian mỗi câu. Sau lần thử, xác định số câu `validation` vừa hạn mức GPU, hướng tới 100 câu. Cố định danh sách ID, mô hình sinh và cách chấm cho cả hai hệ thống. So Exact Match và F1 của đáp án, rồi xem lại nguồn của các ca đúng/sai. Phép so sánh đánh giá tác động chung của việc thêm lượt và dùng bộ ba. |
+## 1. Đánh giá hai bài bàn giao
 
-## Phân công đợt 1 · Chạy thử trên 20 câu VIMQA
+Đã đối chiếu [20 câu hỏi](../data/VIMQA/questions.json) và [41 câu bằng chứng](../data/VIMQA/references.json) với 20 dòng đầu của [train](../data/VIMQA/train.parquet) có đúng hai tiêu đề bằng chứng khác nhau. Dữ liệu nhúng trong notebook TV2 và hai JSON TV3 giống bản gốc sau khi đọc JSON. Đây là mẫu kiểm tra kỹ thuật. Toàn bộ đáp án đều là “đúng” (15) hoặc “không” (5). Chỉ đoán “đúng” đã đạt 75% EM trên mẫu này.
 
-**Dữ liệu đã sẵn sàng.** [questions.json](../data/VIMQA/questions.json) chứa câu hỏi và 10 đoạn ứng viên cho mỗi ID. [references.json](../data/VIMQA/references.json) chứa đáp án và 41 câu bằng chứng để đối chiếu sau khi có dự đoán. Mẫu gồm 20 dòng đầu tiên trong [train.parquet](../data/VIMQA/train.parquet) có đúng hai tiêu đề khác nhau trong `supporting_facts.title`, theo thứ tự gốc. Văn bản, ID và chỉ số câu (bắt đầu từ 0) được giữ nguyên. [Nguồn VIMQA](https://huggingface.co/datasets/nguyenlab/vimqa)
+| Hạng mục trên 20 câu train | TV2 · BM25 một lượt | TV3 · iRAG V1 |
+| --- | ---: | ---: |
+| Dự đoán Qwen đã giao | 0/20 | 20/20 |
+| Tiêu đề bằng chứng lấy được / tổng số | 35/40 (87,5%) | 30/40 (75%) |
+| Câu lấy đủ cả hai tiêu đề | 15/20 | 12/20 |
+| EM / F1 theo cách chấm đợt 1 | Chưa có | 35% / 37% |
+| Thời gian trung bình, chưa tính tải mô hình | Chưa có | 8,49 giây/câu |
 
-**Cấu hình giao thử.** Cả hai notebook chỉ đọc `questions.json` khi truy xuất và sinh đáp án. Dùng chung BM25, Qwen2.5-3B-Instruct, chế độ sinh xác định (`do_sample=False`) và ngân sách tối đa 4 đoạn mỗi câu. Baseline lấy 4 đoạn trong một lượt. iRAG lấy 2 đoạn ở lượt đầu và tối đa 2 đoạn mới ở lượt sau. Chạy thử 3 ID đầu để kiểm tra luồng, sau đó chạy trên cả 20 ID bằng GPU miễn phí. Nếu thiếu tài nguyên, bàn giao các ID đã chạy cùng thời gian thực tế để trưởng nhóm quyết định bước tiếp theo.
+**TV2 đạt phần truy xuất, còn thiếu phần sinh đáp án.** Đã chạy lại [BM25 dùng chung](../CIRAG_Shared_Components/baseline/shared.py) trên 20 câu. Top 2 lấy đủ hai tiêu đề ở 12 câu, top 4 tăng lên 15 câu. [Notebook TV2](../CIRAG_Shared_Components/notebooks/TV2_BM25_VIMQA.ipynb) có mã chấm nhúng và lưu kết quả từng ID. [Hướng dẫn bàn giao](../CIRAG_Shared_Components/baseline/SHARED_COMPONENTS_GUIDE.txt) xác nhận chưa chạy Qwen. Còn thiếu `baseline_predictions.json`, thời gian và ví dụ có đáp án thật. Chưa thể kết luận hệ nào trả lời tốt hơn.
 
-| Người nhận | Việc triển khai | Bàn giao |
+**TV3 đạt yêu cầu chạy thử.** Đã ghép [dự đoán](../iRAG_V1/iRAG_V1/irag_predictions.json), [lịch sử truy xuất](../iRAG_V1/iRAG_V1/irag_traces.json) và [điểm](../iRAG_V1/iRAG_V1/irag_scores.json) theo 20 ID duy nhất. Tính lại khớp 7/20 câu đúng. Chạy lại BM25 khớp cả 23 lượt. Đã kiểm tra chỉ số câu, cụm đối tượng trong câu nguồn và các bộ ba được chọn. Thời gian lấy từ tệp dự đoán của TV3. Chưa chạy lại Qwen độc lập.
+
+- **Lượt hai ít được dùng.** Chỉ 3/20 câu đi tiếp, không câu nào lấy thêm được tiêu đề chuẩn. Trong 12 câu đã lấy đủ hai đoạn, hệ thống vẫn trả lời sai 7 câu.
+- **Bằng chứng mất ở nhiều bước.** Trong 41 câu nguồn được gán nhãn, 10 câu nằm ngoài đoạn đã lấy, 9 câu nằm trong đoạn đã lấy nhưng không có bộ ba ứng viên, 4 câu có ứng viên nhưng bị bỏ và 18 câu có bộ ba được giữ. Chỉ 1/20 ID giữ được bộ ba từ mọi câu nguồn chuẩn. Liên kết đúng câu chưa chứng minh bộ ba diễn đạt đúng quan hệ.
+- **F1 bị cộng điểm khi từ chối.** Ở ID `b3d0f205…`, “không đủ thông tin” trùng từ “không” với nhãn nên nhận 0,4 F1. Riêng trường hợp này tạo chênh lệch 2 điểm phần trăm giữa F1 và EM. Với quy tắc nhị phân ở mục 3, F1 của V1 trên mẫu thử là 35%.
+
+| Ca cần đọc lại | Điều quan sát được | Ý nghĩa |
 | --- | --- | --- |
-| **Thành viên 2 · Baseline BM25 một lượt** | Dùng câu hỏi gốc để xếp hạng 10 đoạn theo BM25. Đưa 4 đoạn đầu vào bộ sinh và yêu cầu trả lời ngắn bằng tiếng Việt. Chia sẻ sớm hai hàm xếp hạng đoạn và gọi mô hình để thành viên 3 dùng lại. | Notebook baseline, `baseline_predictions.json` và một ví dụ đối chiếu thứ hạng hai đoạn bằng chứng với đáp án dự đoán. |
-| **Thành viên 3 · iRAG bằng bộ ba** | Trích bộ ba *(chủ thể, quan hệ, đối tượng)* từ các câu của 2 đoạn đầu, lưu `title` và `sent_id` cho mỗi bộ ba. Dựa trên câu hỏi gốc, giữ các bộ ba liên quan. Nếu thiếu dữ kiện, sinh truy vấn tiếp, dùng lại BM25 để lấy đoạn mới rồi bổ sung bộ ba. Trả lời từ các bộ ba đã giữ. Trong lúc chờ hàm BM25, có thể thử bước trích bộ ba trên một đoạn của mẫu đầu tiên. | Notebook iRAG, `irag_predictions.json` và một ví dụ lần theo câu nguồn, bộ ba, truy vấn lượt hai (nếu có) và đáp án. Ghi rõ mắt xích bị thiếu nếu trả lời sai. |
+| [Câu 9](../iRAG_V1/iRAG_V1/irag_example.json) · `35cc910c…` | Lượt đầu đã lấy cả Forrest Gump và Robert Zemeckis. Bộ ba giữ lại thiếu IQ 75 và quan hệ đoạt Oscar. Lượt hai chọn William Wyler. | Trả lời “không” thay vì “đúng”. Ưu tiên kiểm tra mất dữ kiện khi trích và chọn trước khi tăng số đoạn. |
+| Câu 15 · `a4eebf8a…` | Trả lời đúng “không” cho giả thiết bài hát phát hành năm 1900. Có bộ ba từ cả hai câu nguồn nhưng không bộ ba nào giữ năm 1963. | Đáp án đúng vẫn có thể thiếu căn cứ. Khi phân tích cần đọc nội dung bộ ba. |
 
-**Quy cách bàn giao.** Mỗi tệp dự đoán chứa một bản ghi cho mỗi ID đã chạy, gồm `id`, `prediction`, `retrieved_titles` (theo thứ tự lấy đoạn) và `elapsed_seconds`. Ghi cấu hình, prompt và nguồn mã hoặc mô hình kế thừa trong notebook để có thể chạy lại. Định dạng chung cho phép ghép theo `id` để chấm EM/F1 và đọc lại các ca đúng/sai theo [yêu cầu thực nghiệm, mục I.3–I.5](Project_requirement.md). Phần iRAG bám theo [phạm vi LM06](LM06_SCOPE.md).
+## 2. Benchmark validation đã duyệt
 
-## Lịch dự kiến trong tháng 12/2026
+**Đã chốt 100 ID và chạy BM25 ngày 14/12.** [Tập validation](../data/VIMQA/validation.parquet) có 1.003 câu. Lọc còn 626 câu có đúng hai tiêu đề bằng chứng khác nhau. Loại tiếp 6 câu trùng văn bản câu hỏi với train sau khi chuẩn hóa NFC, chữ thường và khoảng trắng. Sắp 620 câu còn lại theo SHA-256 của chuỗi UTF-8 `LM06-v1|` nối với ID, lấy 100 đầu tiên. Mẫu có **31 “đúng”, 10 “không”, 59 đáp án khác và 205 câu bằng chứng**. Giữ nguyên thứ tự 10 đoạn và chỉ số câu từ 0. Không dùng test.
 
-| Thời gian | Mốc và đầu ra |
-| --- | --- |
-| 08–10/12 | Chuẩn bị hai tệp JSON từ VIMQA và đối chiếu nhãn bằng chứng với văn bản nguồn. |
-| 11–16/12 | Cài hai notebook, thử trên cùng 3 ID đầu và kiểm tra đầu ra ghép được theo ID. |
-| 17–20/12 | Chạy thử hai hệ thống trên mẫu phát triển. Kiểm tra bộ ba có khớp câu nguồn, chọn quy mô phù hợp và cố định cấu hình trước khi chạy tập đánh giá. Nếu GPU hạn chế, giảm số câu cho cả hai hệ thống. |
-| 21–24/12 | Chạy trên cùng tập đánh giá. Lập bảng EM/F1 và phân tích các ca đúng, sai hoặc khó. Xác định lỗi xảy ra khi truy xuất, khi chọn quan hệ hay khi sinh đáp án. |
-| 25–28/12 | Viết báo cáo tiếng Anh theo ACL Short Paper, tối đa 4 trang nội dung chính. Đưa ví dụ, sơ đồ, kết quả, phân tích và hạn chế vào thân bài. Rút hướng phát triển từ các lỗi đã quan sát. |
-| 29/12 | Rà trích dẫn và PDF. Nén dữ liệu đã dùng, mã nguồn và notebook lên Google Drive, kiểm tra liên kết trong báo cáo. |
-| **30/12** | **Nộp báo cáo PDF kèm liên kết Google Drive theo yêu cầu của giảng viên.** [Quy cách nộp, mục II](Project_requirement.md) |
+| BM25 trên 100 câu validation | Tìm được / 200 tiêu đề | Đủ hai đoạn | Chỉ một đoạn | Không có đoạn chuẩn |
+| --- | ---: | ---: | ---: | ---: |
+| Top 2 theo câu hỏi gốc | 142 (71%) | 46 | 50 | 4 |
+| Top 4 theo câu hỏi gốc | 170 (85%) | 72 | 26 | 2 |
+
+[Thứ hạng từng ID và số tổng hợp](../benchmark/bm25.json) đã được kiểm tra bằng cách tính BM25 độc lập. Top 2 mô tả đầu vào lượt đầu của V1. Top 4 là đầu vào baseline. **Chưa có dự đoán Qwen trên validation.** Khi phân tích, xem riêng 54 câu còn thiếu đoạn sau top 2. Đếm xem V1 có đi tiếp và lấy thêm đúng đoạn không. Trong 46 câu đã đủ đoạn, xem thông tin nào mất khi trích, chọn hoặc trả lời.
+
+### Phân công và mốc bàn giao
+
+| Mốc đề xuất | Người phụ trách | Việc và đầu ra |
+| --- | --- | --- |
+| **14/12** | Trưởng nhóm | Giao cùng [notebook GPU](../benchmark/LM06_VIMQA.ipynb) và [tệp câu hỏi](../benchmark/validation_questions.json) cho TV2 và TV3. Giữ [nhãn chấm](../benchmark/validation_references.json) riêng. |
+| **14–15/12** | TV2 | Chạy [notebook đợt 1](../CIRAG_Shared_Components/notebooks/TV2_BM25_VIMQA.ipynb) trên 3 rồi đủ 20 câu train để bổ sung dự đoán, thời gian và ví dụ. Dùng notebook mới ở chế độ `baseline` cho 100 câu validation. Giao `baseline_validation.zip`. |
+| **14–15/12** | TV3 | Chạy song song chế độ `irag` cho 100 câu validation. Giữ nguyên logic và prompt [V1](../iRAG_V1/iRAG_V1/iRAG_VIMQA.ipynb). Giao `irag_validation.zip`. Đọc lại hai ca train ở mục 1 trong lúc chờ. |
+| **16/12** | Trưởng nhóm | Kiểm tra hai ZIP, chấm theo ID, lập bảng chung và tách hai nhóm đáp án. Chọn ví dụ theo bốn nhóm đúng/sai của hai hệ. Nếu thiếu nhóm nào, ghi số lượng bằng 0. |
+| **17–18/12** | Cả nhóm | TV2 xem lỗi thiếu đoạn và lỗi sinh dù đã đủ đoạn. TV3 lần theo câu nguồn, bộ ba và truy vấn tiếp. Trưởng nhóm tổng hợp nguyên nhân và chọn ví dụ đưa vào báo cáo. |
+| **19–24/12** | Cả nhóm | Hoàn thành sơ đồ, bảng, phân tích định lượng và định tính. Nếu còn GPU và trưởng nhóm duyệt, thử thêm một biến thể dùng câu nguồn. Giữ nguyên kết quả V1. |
+| **25–30/12** | Trưởng nhóm và cả nhóm | Hoàn thiện báo cáo tiếng Anh ACL Short Paper, tối đa 4 trang chính. Rà trích dẫn, PDF và liên kết Google Drive chứa dữ liệu, mã và notebook ngày 29/12. Giữ mốc nộp 30/12 theo lịch nhóm. |
+
+### Cách chạy ngay
+
+1. TV2 và TV3 mở **cùng notebook mới** trên Colab GPU miễn phí. Chọn `METHOD` theo bảng trên và tải đúng `validation_questions.json` khi được hỏi. Không dùng `questions.json` của đợt 1. Notebook mới kiểm tra nội dung theo SHA-256. Hai notebook cũ đều gắn với mẫu 20 câu.
+2. Chạy 3 ID đầu để kiểm tra kỹ thuật rồi tiếp tục đủ 100. Ba ID này thuộc mẫu chính thức. Không chỉnh prompt theo đầu ra validation. ZIP gồm cấu hình, dự đoán và lịch sử truy xuất. Có thể chạy riêng ô tải ZIP sau mỗi 25 câu để dự phòng. Nếu mất phiên, chọn cùng phương pháp, bật `RESTORE` và nạp ZIP đã tải trong phiên có cùng cấu hình.
+3. Theo thời gian TV3 đã ghi trên T4, 100 câu mất khoảng 14 phút nếu giữ tốc độ trung bình đợt 1, hoặc 28 phút nếu mỗi câu mất 16,52 giây như trung bình ba ca hai lượt. Đây là ước tính, chưa gồm tải mô hình. Khi hết hạn mức, dừng và tiếp tục ở phiên miễn phí sau. Giữ đủ 100 ID, không chấm riêng phần chạy xong trước.
+4. Khi đủ cả hai ZIP, đặt chúng ở thư mục gốc của repo và chạy lệnh dưới đây. Chỉ cần Python 3.10 trở lên. [Mã chấm](../benchmark/score.py) đối chiếu cấu hình, ID, dự đoán, thứ hạng và lịch sử truy xuất trước khi ghi `benchmark/qa_scores.json`. Chọn `--out` khác nếu cần giữ nhiều lần chấm.
+
+```powershell
+py -B benchmark/score.py baseline_validation.zip irag_validation.zip
+```
+
+Để tái tạo mẫu và kiểm tra BM25, chạy `py -B benchmark/prepare.py` từ thư mục gốc với `duckdb`, `numpy` và `rank-bm25==0.2.2`. [Mã chuẩn bị](../benchmark/prepare.py) kiểm tra mã băm Parquet và danh sách ID, dùng lại mã TV2 và dừng nếu kết quả mới khác tệp đã lưu. Không cần chạy bước này trước khi dùng notebook.
+
+## 3. Quy ước so sánh và phân tích
+
+- **Cấu hình chung.** [BM25Okapi](https://github.com/dorianbrown/rank_bm25) với `k1=1.5`, `b=0.75`, `epsilon=0.25`, xếp trên tiêu đề và toàn bộ câu, hòa điểm giữ thứ tự gốc. [Qwen2.5-3B-Instruct](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct) bản `aa8e72537993ba99e69dfaafa59ed015b17504d1`, FP16, greedy, cùng chỉ dẫn hệ thống cho đáp án và giới hạn 96 token mới. Baseline dùng 4 đoạn. V1 lấy 2 đoạn rồi tối đa 2 đoạn mới, trích và tích hợp với giới hạn 640 và 192 token, trả lời từ bộ ba đã giữ.
+- **Đáp án.** Chuẩn hóa NFC, chữ thường, thay dấu câu bằng khoảng trắng, gộp khoảng trắng và giữ dấu tiếng Việt. EM so toàn chuỗi. Với nhãn “đúng” hoặc “không”, F1 bằng EM. Với các nhãn khác, F1 bằng hai lần số token chung có tính số lần xuất hiện, chia tổng số token của hai chuỗi. Từ chối “không đủ thông tin” nhận 0 khi khác đáp án. Giữ nguyên quy tắc cho cả hai hệ.
+- **Bảng chính.** Báo cáo trung bình EM, F1 và chênh lệch V1 trừ baseline trên cùng 100 ID, kèm kết quả riêng cho 41 câu nhị phân và 59 câu còn lại. Các tỷ lệ trong JSON ở thang 0–1. Nhân 100 khi trình bày theo phần trăm. Báo cáo thêm tỷ lệ tiêu đề chuẩn đã lấy, tỷ lệ đủ cả hai đoạn, số đoạn trung bình, thời gian, tỷ lệ từ chối, số câu chạy lượt hai và số câu lấy thêm được tiêu đề chuẩn.
+- **Thử nghiệm bổ sung nếu được duyệt.** Giữ nguyên truy xuất và lựa chọn của V1. Chỉ khi V1 từ chối, thử trả lời lại từ các câu nguồn của bộ ba đã chọn, loại trùng theo `(title, sent_id)`. Báo cáo số câu được thử lại, số câu đổi đúng/sai và chi phí tăng thêm. Cách này chỉ xử lý ca từ chối, không sửa được câu trả lời sai nhưng dứt khoát như câu 9.
+
+**Phạm vi báo cáo.** Nhóm dùng [VIMQA](https://huggingface.co/datasets/nguyenlab/vimqa) với 10 đoạn riêng mỗi câu và ICI giản lược. [CIRAG gốc, §3.3–3.5, Hình 2 và §4.1](2026.acl-long.1203.pdf) còn xếp hạng bộ ba, huấn luyện bộ tích hợp bằng trajectory distillation, mở rộng ngữ cảnh qua ACMG và đánh giá trên kho đoạn gộp. Do khác dữ liệu và thiết lập, chỉ so sánh trực tiếp các hệ của nhóm. Bám [phạm vi LM06](LM06_SCOPE.md) và [yêu cầu của giảng viên, mục I.3–I.7 và II](Project_requirement.md).

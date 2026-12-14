@@ -1,0 +1,1322 @@
+{
+  "id_sha256": "670548735c1594eee264acad64c5c2a438dcb969a03ef717abe35d6fcafb6bc8",
+  "n": 100,
+  "top2": {
+    "found": 142,
+    "total": 200,
+    "title_recall": 0.71,
+    "both": 46,
+    "one": 50,
+    "neither": 4
+  },
+  "top4": {
+    "found": 170,
+    "total": 200,
+    "title_recall": 0.85,
+    "both": 72,
+    "one": 26,
+    "neither": 2
+  },
+  "cases": [
+    {
+      "id": "c6f56022-eb32-4da9-b816-eaddf6d5ef97",
+      "top4": [
+        "Kevin De Bruyne",
+        "Manchester City F.C.",
+        "VfB Stuttgart",
+        "Doncaster Rovers F.C."
+      ],
+      "evidence_ranks": {
+        "Kevin De Bruyne": 1,
+        "Manchester City F.C.": 2
+      }
+    },
+    {
+      "id": "ce62005d-1584-413a-84cb-85e58ab4f5d7",
+      "top4": [
+        "Transformers: Bại binh phục hận",
+        "Glen Johnson",
+        "Doraemon ( hoạt hình )",
+        "Giải Nobel Văn học"
+      ],
+      "evidence_ranks": {
+        "Michael Bay": 6,
+        "Transformers: Bại binh phục hận": 1
+      }
+    },
+    {
+      "id": "53c8efc3-4ac2-4688-8785-f060955a6e01",
+      "top4": [
+        "Ian Wright",
+        "Derby County F.C.",
+        "UEFA Cup Winners' Cup",
+        "UEFA"
+      ],
+      "evidence_ranks": {
+        "Ian Wright": 1,
+        "UEFA Cup Winners' Cup": 3
+      }
+    },
+    {
+      "id": "6adca9e0-7509-48c1-82f9-9f8014eea951",
+      "top4": [
+        "UEFA Champions League",
+        "Vương quốc Liên hiệp Anh và Bắc Ireland",
+        "Newcastle United F.C.",
+        "Anh"
+      ],
+      "evidence_ranks": {
+        "Newcastle United F.C.": 3,
+        "Anh": 4
+      }
+    },
+    {
+      "id": "74fe23fd-05a4-419b-8944-c7e2c67cfe16",
+      "top4": [
+        "Boyz II Men",
+        "Elvis Presley",
+        "Joss Stone",
+        "Linkin Park"
+      ],
+      "evidence_ranks": {
+        "Boyz II Men": 1,
+        "Elvis Presley": 2
+      }
+    },
+    {
+      "id": "86f834d8-0eaf-46ef-b72d-0fb01770e43e",
+      "top4": [
+        "John Lennon",
+        "The Beatles",
+        "Paul McCartney",
+        "Tomorrow Never Knows"
+      ],
+      "evidence_ranks": {
+        "The Beatles": 2,
+        "John Lennon": 1
+      }
+    },
+    {
+      "id": "abbd8495-e7d2-471f-8d09-2ef35eaad55d",
+      "top4": [
+        "U.D. Leiria",
+        "Tên gọi Triều Tiên",
+        "Quốc hội Hàn Quốc",
+        "Karlsruher SC"
+      ],
+      "evidence_ranks": {
+        "U.D. Leiria": 1,
+        "Bồ Đào Nha": 9
+      }
+    },
+    {
+      "id": "294c907d-daf0-4f73-a0d1-fb0c8c9ddd2e",
+      "top4": [
+        "Sony/ATV Music Publishing",
+        "Michael Jackson",
+        "Giang Văn Minh",
+        "Danh hiệu UNESCO ở Việt Nam"
+      ],
+      "evidence_ranks": {
+        "Sony/ATV Music Publishing": 1,
+        "Michael Jackson": 2
+      }
+    },
+    {
+      "id": "36cf77a0-96f2-4b8a-b4b7-d7ab257f6bca",
+      "top4": [
+        "Alice Munro",
+        "Giải Nobel Văn học",
+        "Giải Oscar cho nam diễn viên chính xuất sắc nhất",
+        "Giải Grammy cho Album rock xuất sắc nhất"
+      ],
+      "evidence_ranks": {
+        "Alice Munro": 1,
+        "Giải Nobel Văn học": 2
+      }
+    },
+    {
+      "id": "d91d9e0d-90e7-4659-afa9-ffcee568e3d2",
+      "top4": [
+        "The Wall Street Journal",
+        "Châu Âu",
+        "The Washington Post",
+        "Phân cấp hành chính Nga"
+      ],
+      "evidence_ranks": {
+        "The Wall Street Journal": 1,
+        "Châu Âu": 2
+      }
+    },
+    {
+      "id": "5e478819-64b3-49fa-bd69-69ed7f257bc8",
+      "top4": [
+        "Queens Park Rangers F.C.",
+        "UEFA Champions League",
+        "Derby County F.C.",
+        "Anh"
+      ],
+      "evidence_ranks": {
+        "Queens Park Rangers F.C.": 1,
+        "Anh": 4
+      }
+    },
+    {
+      "id": "ac96e48b-313d-45e1-9381-e4e16fb822a2",
+      "top4": [
+        "John Kendrew",
+        "Dorothy Hodgkin",
+        "Giải Nobel hóa học",
+        "Giải Nobel"
+      ],
+      "evidence_ranks": {
+        "John Kendrew": 1,
+        "Giải Nobel hóa học": 3
+      }
+    },
+    {
+      "id": "26c53548-2b5c-4234-b729-7e46e6849682",
+      "top4": [
+        "Achelousaurus",
+        "Bắc Mỹ",
+        "Lục địa Á-Âu",
+        "Canada"
+      ],
+      "evidence_ranks": {
+        "Achelousaurus": 1,
+        "Bắc Mỹ": 2
+      }
+    },
+    {
+      "id": "99f2d22d-1030-4b78-9d09-feb18f4e133f",
+      "top4": [
+        "Tom Hanks",
+        "Forrest Gump",
+        "Daniel Kaluuya",
+        "Martin Landau"
+      ],
+      "evidence_ranks": {
+        "Tom Hanks": 1,
+        "Forrest Gump": 2
+      }
+    },
+    {
+      "id": "ecd3b04e-9eb3-4fb6-bbce-5f54b24fff47",
+      "top4": [
+        "Chester A. Arthur",
+        "PH",
+        "Gilberto Silva",
+        "Thảo My"
+      ],
+      "evidence_ranks": {
+        "Gilberto Silva": 3,
+        "Chester A. Arthur": 1
+      }
+    },
+    {
+      "id": "5b9d550d-551a-401b-9272-a8510c900ce3",
+      "top4": [
+        "Patrice Evra",
+        "Southampton F.C.",
+        "David Luiz",
+        "Ruud Krol"
+      ],
+      "evidence_ranks": {
+        "Patrice Evra": 1,
+        "Manchester United F.C.": 6
+      }
+    },
+    {
+      "id": "29ef6d72-46ed-403b-97b5-850ce5a4dd70",
+      "top4": [
+        "Giải Eli Lilly về Hóa Sinh",
+        "Roger D. Kornberg",
+        "Giải Nobel Kinh tế",
+        "Giải Ivor Novello"
+      ],
+      "evidence_ranks": {
+        "Roger D. Kornberg": 2,
+        "Giải Eli Lilly về Hóa Sinh": 1
+      }
+    },
+    {
+      "id": "86bc8fe5-4b77-4592-bb1b-2ec8dfd77782",
+      "top4": [
+        "New Jersey",
+        "Đông Nam Á",
+        "Đại Tây Dương",
+        "Guyana"
+      ],
+      "evidence_ranks": {
+        "New Jersey": 1,
+        "Đại Tây Dương": 3
+      }
+    },
+    {
+      "id": "4a3e850d-42c5-400f-ab4e-b71d53026dae",
+      "top4": [
+        "Zbigniew Boniek",
+        "Chùa Hương",
+        "Tim McGraw",
+        "Ba Lan"
+      ],
+      "evidence_ranks": {
+        "Zbigniew Boniek": 1,
+        "Ba Lan": 4
+      }
+    },
+    {
+      "id": "ba786002-793e-43ae-9097-9063cdede406",
+      "top4": [
+        "Pete Wentz",
+        "Fall Out Boy",
+        "Warner Records",
+        "I'll Be Missing You"
+      ],
+      "evidence_ranks": {
+        "Fall Out Boy": 2,
+        "Pete Wentz": 1
+      }
+    },
+    {
+      "id": "2138d84f-0042-4b7f-a684-af8adc2d24ed",
+      "top4": [
+        "Jive Records",
+        "I Want It That Way",
+        "Max Martin",
+        "Nelly Furtado"
+      ],
+      "evidence_ranks": {
+        "I Want It That Way": 2,
+        "Jive Records": 1
+      }
+    },
+    {
+      "id": "6d1018e9-a2a5-4326-9ae4-b7a69f5c87cf",
+      "top4": [
+        "Aston Villa F.C.",
+        "Villa Park",
+        "Peter Withe",
+        "Darlington F.C."
+      ],
+      "evidence_ranks": {
+        "Villa Park": 2,
+        "Aston Villa F.C.": 1
+      }
+    },
+    {
+      "id": "9c2a1229-18fd-4270-abd5-bf0a0decff2b",
+      "top4": [
+        "Làng Vũ Đại ngày ấy",
+        "Maggie Gyllenhaal",
+        "Donnie Darko",
+        "Grace Kelly"
+      ],
+      "evidence_ranks": {
+        "Maggie Gyllenhaal": 2,
+        "Donnie Darko": 3
+      }
+    },
+    {
+      "id": "5d56fd42-29e0-47d0-82ef-f35acf7b3a1b",
+      "top4": [
+        "Beauty Behind the Madness",
+        "Let It Be",
+        "Abbey Road",
+        "The Weeknd"
+      ],
+      "evidence_ranks": {
+        "The Weeknd": 4,
+        "Beauty Behind the Madness": 1
+      }
+    },
+    {
+      "id": "c85b0355-8413-4d75-b7f9-e72ce42c39b7",
+      "top4": [
+        "Tiệp Khắc",
+        "Josef Masopust",
+        "Kde domov můj ?",
+        "Tây Đức"
+      ],
+      "evidence_ranks": {
+        "Josef Masopust": 2,
+        "Tiệp Khắc": 1
+      }
+    },
+    {
+      "id": "11bf0321-8af3-4fc8-8c7d-655428644a75",
+      "top4": [
+        "Michelle Akers",
+        "Philippin",
+        "Đội tuyển bóng đá nữ quốc gia Hoa Kỳ",
+        "John Stones"
+      ],
+      "evidence_ranks": {
+        "Michelle Akers": 1,
+        "Đội tuyển bóng đá nữ quốc gia Hoa Kỳ": 3
+      }
+    },
+    {
+      "id": "50c50ef7-8cbb-4d4d-a8e1-f6c8c2187b88",
+      "top4": [
+        "Manabe Syukuro",
+        "Klaus Hasselmann",
+        "Mohamed ElBaradei",
+        "Duncan Haldane"
+      ],
+      "evidence_ranks": {
+        "Manabe Syukuro": 1,
+        "Klaus Hasselmann": 2
+      }
+    },
+    {
+      "id": "41c04523-aa8c-4d55-9ea5-581353d1d10d",
+      "top4": [
+        "Akasaki Isamu",
+        "Harvey J. Alter",
+        "Amano Hiroshi",
+        "Nakamura Shuji"
+      ],
+      "evidence_ranks": {
+        "Amano Hiroshi": 3,
+        "Akasaki Isamu": 1
+      }
+    },
+    {
+      "id": "0a4e910e-1f39-4c25-92b7-667671e35552",
+      "top4": [
+        "Michel Platini",
+        "Pháp",
+        "Châu bản triều Nguyễn",
+        "Vịnh Hạ Long"
+      ],
+      "evidence_ranks": {
+        "Michel Platini": 1,
+        "Pháp": 2
+      }
+    },
+    {
+      "id": "ac32241a-4f6f-41d7-abc1-d942717f3069",
+      "top4": [
+        "Newcastle United F.C.",
+        "Alan Shearer",
+        "Arsenal F.C.",
+        "Salvatore Schillaci"
+      ],
+      "evidence_ranks": {
+        "Alan Shearer": 2,
+        "Newcastle United F.C.": 1
+      }
+    },
+    {
+      "id": "203e84ec-8315-4d08-8e02-5b134e5a1fc0",
+      "top4": [
+        "S.L. Benfica",
+        "Wolverhampton Wanderers F.C.",
+        "Aston Villa F.C.",
+        "Johan Cruyff"
+      ],
+      "evidence_ranks": {
+        "S.L. Benfica": 1,
+        "Giải bóng đá Ngoại hạng Bồ Đào Nha": 8
+      }
+    },
+    {
+      "id": "35a12f6d-9721-4676-bbc0-b6f447d4cf3f",
+      "top4": [
+        "Boruto – Naruto hậu sinh khả úy",
+        "Togashi Yoshihiro",
+        "Entertainment Weekly",
+        "Danh sách tập truyện Fairy Tail"
+      ],
+      "evidence_ranks": {
+        "Uzumaki Naruto": 9,
+        "Boruto – Naruto hậu sinh khả úy": 1
+      }
+    },
+    {
+      "id": "37c53df0-9f93-4271-bd8e-ffc25b055269",
+      "top4": [
+        "Harold Kroto",
+        "Richard Smalley",
+        "Linus Pauling",
+        "Giải Nobel hóa học"
+      ],
+      "evidence_ranks": {
+        "Harold Kroto": 1,
+        "Richard Smalley": 2
+      }
+    },
+    {
+      "id": "0d752421-1a3e-4ebc-89b4-346f6681e897",
+      "top4": [
+        "Dòng trò chơi Grand Theft Auto",
+        "Grand Theft Auto: Vice City Stories",
+        "Grand Theft Auto V",
+        "Grand Theft Auto Online"
+      ],
+      "evidence_ranks": {
+        "Grand Theft Auto V": 3,
+        "Dòng trò chơi Grand Theft Auto": 1
+      }
+    },
+    {
+      "id": "83e9ae3d-066d-46a2-95fb-112e4bbe5053",
+      "top4": [
+        "Try Everything",
+        "Giải Nobel Văn học",
+        "Làng Vũ Đại ngày ấy",
+        "Walt Disney Animation Studios"
+      ],
+      "evidence_ranks": {
+        "Try Everything": 1,
+        "Walt Disney Animation Studios": 4
+      }
+    },
+    {
+      "id": "180a0167-393b-4a7e-80a6-ae6584038bc7",
+      "top4": [
+        "Anders Lindegaard",
+        "Danh sách Tổng thống Hoa Kỳ",
+        "Hong Myeong-bo",
+        "Thảo My"
+      ],
+      "evidence_ranks": {
+        "Anders Lindegaard": 1,
+        "Hong Myeong-bo": 3
+      }
+    },
+    {
+      "id": "b8d3fd66-7637-494d-9427-395c16011dc2",
+      "top4": [
+        "Joss Stone",
+        "Giải Brit",
+        "Rolling Stone",
+        "Giải thưởng Điện ảnh Viện Hàn lâm Anh Quốc"
+      ],
+      "evidence_ranks": {
+        "Joss Stone": 1,
+        "Giải Brit": 2
+      }
+    },
+    {
+      "id": "d01e8e16-513e-4172-af60-25ab7a7687c5",
+      "top4": [
+        "Henry A. Wallace",
+        "Danh sách Tổng thống Hoa Kỳ",
+        "Brian Eno",
+        "Henry Lau"
+      ],
+      "evidence_ranks": {
+        "Henry A. Wallace": 1,
+        "Brian Eno": 3
+      }
+    },
+    {
+      "id": "5bca3e7f-b8a1-4215-9b1e-a0bb436adba9",
+      "top4": [
+        "Leymah Gbowee",
+        "Ellen Johnson Sirleaf",
+        "Linus Pauling",
+        "Norman Borlaug"
+      ],
+      "evidence_ranks": {
+        "Leymah Gbowee": 1,
+        "Ellen Johnson Sirleaf": 2
+      }
+    },
+    {
+      "id": "fa9398b1-a835-46ea-b089-d8a1013fa833",
+      "top4": [
+        "James D. Watson",
+        "Danh sách Tổng thống Hoa Kỳ",
+        "Đại học Chicago",
+        "James Heckman"
+      ],
+      "evidence_ranks": {
+        "James D. Watson": 1,
+        "Đại học Chicago": 3
+      }
+    },
+    {
+      "id": "1f0a42e4-e2cc-49b4-9ff1-d6031cefa53d",
+      "top4": [
+        "Carl Sagan",
+        "Kip Thorne",
+        "Mặt Trời",
+        "Mohamed ElBaradei"
+      ],
+      "evidence_ranks": {
+        "Kip Thorne": 2,
+        "Carl Sagan": 1
+      }
+    },
+    {
+      "id": "881c6485-bbaf-4331-ba0f-42e7f2e93d92",
+      "top4": [
+        "Kate Winslet",
+        "Giải Oscar",
+        "Viện Hàn lâm Khoa học và Nghệ thuật Điện ảnh",
+        "Giải Oscar cho nam diễn viên chính xuất sắc nhất"
+      ],
+      "evidence_ranks": {
+        "Kate Winslet": 1,
+        "Giải Oscar cho nữ diễn viên chính xuất sắc nhất": 6
+      }
+    },
+    {
+      "id": "9341e3d7-b26d-4ba1-9aa0-aaa31fcf9bd2",
+      "top4": [
+        "Ron Weasley",
+        "Harry Potter và Hòn đá Phù thủy",
+        "Ginny Weasley",
+        "Severus Snape"
+      ],
+      "evidence_ranks": {
+        "Ron Weasley": 1,
+        "Harry Potter và Hòn đá Phù thủy": 2
+      }
+    },
+    {
+      "id": "f13e38c8-0aa6-4c63-94aa-8f662dabab62",
+      "top4": [
+        "Jonny Evans",
+        "Mike Phelan",
+        "Duncan Edwards",
+        "Ryan Giggs"
+      ],
+      "evidence_ranks": {
+        "Jonny Evans": 1,
+        "Louis van Gaal": 10
+      }
+    },
+    {
+      "id": "93ff2798-7177-4618-ad92-af1c87d71270",
+      "top4": [
+        "Adolf Windaus",
+        "Đại học Humboldt Berlin",
+        "Jean-Pierre Sauvage",
+        "Linus Pauling"
+      ],
+      "evidence_ranks": {
+        "Adolf Windaus": 1,
+        "Đại học Humboldt Berlin": 2
+      }
+    },
+    {
+      "id": "670dcb9f-3e7e-4262-9158-0792a4fa4a5e",
+      "top4": [
+        "Henri Victor Regnault",
+        "Frank Wilczek",
+        "Desmond Tutu",
+        "Robert H. Grubbs"
+      ],
+      "evidence_ranks": {
+        "Henri Victor Regnault": 1,
+        "William Thomson": 9
+      }
+    },
+    {
+      "id": "3041f76b-5f39-4d73-9f1a-2cf5783b4cf7",
+      "top4": [
+        "The Sound of Music",
+        "Christopher Plummer",
+        "Lillian Gish",
+        "Forrest Gump"
+      ],
+      "evidence_ranks": {
+        "Christopher Plummer": 2,
+        "The Sound of Music": 1
+      }
+    },
+    {
+      "id": "21addd98-b330-4869-baf0-c087c2b2fa69",
+      "top4": [
+        "Ryan Giggs",
+        "Johan Neeskens",
+        "Gerald Ford",
+        "Kate Winslet"
+      ],
+      "evidence_ranks": {
+        "Ryan Giggs": 1,
+        "Bobby Charlton": 7
+      }
+    },
+    {
+      "id": "e96c3f3e-8cde-4875-aa1c-cbcb3069f4b7",
+      "top4": [
+        "Eleanor Roosevelt",
+        "Abigail Adams",
+        "Franklin D. Roosevelt",
+        "Theodore Roosevelt"
+      ],
+      "evidence_ranks": {
+        "Eleanor Roosevelt": 1,
+        "Harry S. Truman": 9
+      }
+    },
+    {
+      "id": "045d0b4f-7128-425c-b1b7-0a706945e677",
+      "top4": [
+        "Slow Down Baby",
+        "Burnin' Up",
+        "Drag Me Down",
+        "Christina Aguilera"
+      ],
+      "evidence_ranks": {
+        "Slow Down Baby": 1,
+        "Christina Aguilera": 4
+      }
+    },
+    {
+      "id": "90fc76da-463b-47b9-bc42-3c713bf82d57",
+      "top4": [
+        "Hồng lâu mộng",
+        "Eric Clapton",
+        "Keith Richards",
+        "Duane Allman"
+      ],
+      "evidence_ranks": {
+        "Duane Allman": 4,
+        "Rolling Stone": 10
+      }
+    },
+    {
+      "id": "09375a80-6bbd-4c35-abc5-edc204eb34dd",
+      "top4": [
+        "Ashley Young",
+        "Sunderland A.F.C.",
+        "Aston Villa F.C.",
+        "Wolverhampton Wanderers F.C."
+      ],
+      "evidence_ranks": {
+        "Ashley Young": 1,
+        "Aston Villa F.C.": 3
+      }
+    },
+    {
+      "id": "dadf94be-2d66-4a95-bf17-35e08360bdd7",
+      "top4": [
+        "Hey Jude",
+        "Pennyroyal Tea",
+        "The Beatles",
+        "I, I"
+      ],
+      "evidence_ranks": {
+        "Hey Jude": 1,
+        "The Beatles": 3
+      }
+    },
+    {
+      "id": "2685ef62-adcb-491a-b760-b8bb99fef26e",
+      "top4": [
+        "Michael Douglas",
+        "Kirk Douglas",
+        "Kate Winslet",
+        "Thành phố"
+      ],
+      "evidence_ranks": {
+        "Kirk Douglas": 2,
+        "Michael Douglas": 1
+      }
+    },
+    {
+      "id": "ac7a9d7d-7ed3-45cc-a2c9-8ba94e57ab3d",
+      "top4": [
+        "Carole Lombard",
+        "Fort Wayne, Indiana",
+        "Portsmouth",
+        "St. Louis"
+      ],
+      "evidence_ranks": {
+        "Carole Lombard": 1,
+        "Fort Wayne, Indiana": 2
+      }
+    },
+    {
+      "id": "6b67c568-64a7-4c9c-a5fc-82c49997bf87",
+      "top4": [
+        "Jean-Pierre Sauvage",
+        "Fraser Stoddart",
+        "Ben Feringa",
+        "Linus Pauling"
+      ],
+      "evidence_ranks": {
+        "Jean-Pierre Sauvage": 1,
+        "Fraser Stoddart": 2
+      }
+    },
+    {
+      "id": "770894ee-7df3-439b-94e5-f4ad01cef833",
+      "top4": [
+        "Led Zeppelin II",
+        "Led Zeppelin",
+        "John Bonham",
+        "Green Day"
+      ],
+      "evidence_ranks": {
+        "Led Zeppelin II": 1,
+        "Led Zeppelin": 2
+      }
+    },
+    {
+      "id": "d1689caa-5275-46e6-b63c-d5244785416c",
+      "top4": [
+        "Jim Peebles",
+        "Đại học Quốc gia Seoul",
+        "Đại học Texas tại Austin",
+        "Đại học Stanford"
+      ],
+      "evidence_ranks": {
+        "Jim Peebles": 1,
+        "Đại học Princeton": 10
+      }
+    },
+    {
+      "id": "c61ea5f5-f286-4c4c-a5a4-0c534c8a7b9e",
+      "top4": [
+        "Elbridge Gerry",
+        "James Madison",
+        "Ellen Johnson Sirleaf",
+        "Millard Fillmore"
+      ],
+      "evidence_ranks": {
+        "Elbridge Gerry": 1,
+        "James Madison": 2
+      }
+    },
+    {
+      "id": "d7fc959c-b2a5-4638-9a57-7669a9201230",
+      "top4": [
+        "Nakata Hidetoshi",
+        "Antonio Salieri",
+        "Danh sách Tổng thống Hoa Kỳ",
+        "Nhiệt kế"
+      ],
+      "evidence_ranks": {
+        "Nakata Hidetoshi": 1,
+        "Antonio Salieri": 2
+      }
+    },
+    {
+      "id": "655f16b3-a2c1-4643-8dd7-8e4e29b6ae1c",
+      "top4": [
+        "Battle Fever J",
+        "TV Asahi",
+        "Denshi Sentai Denziman",
+        "Disney Channel"
+      ],
+      "evidence_ranks": {
+        "Battle Fever J": 1,
+        "TV Asahi": 2
+      }
+    },
+    {
+      "id": "1a668d81-0622-4ff4-af93-40a891d0689b",
+      "top4": [
+        "Linkin Park",
+        "The Black Eyed Peas",
+        "Joss Stone",
+        "The Pussycat Dolls"
+      ],
+      "evidence_ranks": {
+        "Seven Nation Army": 6,
+        "The White Stripes": 5
+      }
+    },
+    {
+      "id": "bc0aa0e8-26e8-4436-a172-dd9c9b2d221b",
+      "top4": [
+        "James M. Buchanan",
+        "James Heckman",
+        "Đại học Texas tại Austin",
+        "David MacMillan"
+      ],
+      "evidence_ranks": {
+        "James M. Buchanan": 1,
+        "Đại học George Mason": 7
+      }
+    },
+    {
+      "id": "368dc592-1641-48fb-b5f2-d6303aac08ee",
+      "top4": [
+        "Henry Kissinger",
+        "Đức Quốc Xã",
+        "Ma Cao",
+        "Nhà Thanh"
+      ],
+      "evidence_ranks": {
+        "Henry Kissinger": 1,
+        "Đức Quốc Xã": 2
+      }
+    },
+    {
+      "id": "f4c4755f-095e-4fdf-b9dc-1034cd772ad0",
+      "top4": [
+        "Giải vô địch bóng đá thế giới các câu lạc bộ",
+        "Michael Owen",
+        "Kenny Dalglish",
+        "Manchester City F.C."
+      ],
+      "evidence_ranks": {
+        "Liverpool F.C.": 5,
+        "Giải vô địch bóng đá thế giới các câu lạc bộ": 1
+      }
+    },
+    {
+      "id": "967f925d-d7da-4a3e-8dfa-e3fb1ac666d7",
+      "top4": [
+        "New Delhi",
+        "George V",
+        "Lý Hoằng",
+        "Albert Camus"
+      ],
+      "evidence_ranks": {
+        "New Delhi": 1,
+        "George V": 2
+      }
+    },
+    {
+      "id": "661fbaa7-c97d-41bf-9488-1e48f12e720a",
+      "top4": [
+        "Marcus Junius Brutus",
+        "Bangladesh",
+        "Viện nguyên lão La Mã",
+        "Liên Hợp Quốc"
+      ],
+      "evidence_ranks": {
+        "Marcus Junius Brutus": 1,
+        "Viện nguyên lão La Mã": 3
+      }
+    },
+    {
+      "id": "484a2440-9f5e-4c2c-b100-b48e1f6c5a39",
+      "top4": [
+        "Paris Saint-Germain F.C.",
+        "Lionel Messi",
+        "Anders Lindegaard",
+        "Queens Park Rangers F.C."
+      ],
+      "evidence_ranks": {
+        "Lionel Messi": 2,
+        "Paris Saint-Germain F.C.": 1
+      }
+    },
+    {
+      "id": "c0d820c6-143d-4f81-9db5-29be4108fef4",
+      "top4": [
+        "Letters from Iwo Jima",
+        "Clint Eastwood",
+        "Sandra Bullock",
+        "William Hurt"
+      ],
+      "evidence_ranks": {
+        "Clint Eastwood": 2,
+        "Letters from Iwo Jima": 1
+      }
+    },
+    {
+      "id": "4f819661-7288-4b9c-8fdd-3b8b5d1556f2",
+      "top4": [
+        "Gianluigi Buffon",
+        "Michelle Akers",
+        "Cô gái lắm chiêu",
+        "Nhiệt kế"
+      ],
+      "evidence_ranks": {
+        "Michelle Akers": 2,
+        "Gianluigi Buffon": 1
+      }
+    },
+    {
+      "id": "eb2bd6e3-6877-4aba-b8a1-8d62325dbc4e",
+      "top4": [
+        "Justified/Stripped Tour",
+        "Stripped World Tour",
+        "The Red Tour",
+        "Christina Aguilera: In Concert"
+      ],
+      "evidence_ranks": {
+        "Stripped World Tour": 2,
+        "Justified/Stripped Tour": 1
+      }
+    },
+    {
+      "id": "3cb05e17-f8a1-45b9-b497-cff93128792e",
+      "top4": [
+        "Giải vô địch bóng đá thế giới các câu lạc bộ",
+        "FC Bayern München",
+        "Liverpool F.C.",
+        "UEFA Cup Winners' Cup"
+      ],
+      "evidence_ranks": {
+        "Liverpool F.C.": 3,
+        "Giải vô địch bóng đá thế giới các câu lạc bộ": 1
+      }
+    },
+    {
+      "id": "258015e4-0e08-401d-911a-8a7f8a49854d",
+      "top4": [
+        "Liverpool F.C.",
+        "Kenny Dalglish",
+        "Queens Park Rangers F.C.",
+        "Southampton F.C."
+      ],
+      "evidence_ranks": {
+        "Kenny Dalglish": 2,
+        "Liverpool F.C.": 1
+      }
+    },
+    {
+      "id": "be8868d4-a513-45e2-8d12-368e62d333b2",
+      "top4": [
+        "Bernd Schuster",
+        "Real Madrid C.F.",
+        "Giải vô địch bóng đá thế giới các câu lạc bộ",
+        "Derby County F.C."
+      ],
+      "evidence_ranks": {
+        "Bernd Schuster": 1,
+        "Real Madrid C.F.": 2
+      }
+    },
+    {
+      "id": "755139c8-d3df-417b-8249-3ebb32d401ef",
+      "top4": [
+        "William Howard Taft",
+        "Woodrow Wilson",
+        "Lyndon B. Johnson",
+        "William Henry Harrison"
+      ],
+      "evidence_ranks": {
+        "William Howard Taft": 1,
+        "Theodore Roosevelt": 10
+      }
+    },
+    {
+      "id": "4f908b5e-ad66-4628-8a3b-11900176e666",
+      "top4": [
+        "PH",
+        "David Seaman",
+        "Danh sách Tổng thống Hoa Kỳ",
+        "Thảo My"
+      ],
+      "evidence_ranks": {
+        "David Seaman": 2,
+        "Lyndon B. Johnson": 7
+      }
+    },
+    {
+      "id": "8f65b799-885f-4ac1-87ab-0e97b1473bce",
+      "top4": [
+        "Michel Platini",
+        "Đô thị Việt Nam",
+        "UEFA",
+        "Issa Hayatou"
+      ],
+      "evidence_ranks": {
+        "Michel Platini": 1,
+        "UEFA": 3
+      }
+    },
+    {
+      "id": "eb1d8321-ce62-4a81-9ac7-2b6be905b69f",
+      "top4": [
+        "Zbigniew Boniek",
+        "Divock Origi",
+        "PH",
+        "Hải cẩu"
+      ],
+      "evidence_ranks": {
+        "Zbigniew Boniek": 1,
+        "Divock Origi": 2
+      }
+    },
+    {
+      "id": "88f24577-8615-4d1c-8732-08e2480bf307",
+      "top4": [
+        "Martin Karplus",
+        "Trường Bách khoa Paris",
+        "Đại học Harvard",
+        "Đại học Quốc gia Seoul"
+      ],
+      "evidence_ranks": {
+        "Martin Karplus": 1,
+        "Đại học Harvard": 3
+      }
+    },
+    {
+      "id": "d5fe85ab-f490-4394-84af-2b8469a73413",
+      "top4": [
+        "Nicolas Sarkozy",
+        "Andrew Johnson",
+        "Millard Fillmore",
+        "Chính quyền liên bang Hoa Kỳ"
+      ],
+      "evidence_ranks": {
+        "Nicolas Sarkozy": 1,
+        "Jacques Chirac": 5
+      }
+    },
+    {
+      "id": "1efef0da-0eb0-4a74-8982-e1467382e6e0",
+      "top4": [
+        "Gloria Estefan",
+        "Giải Grammy",
+        "Giải Ivor Novello",
+        "Giải Nobel"
+      ],
+      "evidence_ranks": {
+        "Gloria Estefan": 1,
+        "Giải Grammy": 2
+      }
+    },
+    {
+      "id": "c53ef8fc-e319-4a90-8667-95f6ebbb27e9",
+      "top4": [
+        "Chuck Berry",
+        "St. Louis",
+        "Johnny B. Goode",
+        "Mumbai"
+      ],
+      "evidence_ranks": {
+        "Chuck Berry": 1,
+        "St. Louis": 2
+      }
+    },
+    {
+      "id": "6031666d-80c4-496e-9df2-78a718e64658",
+      "top4": [
+        "Chicago",
+        "The Chicks",
+        "Philadelphia",
+        "Orlando, Florida"
+      ],
+      "evidence_ranks": {
+        "The Chicks": 2,
+        "Dallas": 5
+      }
+    },
+    {
+      "id": "fbf100eb-25f0-401b-a141-3fc4ce542fdd",
+      "top4": [
+        "Death Magnetic",
+        "Rick Rubin",
+        "Dr. Dre",
+        "Chủ tịch nước Việt Nam Dân chủ Cộng hoà"
+      ],
+      "evidence_ranks": {
+        "Death Magnetic": 1,
+        "Rick Rubin": 2
+      }
+    },
+    {
+      "id": "e74d653a-a289-4533-b9c0-8511e2f3d20a",
+      "top4": [
+        "Harder, Better, Faster, Stronger",
+        "James Blunt",
+        "Keeps Gettin' Better",
+        "Lady Madonna"
+      ],
+      "evidence_ranks": {
+        "Harder, Better, Faster, Stronger": 1,
+        "Daft Punk": 6
+      }
+    },
+    {
+      "id": "6bf46dd7-5781-4934-a483-f38a6776530a",
+      "top4": [
+        "Newark, New Jersey",
+        "Capitol Records",
+        "Republic Records",
+        "Def Jam Recordings"
+      ],
+      "evidence_ranks": {
+        "Universal Music Group": 10,
+        "Santa Monica, California": 9
+      }
+    },
+    {
+      "id": "f1fe12a9-ecfd-401f-9c87-2d4ba761c32d",
+      "top4": [
+        "Peter Higgs",
+        "Đại học Texas tại Austin",
+        "Đại học Quốc gia Seoul",
+        "Maryam Mirzakhani"
+      ],
+      "evidence_ranks": {
+        "Peter Higgs": 1,
+        "Đại học Edinburgh": 8
+      }
+    },
+    {
+      "id": "d6d60abf-10b1-418f-bcec-7a2f84251b1f",
+      "top4": [
+        "Thuyết Truman",
+        "Harry S. Truman",
+        "Chủ tịch nước Cộng hoà xã hội chủ nghĩa Việt Nam",
+        "Lịch sử Liên Xô ( 1985-1991 )"
+      ],
+      "evidence_ranks": {
+        "Harry S. Truman": 2,
+        "Thuyết Truman": 1
+      }
+    },
+    {
+      "id": "fa396c3b-9310-4dbd-951e-f48bde285659",
+      "top4": [
+        "Guido Imbens",
+        "Joshua Angrist",
+        "George Akerlof",
+        "Alvin E. Roth"
+      ],
+      "evidence_ranks": {
+        "Guido Imbens": 1,
+        "Joshua Angrist": 2
+      }
+    },
+    {
+      "id": "7ca29a00-1e13-4f7a-bc0c-d6df1a06e509",
+      "top4": [
+        "Francesco Totti",
+        "John Stones",
+        "Đội tuyển bóng đá quốc gia Đức",
+        "Đội tuyển bóng đá quốc gia Scotland"
+      ],
+      "evidence_ranks": {
+        "Francesco Totti": 1,
+        "A.S. Roma": 10
+      }
+    },
+    {
+      "id": "5bbde15c-8698-4762-b9d7-224cee9a2129",
+      "top4": [
+        "Hugues le Grand",
+        "Hugues Capet",
+        "Như Quỳnh ( ca sĩ )",
+        "Harald Blåtand"
+      ],
+      "evidence_ranks": {
+        "Hugues Capet": 2,
+        "Hugues le Grand": 1
+      }
+    },
+    {
+      "id": "c3f27eff-631f-42ca-ab51-74622d865066",
+      "top4": [
+        "Suomen virallinen lista",
+        "Montenegro",
+        "Châu Á",
+        "Ukraina"
+      ],
+      "evidence_ranks": {
+        "Suomen virallinen lista": 1,
+        "Phần Lan": 5
+      }
+    },
+    {
+      "id": "4b982bea-9b7c-4447-9cfe-766bb658de9c",
+      "top4": [
+        "The Born This Way Ball Tour",
+        "Born This Way",
+        "Born This Way: The Remix",
+        "The Red Tour"
+      ],
+      "evidence_ranks": {
+        "The Born This Way Ball Tour": 1,
+        "Born This Way": 2
+      }
+    },
+    {
+      "id": "662b934b-a5ef-46d1-aa1d-ec64343e4988",
+      "top4": [
+        "Bugsy Siegel",
+        "PH",
+        "Nhiệt kế",
+        "Daniel Kaluuya"
+      ],
+      "evidence_ranks": {
+        "Daniel Kaluuya": 4,
+        "Bugsy Siegel": 1
+      }
+    },
+    {
+      "id": "54e213e5-4bae-4888-aeac-1016d497ab5e",
+      "top4": [
+        "James Blunt",
+        "In My Life",
+        "Adele",
+        "She Loves You"
+      ],
+      "evidence_ranks": {
+        "James Blunt": 1,
+        "Candle in the Wind 1997": 9
+      }
+    },
+    {
+      "id": "cd58809e-c07c-4561-afc0-938592f4214c",
+      "top4": [
+        "Philip Warren Anderson",
+        "Nevill Francis Mott",
+        "John Hasbrouck Van Vleck",
+        "John Schrieffer"
+      ],
+      "evidence_ranks": {
+        "John Hasbrouck Van Vleck": 3,
+        "Philip Warren Anderson": 1
+      }
+    },
+    {
+      "id": "0788713c-c92a-405c-a0f1-ba83ea87494a",
+      "top4": [
+        "The Killers",
+        "Damon Albarn",
+        "Nyanza ( tỉnh Kenya )",
+        "Danh sách Tổng thống Hoa Kỳ"
+      ],
+      "evidence_ranks": {
+        "The Killers": 1,
+        "Nevada": 6
+      }
+    },
+    {
+      "id": "6338e0e6-c5b3-4120-8b00-20e8f076206f",
+      "top4": [
+        "Joan Birman",
+        "Đại học Quốc gia Seoul",
+        "Đại học Edinburgh",
+        "Alexander R. Todd"
+      ],
+      "evidence_ranks": {
+        "Joan Birman": 1,
+        "Đại học Columbia": 7
+      }
+    },
+    {
+      "id": "33fb23ac-6a9c-4f60-9c15-6d7e78c184b3",
+      "top4": [
+        "Georges Pompidou",
+        "Benjamin Netanyahu",
+        "Tổng tư lệnh",
+        "Tổng thống Pháp"
+      ],
+      "evidence_ranks": {
+        "Georges Pompidou": 1,
+        "Tổng thống Pháp": 4
+      }
+    },
+    {
+      "id": "12d570a7-3d64-4a40-94e8-19d1a3e6cf55",
+      "top4": [
+        "Lý Quốc Sư",
+        "William Thomson",
+        "Amano Hiroshi",
+        "Henri Victor Regnault"
+      ],
+      "evidence_ranks": {
+        "William Thomson": 2,
+        "Đại học Glasgow": 5
+      }
+    }
+  ]
+}

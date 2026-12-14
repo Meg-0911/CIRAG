@@ -1,0 +1,266 @@
+{
+  "trace": {
+    "id": "35cc910c-0b00-45c2-b1c5-09103c549ade",
+    "question": "Bộ phim giúp Robert Zemeckis giành giải Oscar cho đạo diễn xuất sắc nhất nói về cuộc đời của một người có chỉ số IQ là 75 phải không?",
+    "steps": [
+      {
+        "query": "Bộ phim giúp Robert Zemeckis giành giải Oscar cho đạo diễn xuất sắc nhất nói về cuộc đời của một người có chỉ số IQ là 75 phải không?",
+        "titles": [
+          "Forrest Gump",
+          "Robert Zemeckis"
+        ],
+        "rejected": [
+          {
+            "title": "Forrest Gump",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "4 | Forrest Gump | thâu tóm | giải thưởng 4 giải Oscar"
+          },
+          {
+            "title": "Robert Zemeckis",
+            "attempt": 1,
+            "reason": "Cần bốn trường có nội dung",
+            "line": "2 |"
+          },
+          {
+            "title": "Robert Zemeckis",
+            "attempt": 1,
+            "reason": "Cần bốn trường có nội dung",
+            "line": "3 |"
+          },
+          {
+            "title": "Robert Zemeckis",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "4 | Robert Lee Zemeckis | đạo diễn | phim Forrest Gump"
+          },
+          {
+            "title": "Robert Zemeckis",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "5 | Robert Lee Zemeckis | đạo diễn | những bộ phim mang tính đa thể loại"
+          }
+        ],
+        "fallback": false,
+        "candidates": [
+          {
+            "title": "Forrest Gump",
+            "sent_id": 0,
+            "subject": "Forrest Gump",
+            "relation": "là về",
+            "object": "cuộc đời của Forrest Gump"
+          },
+          {
+            "title": "Forrest Gump",
+            "sent_id": 2,
+            "subject": "Forrest Gump",
+            "relation": "được chuyển thể từ",
+            "object": "tác phẩm văn học cùng tên của Winston Groom"
+          },
+          {
+            "title": "Forrest Gump",
+            "sent_id": 3,
+            "subject": "Forrest Gump",
+            "relation": "đem về",
+            "object": "doanh thu kỷ lục 677 triệu USD"
+          },
+          {
+            "title": "Robert Zemeckis",
+            "sent_id": 0,
+            "subject": "Robert Lee Zemeckis",
+            "relation": "sinh",
+            "object": "ngày 14 tháng 5 năm 1952"
+          }
+        ],
+        "selected": [
+          {
+            "title": "Forrest Gump",
+            "sent_id": 0,
+            "subject": "Forrest Gump",
+            "relation": "là về",
+            "object": "cuộc đời của Forrest Gump"
+          }
+        ],
+        "next_query": "Cuộc đời của Forrest Gump có người có chỉ số IQ là 75 không?"
+      },
+      {
+        "query": "Cuộc đời của Forrest Gump có người có chỉ số IQ là 75 không?",
+        "titles": [
+          "William Wyler",
+          "Sandra Bullock"
+        ],
+        "rejected": [
+          {
+            "title": "William Wyler",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "1 | William Wyler | là | một đạo diễn tiên phong về phim ảnh"
+          },
+          {
+            "title": "William Wyler",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "2 | William Wyler | nhận năm 1946 | giải Phim xuất sắc nhất"
+          },
+          {
+            "title": "Sandra Bullock",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "2 | Sandra Annette Bullock | góp mặt trong phim | The Heat"
+          },
+          {
+            "title": "Sandra Bullock",
+            "attempt": 1,
+            "reason": "Đối tượng không khớp câu nguồn",
+            "line": "8 | Sandra Annette Bullock | được đề cử | Giải Oscar cho nữ diễn viên chính xuất sắc nhất"
+          }
+        ],
+        "fallback": false,
+        "candidates": [
+          {
+            "title": "William Wyler",
+            "sent_id": 0,
+            "subject": "William Wyler",
+            "relation": "sinh",
+            "object": "01/07/1902"
+          },
+          {
+            "title": "William Wyler",
+            "sent_id": 2,
+            "subject": "William Wyler",
+            "relation": "nhận năm 1946",
+            "object": "giải Đạo diễn xuất sắc nhất"
+          },
+          {
+            "title": "William Wyler",
+            "sent_id": 2,
+            "subject": "William Wyler",
+            "relation": "nhận năm 1959",
+            "object": "giải Đạo diễn xuất sắc nhất"
+          },
+          {
+            "title": "William Wyler",
+            "sent_id": 3,
+            "subject": "William Wyler",
+            "relation": "giành được năm 1936",
+            "object": "đề cử Oscar"
+          },
+          {
+            "title": "Sandra Bullock",
+            "sent_id": 0,
+            "subject": "Sandra Annette Bullock",
+            "relation": "sinh",
+            "object": "ngày 26 tháng 7 năm 1964"
+          },
+          {
+            "title": "Sandra Bullock",
+            "sent_id": 3,
+            "subject": "Sandra Annette Bullock",
+            "relation": "được xếp hạng",
+            "object": "14 trong danh sách các nữ ngôi sao giàu có nhất trong ngành giải trí"
+          },
+          {
+            "title": "Sandra Bullock",
+            "sent_id": 4,
+            "subject": "Sandra Annette Bullock",
+            "relation": "tham gia",
+            "object": "hai bộ phim The Proposal và The Blind Side"
+          },
+          {
+            "title": "Sandra Bullock",
+            "sent_id": 5,
+            "subject": "Sandra Annette Bullock",
+            "relation": "nhận giải",
+            "object": "giải Oscar và giải Quả cầu vàng"
+          },
+          {
+            "title": "Sandra Bullock",
+            "sent_id": 6,
+            "subject": "Sandra Annette Bullock",
+            "relation": "được ghi nhận trong",
+            "object": "Sách Kỷ lục Guinness"
+          },
+          {
+            "title": "Sandra Bullock",
+            "sent_id": 7,
+            "subject": "Sandra Annette Bullock",
+            "relation": "góp mặt trong phim",
+            "object": "Gravity"
+          },
+          {
+            "title": "Sandra Bullock",
+            "sent_id": 9,
+            "subject": "Sandra Annette Bullock",
+            "relation": "được đề cử",
+            "object": "Giải Quả cầu vàng cho nữ diễn viên phim chính kịch xuất sắc nhất"
+          }
+        ],
+        "selected": [
+          {
+            "title": "William Wyler",
+            "sent_id": 2,
+            "subject": "William Wyler",
+            "relation": "nhận năm 1946",
+            "object": "giải Đạo diễn xuất sắc nhất"
+          }
+        ],
+        "next_query": "Cuộc đời của Forrest Gump có người có chỉ số IQ là 75 không?"
+      }
+    ],
+    "sources": {
+      "Forrest Gump": [
+        "Forrest Gump là một bộ phim điện ảnh của Mỹ nói về cuộc đời của Forrest Gump, một người có chỉ số IQ là 75.",
+        "Nội dung của bộ phim trải dài xuyên suốt một thời kỳ lịch sử của nước Mỹ.",
+        "Bộ phim được chuyển thể từ một tác phẩm văn học cùng tên của Winston Groom.",
+        "Khi bộ phim được công chiếu vào năm 1994 nó đã đem về một doanh thu kỷ lục 677 triệu USD.",
+        "Ngoài doanh thu thương mại bộ phim còn thâu tóm rất nhiều giải thưởng, trong đó phải kể đến 4 giải Oscar cho Phim hay nhất, Đạo diễn xuất sắc nhất, Nam diễn viên chính xuất sắc nhất… Đây là lần thứ hai liên tiếp nam diễn viên Tom Hanks đoạt giải Oscar."
+      ],
+      "Robert Zemeckis": [
+        "Robert Lee Zemeckis (sinh ngày 14 tháng 5 năm 1952) là một nhà làm phim và nhà biên kịch người Mỹ.",
+        "Zemeckis được xem là một trong những \"người kể chuyện trực quan\" vĩ đại nhất trong việc làm phim và là một nhà tiên phong trong việc sử dụng hiệu ứng hình ảnh.",
+        "Ông đã chỉ đạo một số trong những phim bom tấn lớn nhất trong vài thập kỷ qua.",
+        "Ông lần đầu tiên thu hút sự chú ý của công chúng trong năm 1980 khi đạo diễn phim Romancing the Stone (1984) và chuỗi phim hài khoa học viễn tưởng Back to the Future, cũng như phim hoạt hình hài hành động Who Framed Roger Rabbit (1988).",
+        "Trong những năm 1990, ông chuyển sang đa dạng hóa kịch bản, đáng chú ý nhất là phim năm 1994 Forrest Gump, nhờ đó ông đã giành giải Oscar cho đạo diễn xuất sắc nhất.",
+        "Những bộ phim ông đã đạo diễn mang tính đa thể loại cho cả người lớn và gia đình."
+      ],
+      "William Wyler": [
+        "William Wyler (01/07/1902 – 27/07/1981) là một đạo diễn tiên phong về phim ảnh, nhà sản xuất và biên kịch người Mỹ gốc Alsace (thuộc Pháp).",
+        "Ông là một trong những biểu tượng của nền công nghiệp phim Hollywood.",
+        "Các tác phẩm nổi tiếng của ông gồm Ben-Hur (1959), The Best Years of Our Lives (1946), và Mrs. Miniver (1942) đã mang đến cho ông giải Đạo diễn xuất sắc nhất và Phim xuất sắc nhất, Giải thưởng điện ảnh Oscar.",
+        "Năm 1936, ông giành được đề cử Oscar đầu tiên trong vai trò đạo diễn phim Dodsworth (phim có Walter Huston và Mary Astor thủ vai chính), đánh dấu 20 năm cống hiến không ngừng của ông cho nền điện ảnh."
+      ],
+      "Sandra Bullock": [
+        "Sandra Annette Bullock (phát âm /ˈbʊlək/; sinh ngày 26 tháng 7 năm 1964) là một nữ diễn viên người Mỹ.",
+        "Cô bắt đầu nổi danh trong thập niên 1990, sau khi tham gia diễn xuất trong một vài bộ phim thu được thành công như Demolition Man (1993), Speed (1994), The Net (1995), While You Were Sleeping (1995), A Time to Kill (1996), và Hope Floats (1998).",
+        "Sang thiên niên kỷ mới, Bullock tiếp tục xây dựng sự nghiệp của mình với các vai diễn trong phim Miss Congeniality (2000) và Crash (2004), bộ phim nhận được sự khen ngợi từ giới phê bình.",
+        "Năm 2007, cô được xếp hạng 14 trong danh sách các nữ ngôi sao giàu có nhất trong ngành giải trí với tài sản ước tính 85 triệu đô-la Mỹ.",
+        "Năm 2009 được ghi nhận là một trong những năm thành công nhất trong sự nghiệp của Bullock khi cô tham gia hai bộ phim The Proposal và The Blind Side đều thu được thành công về thương mại.",
+        "Với The Blind Side, cô gặt hái được nhiều giải thưởng điện ảnh ở hạng mục Nữ diễn viên chính xuất sắc nhất trong đó có giải Oscar và giải Quả cầu vàng.",
+        "Cô hiện là nữ diễn viên duy nhất đoạt hai giải thưởng trái ngược là Oscar (Nữ diễn viên chính xuất sắc nhất) và giải Mâm xôi vàng (Nữ diễn viên dở nhất cho All About Steve) trong cùng một năm.Cô được ghi nhận trong Sách Kỷ lục Guinness bản năm 2012 là nữ diễn viên có thu nhập cao nhất, với 56 triệu đô-la.",
+        "Năm 2013, cô góp mặt trong phim The Heat, đây là bộ phim hài thành công nhất về mặt tài chính trong năm tại phòng vé của Mỹ, và phim Gravity, được phát hành vào ngày 4 tháng 10 năm 2013 để trùng với thời điểm bắt đầu Tuần lễ Không gian Thế giới (World Space Week).",
+        "Không chỉ là một trong những bộ phim có doanh thu cao nhất trong năm, Gravity còn là bộ phim thành công nhất của Bullock về mặt thương mại lẫn nghệ thuật.",
+        "Vai diễn Tiến sĩ Ryan Stone trong Gravity giúp Bullock được đề cử Giải Oscar cho nữ diễn viên chính xuất sắc nhất, Giải BFCA cho nữ diễn viên chính xuất sắc nhất, Giải SAG cho nữ diễn viên chính xuất sắc nhất, Giải BAFTA cho nữ diễn viên chính xuất sắc nhất và Giải Quả cầu vàng cho nữ diễn viên phim chính kịch xuất sắc nhất."
+      ]
+    },
+    "prediction": "không",
+    "unresolved_query": "Cuộc đời của Forrest Gump có người có chỉ số IQ là 75 không?"
+  },
+  "assessment": {
+    "id": "35cc910c-0b00-45c2-b1c5-09103c549ade",
+    "em": 0.0,
+    "f1": 0.0,
+    "gold": "đúng",
+    "prediction": "không",
+    "gaps": [
+      {
+        "stage": "Chưa trích từ câu",
+        "evidence": {
+          "title": "Robert Zemeckis",
+          "sent_id": 4,
+          "text": "Trong những năm 1990, ông chuyển sang đa dạng hóa kịch bản, đáng chú ý nhất là phim năm 1994 Forrest Gump, nhờ đó ông đã giành giải Oscar cho đạo diễn xuất sắc nhất."
+        }
+      }
+    ],
+    "review": ""
+  }
+}
