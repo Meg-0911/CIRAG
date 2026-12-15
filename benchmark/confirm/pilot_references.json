@@ -1,0 +1,337 @@
+[
+  {
+    "id": "b7d4fbce-8b10-4e2b-877b-13cf43b33ef3",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Hinoue Itaru",
+        "sent_id": 2,
+        "text": "Trước khi thành lập Key, Hinoue làm việc cho công ty Tactic, ở đây bà đã giúp một tay trong việc sản xuất ba visual novel là Dōsei, MOON."
+      },
+      {
+        "title": "Hinoue Itaru",
+        "sent_id": 3,
+        "text": "và ONE ~Kagayaku Kisetsu e~."
+      },
+      {
+        "title": "One ~Kagayaku Kisetsu e~",
+        "sent_id": 0,
+        "text": "ONE ~Kagayaku Kisetsu e~ (Nhật: ONE ～輝く季節へ～, ONE ~Kagayaku Kisetsu e~ tạm dịch: ONE ~Cho ngày mùa rạng rỡ~) là một visual novel dành cho người lớn phát triển bởi Tactics, một thương hiệu thuộc NEXTON, và phát hành tại Nhật Bản vào ngày 29 tháng 5 năm 1998 trên hệ điều hành Windows của máy tính cá nhân (PC)."
+      }
+    ]
+  },
+  {
+    "id": "3582c13f-df5a-4f7c-b16d-227b7b798651",
+    "answer": "Luân Đôn",
+    "evidence": [
+      {
+        "title": "Keith Richards",
+        "sent_id": 0,
+        "text": "Keith Richards (sinh ngày 18 tháng 12 năm 1943) là nghệ sĩ chơi guitar chính và đồng sáng lập của ban nhạc rock người Anh, The Rolling Stones."
+      },
+      {
+        "title": "The Rolling Stones",
+        "sent_id": 1,
+        "text": "Ban nhạc này đã được thành lập ở Luân Đôn năm 1962 bởi Brian Jones, và cuối cùng đã được dẫn dắt bởi ca sĩ Mick Jagger và nghệ sĩ chơi guitar Keith Richards."
+      }
+    ]
+  },
+  {
+    "id": "bb9478f0-1a38-4ded-90d2-e9572b087762",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "James Tobin",
+        "sent_id": 6,
+        "text": "Tobin được nhận giải Nobel Kinh tế năm 1981."
+      },
+      {
+        "title": "Giải Nobel Kinh tế",
+        "sent_id": 0,
+        "text": "Giải Nobel kinh tế, tên chính thức là Giải thưởng của Ngân hàng Thụy Điển cho khoa học kinh tế để tưởng nhớ Nobel (tiếng Thụy Điển: Sveriges riksbanks pris i ekonomisk vetenskap till Alfred Nobels minne) là giải thưởng dành cho những nhân vật có đóng góp xuất sắc trong lĩnh vực kinh tế học."
+      }
+    ]
+  },
+  {
+    "id": "b3c33684-b007-43c7-aafe-af73ccee4667",
+    "answer": "Andhra Pradesh",
+    "evidence": [
+      {
+        "title": "Tamil Nadu",
+        "sent_id": 2,
+        "text": "Tamil Nadu nằm ở phần cực nam của tiểu lục địa Ấn Độ và tiếp giáp với lãnh thổ liên bang Puducherry và các tiểu bang Nam Ấn Độ Kerala, Karnataka, và Andhra Pradesh."
+      },
+      {
+        "title": "Andhra Pradesh",
+        "sent_id": 1,
+        "text": "Đây là bang có rộng lớn thứ tám, với diện tích 162.760 km2 (62.840 dặm vuông Anh)."
+      }
+    ]
+  },
+  {
+    "id": "a6aed28f-849b-4e1c-82db-e0aa88d4f130",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Bolton Wanderers F.C.",
+        "sent_id": 0,
+        "text": "Câu lạc bộ bóng đá Bolton Wanderers (biệt danh The Trotters) là một câu lạc bộ bóng đá chuyên nghiệp của Anh, đặt tại Horwich, Bolton thuộc thành phố Manchester, phía Tây Bắc nước Anh."
+      },
+      {
+        "title": "Manchester",
+        "sent_id": 1,
+        "text": "Đây là trụ sở của hai câu lạc bộ bóng đá đang chơi ở Premier League, bao gồm biểu tượng của thành phố đội bóng giữ kỷ lục 20 lần vô địch quốc gia Manchester United F.C. và Manchester City F.C. , và đã tổ chức nhiều giải vô địch thế giới các môn khác nhau như đạp xe và bóng quần."
+      }
+    ]
+  },
+  {
+    "id": "630509d3-59be-4364-84cf-165ad28568ba",
+    "answer": "Boca Juniors",
+    "evidence": [
+      {
+        "title": "Diego Maradona",
+        "sent_id": 7,
+        "text": "Ông đã chơi cho Argentinos Juniors, Boca Juniors, Barcelona, Napoli, Sevilla và Newell's Old Boys trong suốt sự nghiệp câu lạc bộ của mình, và nổi tiếng nhất là trong thời gian ở Napoli, nơi ông giành được nhiều danh hiệu."
+      },
+      {
+        "title": "Boca Juniors",
+        "sent_id": 0,
+        "text": "Club Atlético Boca Juniors là 1 câu lạc bộ bóng đá chuyên nghiệp của Argentina, có trụ sở tại La Boca, gần Buenos Aires."
+      }
+    ]
+  },
+  {
+    "id": "35f5c0fc-0415-41ae-bcc1-a8b55530f4a0",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "Recorded Music NZ",
+        "sent_id": 0,
+        "text": "Recorded Music NZ (trước đây là Recording Industry Association of New Zealand (RIANZ, Hiệp hội Công nghiệp thu âm New Zealand)) là một hiệp hội thương mại phi lợi nhuận của các nhà sản xuất thu âm, nhà phân phối và nhạc sĩ là những người bán nhạc ở New Zealand."
+      },
+      {
+        "title": "New Zealand",
+        "sent_id": 1,
+        "text": "Trên phương diện địa lý, New Zealand bao gồm hai vùng lãnh thổ chính là đảo Bắc và đảo Nam, cùng khoảng hơn 600 đảo nhỏ."
+      }
+    ]
+  },
+  {
+    "id": "a13789a6-3d2e-4160-803a-b15c3e8fd540",
+    "answer": "Maika Monroe",
+    "evidence": [
+      {
+        "title": "Hot Summer Nights",
+        "sent_id": 1,
+        "text": "Phim có sự tham gia của các diễn viên Timothée Chalamet, Maika Monroe, Alex Roe, Maia Mitchell, William Fichtner, Thomas Jane, Rachel O'Shaughnessy và Emory Cohen."
+      },
+      {
+        "title": "Maika Monroe",
+        "sent_id": 0,
+        "text": "Maika Monroe (tên khai sinh Dillon Monroe Buckley; sinh ngày 29 tháng 5 năm 1993) là một diễn viên và vận động viên lướt ván dù chuyên nghiệp người Mỹ."
+      }
+    ]
+  },
+  {
+    "id": "86ed79bd-931b-4440-b85b-2354fde99425",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Thomas Jefferson",
+        "sent_id": 0,
+        "text": "Thomas Jefferson (13 tháng 4 năm 1743 – 4 tháng 7 năm 1826) là chính khách, nhà ngoại giao, luật sư, kiến trúc sư, nhà triết học người Mỹ."
+      },
+      {
+        "title": "Hoa Kỳ",
+        "sent_id": 1,
+        "text": "Quốc gia này nằm tại Tây Bán cầu, lãnh thổ bao gồm 50 tiểu bang và 1 đặc khu liên bang (trong đó có 48 tiểu bang lục địa), thủ đô là Washington, D.C., thành phố lớn nhất là New York."
+      }
+    ]
+  },
+  {
+    "id": "c0ec142f-9ac5-41d3-b1f9-f7d21cfb4cbf",
+    "answer": "Akasaki Isamu",
+    "evidence": [
+      {
+        "title": "Amano Hiroshi",
+        "sent_id": 3,
+        "text": "Năm 2014, Giải Nobel Vật lý được trao cho ông và Isamu Akasaki và Shuji Nakamura do họ đã “phát minh ra các diode phát ánh sáng (LED) màu xanh hiệu cho phép tạo rao các nguồn sáng trắng sáng hơn và tiết kiệm năng lượng\"."
+      },
+      {
+        "title": "Akasaki Isamu",
+        "sent_id": 0,
+        "text": "Akasaki Isamu là một nhà khoa học Nhật Bản."
+      },
+      {
+        "title": "Akasaki Isamu",
+        "sent_id": 3,
+        "text": "Từng bước, ông cải thiện chất lượng tinh thể GaN và cấu trúc thiết bị tại Viện Nghiên cứu Matsushita Tokyo, Inc. (MRIT), nơi ông quyết định áp dụng pha hơi Metalorganic."
+      }
+    ]
+  },
+  {
+    "id": "aa4c187e-677e-4ed7-9d06-9900cd138c2c",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "Girls' Generation",
+        "sent_id": 0,
+        "text": "Girls' Generation (tiếng Triều Tiên: 소녀시대; Hanja: 少女時代; Romaja: So Nyeo Shi Dae; Hán-Việt: Thiếu Nữ Thời Đại; tiếng Nhật: 少女時代 (しょうじょじだい); Rōmaji: Shōjo Jidai), hay còn được gọi là SNSD, là một nhóm nhạc nữ Hàn Quốc được thành lập bởi SM Entertainment."
+      },
+      {
+        "title": "SM Entertainment",
+        "sent_id": 0,
+        "text": "SM Entertainment Co., Ltd. (tiếng Triều Tiên: SM엔터테인먼트) là một công ty giải trí của Hàn Quốc."
+      }
+    ]
+  },
+  {
+    "id": "5be81140-b357-4674-b8a5-5c768f9b6e6e",
+    "answer": "Nhật Bản Quốc",
+    "evidence": [
+      {
+        "title": "Maeda Jun",
+        "sent_id": 0,
+        "text": "Maeda Jun (麻枝 准 (Ma Chi Chuẩn), Maeda Jun sinh ngày 3 tháng 1 năm 1975) là một nhà văn người Nhật, một trong những thành viên chủ chốt của công ty phần mềm Key; các đóng góp chủ yếu của ông là viết kịch bản, phổ lời và sáng tác nhạc cho các sản phẩm visual novel của công ty."
+      },
+      {
+        "title": "Nhật Bản",
+        "sent_id": 0,
+        "text": "Nhật Bản (Nhật: 日本, Hepburn: Nihon hoặc Nippon), trong khẩu ngữ thường được gọi tắt là Nhật, tên đầy đủ là Nhật Bản Quốc (日本国), là một quốc gia và đảo quốc có chủ quyền nằm ở khu vực Đông Á, tọa lạc trên biển Thái Bình Dương."
+      }
+    ]
+  },
+  {
+    "id": "bd6f0316-72bd-4f87-8be6-2d24fc090e88",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Svend Tveskæg",
+        "sent_id": 2,
+        "text": "Ông là con trai của vua Harald Blåtand của Đan Mạch, và là cha của Knud Đại đế."
+      },
+      {
+        "title": "Harald Blåtand",
+        "sent_id": 2,
+        "text": "Ông là con trai của vua Gorm the Old và của Thyra Dannebod."
+      },
+      {
+        "title": "Harald Blåtand",
+        "sent_id": 4,
+        "text": "Một số nguồn cho biết con trai ông Svend Tveskæg đã lật đổ ông."
+      }
+    ]
+  },
+  {
+    "id": "eea73324-dfd4-4aa3-94b4-a32d7de16b4d",
+    "answer": "73",
+    "evidence": [
+      {
+        "title": "William Thomson",
+        "sent_id": 0,
+        "text": "William Thomson, Nam tước Kelvin thứ nhất (26/06/1824 – 17/12/1907) là một nhà vật lý, toán học, nhà phát minh vĩ đại người Scotland, là một giáo sư Đại học Glasgow, Scotland."
+      },
+      {
+        "title": "Đại học Glasgow",
+        "sent_id": 1,
+        "text": "Viện Đại học Glasgow là một trong những cơ sở đào tạo và nghiên cứu danh tiếng ở Vương quốc Anh cũng như trên thế giới (xếp thứ 73 theo xếp hạng của Times năm 2008 ) (thứ 24 ở Châu Âu  và 11 ở Vương quốc Anh ) là viện đại học cổ thứ tư ở Vương quốc Anh (sau Viện Đại học Cambridge, Viện Đại học Oxford, Viện Đại học St Andrews) và là viện đại học cổ thứ hai ở Scotland."
+      }
+    ]
+  },
+  {
+    "id": "740e0dac-d834-499b-9955-10ca799fb663",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "I'll Be Missing You",
+        "sent_id": 2,
+        "text": "Đây là một bản rap ballad kết hợp với những yếu tố của nhiều thể loại nhạc khác nhau như hip hop, R&B và phúc âm, trong đó sử dụng đoạn nhạc mẫu từ bài hát năm 1983 \"Every Breath You Take\" của The Police."
+      },
+      {
+        "title": "Every Breath You Take",
+        "sent_id": 0,
+        "text": "\"Every Breath You Take\" là một bài hát của ban nhạc người Anh quốc The Police nằm trong album phòng thu thứ năm và cũng là cuối cùng của họ, Synchronicity (1983)."
+      }
+    ]
+  },
+  {
+    "id": "9e7a443b-9131-488f-b67e-13dcc485183a",
+    "answer": "Charli XCX",
+    "evidence": [
+      {
+        "title": "Taylor Swift's Reputation Stadium Tour",
+        "sent_id": 2,
+        "text": "Các nghệ sĩ hỗ trợ cho chuyến lưu diễn gồm có Charli XCX, Camila Cabello và Broods."
+      },
+      {
+        "title": "Charli XCX",
+        "sent_id": 1,
+        "text": "Ban đầu khi đã biểu diễn ở Luân Đôn, cô đã ký hợp đồng với Asylum Records vào năm 2010 và phát hành hai mixtapes vào năm 2012, \"Heartbreaks and Earthquakes\" và \"Super Ultra\"."
+      }
+    ]
+  },
+  {
+    "id": "0db9a8ac-275a-4abf-bd5b-89578ef86c73",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "The Black Eyed Peas",
+        "sent_id": 0,
+        "text": "The Black Eyed Peas là một ban nhạc hip hop, rap, pop Mỹ đến từ Los Angeles."
+      },
+      {
+        "title": "Los Angeles",
+        "sent_id": 0,
+        "text": "Los Angeles (viết tắt LA; phát âm tiếng Anh: /lɔːs ˈændʒələs/ ; phiên âm Lốt An-giơ-lét; Tiếng Tây Ban Nha: Los Ángeles) là thành phố lớn nhất tiểu bang California và lớn thứ nhì tại Hoa Kỳ, thuộc về Quận Los Angeles."
+      }
+    ]
+  },
+  {
+    "id": "ec0c06a6-c6ab-407b-a030-48392cd66075",
+    "answer": "1899",
+    "evidence": [
+      {
+        "title": "Paolo Maldini",
+        "sent_id": 4,
+        "text": "Trong suốt sự nghiệp thi đấu của mình anh chỉ chơi cho một câu lạc bộ duy nhất đó là AC Milan và có số lần ra sân nhiều nhất với 902 trận."
+      },
+      {
+        "title": "A.C. Milan",
+        "sent_id": 0,
+        "text": "Associazione Calcio Milan S.p.A. (phát âm tiếng Ý: [assotʃatˈtsjoːne ˈkaltʃo ˈmiːlan]; tiếng Việt: Công ty cổ phần Câu lạc bộ bóng đá Milan, thường được biết đến với tên gọi tắt A.C. Milan, AC Milan hay đơn giản là Milan) là một câu lạc bộ bóng đá có trụ sở tại thành phố Milano, Ý được thành lập ngày 16 tháng 12 năm 1899."
+      }
+    ]
+  },
+  {
+    "id": "1d6ff3f3-d81f-4a7e-ab11-fccd0a50424f",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "Anwar Al-Sadad",
+        "sent_id": 1,
+        "text": "Ông từng là một thành viên chủ chốt của Phong trào quân nhân tự do từng lật đổ nền quân chủ của nhà Muhammad Ali trong cuộc Cách mạng Ai Cập năm 1952, và là người thân tín của Tổng thống Gamal Abdel Nasser, người mà ông lên kế vị năm 1970."
+      },
+      {
+        "title": "Gamal Abdel Nasser",
+        "sent_id": 5,
+        "text": "Ông được bầu làm tổng thống Ai Cập năm 1956 đến 1970."
+      }
+    ]
+  },
+  {
+    "id": "af03377d-dbf0-4b8f-a396-821f3d8a8cea",
+    "answer": "Trung tâm Staples, Los Angeles",
+    "evidence": [
+      {
+        "title": "I, I",
+        "sent_id": 6,
+        "text": "Tại Giải Grammy lần thứ 62, album được đề cử ở các hạng mục Bản thu âm được đóng gói tốt nhất, Album của năm và Album nhạc alternative xuất sắc nhất."
+      },
+      {
+        "title": "Giải Grammy lần thứ 62",
+        "sent_id": 0,
+        "text": "Giải Grammy lần thứ 62 được tổ chức vào ngày 26 tháng 1 năm 2020 tại Trung tâm Staples, Los Angeles."
+      }
+    ]
+  }
+]

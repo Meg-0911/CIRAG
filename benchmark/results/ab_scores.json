@@ -1,0 +1,4487 @@
+{
+  "summary": {
+    "all": {
+      "n": 100,
+      "A": {
+        "em": 0.22,
+        "f1": 0.2678809523809524,
+        "both": 0.49,
+        "title_recall": 0.735,
+        "abstain": 0.31,
+        "passages": 2.3,
+        "extra_seconds": 0.38908432324000103,
+        "rerun": 59,
+        "gained": 9,
+        "lost": 0
+      },
+      "B": {
+        "em": 0.17,
+        "f1": 0.18966666666666668,
+        "both": 0.7,
+        "title_recall": 0.84,
+        "abstain": 0.49,
+        "passages": 4,
+        "extra_seconds": 11.081654,
+        "rerun": 85,
+        "gained": 5,
+        "lost": 1
+      }
+    },
+    "binary": {
+      "n": 41,
+      "A": {
+        "em": 0.2926829268292683,
+        "f1": 0.2926829268292683,
+        "both": 0.5853658536585366,
+        "title_recall": 0.7926829268292683,
+        "abstain": 0.14634146341463414,
+        "passages": 2.292682926829268,
+        "extra_seconds": 0.13122640802438992,
+        "rerun": 12,
+        "gained": 3,
+        "lost": 0
+      },
+      "B": {
+        "em": 0.2682926829268293,
+        "f1": 0.2682926829268293,
+        "both": 0.8048780487804879,
+        "title_recall": 0.9024390243902439,
+        "abstain": 0.21951219512195122,
+        "passages": 4,
+        "extra_seconds": 10.20029512195122,
+        "rerun": 35,
+        "gained": 3,
+        "lost": 1
+      }
+    },
+    "other": {
+      "n": 59,
+      "A": {
+        "em": 0.1694915254237288,
+        "f1": 0.2506456820016142,
+        "both": 0.423728813559322,
+        "title_recall": 0.6949152542372882,
+        "abstain": 0.423728813559322,
+        "passages": 2.305084745762712,
+        "extra_seconds": 0.5682737219491545,
+        "rerun": 47,
+        "gained": 6,
+        "lost": 0
+      },
+      "B": {
+        "em": 0.1016949152542373,
+        "f1": 0.13502824858757062,
+        "both": 0.6271186440677966,
+        "title_recall": 0.7966101694915254,
+        "abstain": 0.6779661016949152,
+        "passages": 4,
+        "extra_seconds": 11.69412372881356,
+        "rerun": 50,
+        "gained": 2,
+        "lost": 0
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "c6f56022-eb32-4da9-b816-eaddf6d5ef97",
+      "gold": "7",
+      "baseline": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 0.901
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 13.6372
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 1,
+        "extra_seconds": 7.797469069999977
+      },
+      "B": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 12.2385
+      }
+    },
+    {
+      "id": "ce62005d-1584-413a-84cb-85e58ab4f5d7",
+      "gold": "Transformers: Bại binh phục hận",
+      "baseline": {
+        "prediction": "Transformer 2",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.4133
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 5.2626
+      },
+      "A": {
+        "prediction": "Transformer 2",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0.42424032200000283
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 7.2306
+      }
+    },
+    {
+      "id": "53c8efc3-4ac2-4688-8785-f060955a6e01",
+      "gold": "UEFA Cup Winners' Cup",
+      "baseline": {
+        "prediction": "UEFA Cup Winners' Cup",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.8158
+      },
+      "irag": {
+        "prediction": "Cúp Liên Đoàn",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 12.8061
+      },
+      "A": {
+        "prediction": "Cúp Liên Đoàn",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "Cúp C2",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 8.9896
+      }
+    },
+    {
+      "id": "6adca9e0-7509-48c1-82f9-9f8014eea951",
+      "gold": "Scotland và Wales",
+      "baseline": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 0.427
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 12.7671
+      },
+      "A": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 0.5543433160000291
+      },
+      "B": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 0
+      }
+    },
+    {
+      "id": "74fe23fd-05a4-419b-8944-c7e2c67cfe16",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "Không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.7454
+      },
+      "irag": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 23.9289
+      },
+      "A": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 0
+      }
+    },
+    {
+      "id": "86f834d8-0eaf-46ef-b72d-0fb01770e43e",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.4902
+      },
+      "irag": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 8.043
+      },
+      "A": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 7.465
+      }
+    },
+    {
+      "id": "abbd8495-e7d2-471f-8d09-2ef35eaad55d",
+      "gold": "không",
+      "baseline": {
+        "prediction": "không",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.3102
+      },
+      "irag": {
+        "prediction": "không",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 4.0971
+      },
+      "A": {
+        "prediction": "không",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "không",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 15.9568
+      }
+    },
+    {
+      "id": "294c907d-daf0-4f73-a0d1-fb0c8c9ddd2e",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.3178
+      },
+      "irag": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 7.9294
+      },
+      "A": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 7.0865
+      }
+    },
+    {
+      "id": "36cf77a0-96f2-4b8a-b4b7-d7ab257f6bca",
+      "gold": "xuất sắc nhất theo khuynh hướng duy tâm",
+      "baseline": {
+        "prediction": "đề cử năm đề cử mỗi năm",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.773
+      },
+      "irag": {
+        "prediction": "Giải Nobel Văn học",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 6.7531
+      },
+      "A": {
+        "prediction": "Giải Nobel Văn học",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "Giải Nobel Văn học",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 24.6457
+      }
+    },
+    {
+      "id": "d91d9e0d-90e7-4659-afa9-ffcee568e3d2",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 0.4774
+      },
+      "irag": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 11.5596
+      },
+      "A": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 8.0187
+      }
+    },
+    {
+      "id": "5e478819-64b3-49fa-bd69-69ed7f257bc8",
+      "gold": "Thế kỷ X",
+      "baseline": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 0.5635
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 7.003
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "extra_seconds": 0.4920239380000453
+      },
+      "B": {
+        "prediction": "4",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 19.3057
+      }
+    },
+    {
+      "id": "ac96e48b-313d-45e1-9381-e4e16fb822a2",
+      "gold": "5",
+      "baseline": {
+        "prediction": "1",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.3754
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 8.3026
+      },
+      "A": {
+        "prediction": "1",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0.22934521900003801
+      },
+      "B": {
+        "prediction": "5",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 10.7901
+      }
+    },
+    {
+      "id": "26c53548-2b5c-4234-b729-7e46e6849682",
+      "gold": "Bắc",
+      "baseline": {
+        "prediction": "phía北",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.3004
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 5.3937
+      },
+      "A": {
+        "prediction": "phía Bắc",
+        "em": 0,
+        "f1": 0.6666666666666666,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0.3033299740000075
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 6.498
+      }
+    },
+    {
+      "id": "99f2d22d-1030-4b78-9d09-feb18f4e133f",
+      "gold": "4",
+      "baseline": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 0.4674
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 7.136
+      },
+      "A": {
+        "prediction": "4",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0.2393597799999725
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 10.2567
+      }
+    },
+    {
+      "id": "ecd3b04e-9eb3-4fb6-bbce-5f54b24fff47",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.3423
+      },
+      "irag": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 14.9876
+      },
+      "A": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 0
+      }
+    },
+    {
+      "id": "5b9d550d-551a-401b-9272-a8510c900ce3",
+      "gold": "Old Trafford",
+      "baseline": {
+        "prediction": "Manchester United",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.3624
+      },
+      "irag": {
+        "prediction": "Southampton F.C.",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 7.3629
+      },
+      "A": {
+        "prediction": "Southampton F.C.",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "Southampton F.C.",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 14.7347
+      }
+    },
+    {
+      "id": "29ef6d72-46ed-403b-97b5-850ce5a4dd70",
+      "gold": "Giải Eli Lilly về Hóa Sinh",
+      "baseline": {
+        "prediction": "Giải Eli Lilly về Hóa Sinh",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.5776
+      },
+      "irag": {
+        "prediction": "đúng",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 6.6595
+      },
+      "A": {
+        "prediction": "đúng",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 12.2008
+      }
+    },
+    {
+      "id": "86bc8fe5-4b77-4592-bb1b-2ec8dfd77782",
+      "gold": "2",
+      "baseline": {
+        "prediction": "đại dương lớn thứ 2 trên Trái Đất",
+        "em": 0,
+        "f1": 0.2222222222222222,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.7028
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 10.7167
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "extra_seconds": 0.5007372919999966
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 4.8041
+      }
+    },
+    {
+      "id": "4a3e850d-42c5-400f-ab4e-b71d53026dae",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.306
+      },
+      "irag": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 4.5857
+      },
+      "A": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 7.9013
+      }
+    },
+    {
+      "id": "ba786002-793e-43ae-9097-9063cdede406",
+      "gold": "Pete Wentz",
+      "baseline": {
+        "prediction": "Pete Wentz",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.4475
+      },
+      "irag": {
+        "prediction": "Pete Wentz",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 9.6956
+      },
+      "A": {
+        "prediction": "Pete Wentz",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "Pete Wentz",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 13.3684
+      }
+    },
+    {
+      "id": "2138d84f-0042-4b7f-a684-af8adc2d24ed",
+      "gold": "thành phố New York",
+      "baseline": {
+        "prediction": "New York",
+        "em": 0,
+        "f1": 0.6666666666666666,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.3901
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 10.4961
+      },
+      "A": {
+        "prediction": "New York",
+        "em": 0,
+        "f1": 0.6666666666666666,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0.33295818699997426
+      },
+      "B": {
+        "prediction": "New York",
+        "em": 0,
+        "f1": 0.6666666666666666,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 14.7437
+      }
+    },
+    {
+      "id": "6d1018e9-a2a5-4326-9ae4-b7a69f5c87cf",
+      "gold": "7",
+      "baseline": {
+        "prediction": "5",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.4704
+      },
+      "irag": {
+        "prediction": "1",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 10.5329
+      },
+      "A": {
+        "prediction": "1",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "1",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 21.2396
+      }
+    },
+    {
+      "id": "9c2a1229-18fd-4270-abd5-bf0a0decff2b",
+      "gold": "Donnie Darko",
+      "baseline": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 0.5277
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 7.0
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "extra_seconds": 0.5229477430000316
+      },
+      "B": {
+        "prediction": "Donnie Darko",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 14.5493
+      }
+    },
+    {
+      "id": "5d56fd42-29e0-47d0-82ef-f35acf7b3a1b",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.4406
+      },
+      "irag": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 10.5305
+      },
+      "A": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 22.0462
+      }
+    },
+    {
+      "id": "c85b0355-8413-4d75-b7f9-e72ce42c39b7",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.3845
+      },
+      "irag": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 8.6459
+      },
+      "A": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 14.0074
+      }
+    },
+    {
+      "id": "11bf0321-8af3-4fc8-8c7d-655428644a75",
+      "gold": "CONCACAF",
+      "baseline": {
+        "prediction": "CONCACAF",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.3594
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 4.211
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "extra_seconds": 0.4326039270000024
+      },
+      "B": {
+        "prediction": "Khu vực CONCACAF",
+        "em": 0,
+        "f1": 0.5,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 30.2806
+      }
+    },
+    {
+      "id": "50c50ef7-8cbb-4d4d-a8e1-f6c8c2187b88",
+      "gold": "Klaus Hasselmann",
+      "baseline": {
+        "prediction": "Klaus Hasselmann",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.5283
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 5.0068
+      },
+      "A": {
+        "prediction": "Klaus Hasselmann",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0.5205526110000278
+      },
+      "B": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 9.9765
+      }
+    },
+    {
+      "id": "41c04523-aa8c-4d55-9ea5-581353d1d10d",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.4262
+      },
+      "irag": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 10.7387
+      },
+      "A": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 13.9532
+      }
+    },
+    {
+      "id": "0a4e910e-1f39-4c25-92b7-667671e35552",
+      "gold": "không",
+      "baseline": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 0.5604
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 8.4591
+      },
+      "A": {
+        "prediction": "không",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0.35810548899996775
+      },
+      "B": {
+        "prediction": "không",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 5.3029
+      }
+    },
+    {
+      "id": "ac32241a-4f6f-41d7-abc1-d942717f3069",
+      "gold": "Newcastle United F.C.",
+      "baseline": {
+        "prediction": "Newcastle United",
+        "em": 0,
+        "f1": 0.6666666666666666,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.4583
+      },
+      "irag": {
+        "prediction": "Newcastle United F.C.",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 5.9104
+      },
+      "A": {
+        "prediction": "Newcastle United F.C.",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "Newcastle United F.C.",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 16.7483
+      }
+    },
+    {
+      "id": "203e84ec-8315-4d08-8e02-5b134e5a1fc0",
+      "gold": "Premier League",
+      "baseline": {
+        "prediction": "Premier League",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.5065
+      },
+      "irag": {
+        "prediction": "Primeira Liga",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 7.3583
+      },
+      "A": {
+        "prediction": "Primeira Liga",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "Primeira Liga",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 15.8032
+      }
+    },
+    {
+      "id": "35a12f6d-9721-4676-bbc0-b6f447d4cf3f",
+      "gold": "Boruto – Naruto hậu sinh khả úy",
+      "baseline": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 0.5699
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 20.6249
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 0.7604490140000166
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 0
+      }
+    },
+    {
+      "id": "37c53df0-9f93-4271-bd8e-ffc25b055269",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.4187
+      },
+      "irag": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 5.7506
+      },
+      "A": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 15.9938
+      }
+    },
+    {
+      "id": "0d752421-1a3e-4ebc-89b4-346f6681e897",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.463
+      },
+      "irag": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 12.7361
+      },
+      "A": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 18.1081
+      }
+    },
+    {
+      "id": "83e9ae3d-066d-46a2-95fb-112e4bbe5053",
+      "gold": "ngày 16 tháng 10 năm 1923",
+      "baseline": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 0.5523
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 16.6369
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 0.8363919479999709
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 0
+      }
+    },
+    {
+      "id": "180a0167-393b-4a7e-80a6-ae6584038bc7",
+      "gold": "không",
+      "baseline": {
+        "prediction": "không",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.3164
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 5.3228
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "extra_seconds": 0.46851081699998076
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 10.2461
+      }
+    },
+    {
+      "id": "b8d3fd66-7637-494d-9427-395c16011dc2",
+      "gold": "năm 1977",
+      "baseline": {
+        "prediction": "1977",
+        "em": 0,
+        "f1": 0.6666666666666666,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.5257
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 12.9003
+      },
+      "A": {
+        "prediction": "1977",
+        "em": 0,
+        "f1": 0.6666666666666666,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0.702583967999999
+      },
+      "B": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 7.1136
+      }
+    },
+    {
+      "id": "d01e8e16-513e-4172-af60-25ab7a7687c5",
+      "gold": "không",
+      "baseline": {
+        "prediction": "đúng",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.3575
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 16.7377
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 1.0114008529999978
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 0
+      }
+    },
+    {
+      "id": "5bca3e7f-b8a1-4215-9b1e-a0bb436adba9",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.4207
+      },
+      "irag": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 6.1796
+      },
+      "A": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 19.6363
+      }
+    },
+    {
+      "id": "fa9398b1-a835-46ea-b089-d8a1013fa833",
+      "gold": "không",
+      "baseline": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 0.446
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 6.3805
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "extra_seconds": 0.4657165940000141
+      },
+      "B": {
+        "prediction": "đúng",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 6.2165
+      }
+    },
+    {
+      "id": "1f0a42e4-e2cc-49b4-9ff1-d6031cefa53d",
+      "gold": "Carl Sagan",
+      "baseline": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.3965
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 17.1132
+      },
+      "A": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 0.5781610359999831
+      },
+      "B": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 0
+      }
+    },
+    {
+      "id": "881c6485-bbaf-4331-ba0f-42e7f2e93d92",
+      "gold": "Giải Oscar cho nữ diễn viên chính xuất sắc nhất",
+      "baseline": {
+        "prediction": "Giải Oscar cho nữ diễn viên chính xuất sắc nhất",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.8945
+      },
+      "irag": {
+        "prediction": "Giải Oscar cho nữ diễn viên chính xuất sắc nhất",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 5.9026
+      },
+      "A": {
+        "prediction": "Giải Oscar cho nữ diễn viên chính xuất sắc nhất",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "Giải Oscar cho nữ diễn viên chính xuất sắc nhất",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 20.6215
+      }
+    },
+    {
+      "id": "9341e3d7-b26d-4ba1-9aa0-aaa31fcf9bd2",
+      "gold": "đầu",
+      "baseline": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 0.5033
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 8.8282
+      },
+      "A": {
+        "prediction": "4",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0.23800163499998916
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 12.901
+      }
+    },
+    {
+      "id": "f13e38c8-0aa6-4c63-94aa-8f662dabab62",
+      "gold": "1951",
+      "baseline": {
+        "prediction": "2018",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.4449
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 10.1332
+      },
+      "A": {
+        "prediction": "2007",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0.4611018499999773
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 12.2895
+      }
+    },
+    {
+      "id": "93ff2798-7177-4618-ad92-af1c87d71270",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.4621
+      },
+      "irag": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 8.6304
+      },
+      "A": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 15.2364
+      }
+    },
+    {
+      "id": "670dcb9f-3e7e-4262-9158-0792a4fa4a5e",
+      "gold": "Đại học Glasgow",
+      "baseline": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 0.4527
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 16.6285
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 0.6058945519999952
+      },
+      "B": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 0
+      }
+    },
+    {
+      "id": "3041f76b-5f39-4d73-9f1a-2cf5783b4cf7",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.3644
+      },
+      "irag": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 4.8074
+      },
+      "A": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 12.3231
+      }
+    },
+    {
+      "id": "21addd98-b330-4869-baf0-c087c2b2fa69",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.4587
+      },
+      "irag": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 8.0399
+      },
+      "A": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 10.7855
+      }
+    },
+    {
+      "id": "e96c3f3e-8cde-4875-aa1c-cbcb3069f4b7",
+      "gold": "33",
+      "baseline": {
+        "prediction": "4",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.4249
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 9.2973
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "extra_seconds": 0.601329308000004
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 12.7324
+      }
+    },
+    {
+      "id": "045d0b4f-7128-425c-b1b7-0a706945e677",
+      "gold": "Mỹ",
+      "baseline": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 0.5223
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 15.1063
+      },
+      "A": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "extra_seconds": 0.4105817610000031
+      },
+      "B": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 20.8351
+      }
+    },
+    {
+      "id": "90fc76da-463b-47b9-bc42-3c713bf82d57",
+      "gold": "hai tuần một lần",
+      "baseline": {
+        "prediction": "每一年",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.4462
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 17.3579
+      },
+      "A": {
+        "prediction": "每一年",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 0.6666112300000009
+      },
+      "B": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 0
+      }
+    },
+    {
+      "id": "09375a80-6bbd-4c35-abc5-edc204eb34dd",
+      "gold": "1874",
+      "baseline": {
+        "prediction": "1874",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.451
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 6.5877
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "extra_seconds": 0.4637731459999941
+      },
+      "B": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 14.9256
+      }
+    },
+    {
+      "id": "dadf94be-2d66-4a95-bf17-35e08360bdd7",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.4735
+      },
+      "irag": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 6.6724
+      },
+      "A": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 18.4904
+      }
+    },
+    {
+      "id": "2685ef62-adcb-491a-b760-b8bb99fef26e",
+      "gold": "hai lần",
+      "baseline": {
+        "prediction": "2",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.286
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 3.3976
+      },
+      "A": {
+        "prediction": "2",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0.2243174060000115
+      },
+      "B": {
+        "prediction": "đúng",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 8.3238
+      }
+    },
+    {
+      "id": "ac7a9d7d-7ed3-45cc-a2c9-8ba94e57ab3d",
+      "gold": "không",
+      "baseline": {
+        "prediction": "không",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.4052
+      },
+      "irag": {
+        "prediction": "không",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 7.0379
+      },
+      "A": {
+        "prediction": "không",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "không",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 13.8862
+      }
+    },
+    {
+      "id": "6b67c568-64a7-4c9c-a5fc-82c49997bf87",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.5131
+      },
+      "irag": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 12.1361
+      },
+      "A": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 15.0626
+      }
+    },
+    {
+      "id": "770894ee-7df3-439b-94e5-f4ad01cef833",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.6399
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 9.8705
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 1,
+        "extra_seconds": 0.48667308599999615
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 14.1024
+      }
+    },
+    {
+      "id": "d1689caa-5275-46e6-b63c-d5244785416c",
+      "gold": "Ivy League",
+      "baseline": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 0.9675
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 13.6306
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "extra_seconds": 0.7673876339999879
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 24.5434
+      }
+    },
+    {
+      "id": "c61ea5f5-f286-4c4c-a5a4-0c534c8a7b9e",
+      "gold": "Cha đẻ của Hiến pháp Hoa Kỳ",
+      "baseline": {
+        "prediction": "Cha đẻ của Hiến pháp Hoa Kỳ",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.881
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 13.3768
+      },
+      "A": {
+        "prediction": "Cha đẻ của Hiến pháp Hoa Kỳ",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0.8911969010000007
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 13.3403
+      }
+    },
+    {
+      "id": "d7fc959c-b2a5-4638-9a57-7669a9201230",
+      "gold": "không",
+      "baseline": {
+        "prediction": "đúng",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.4215
+      },
+      "irag": {
+        "prediction": "đúng",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 9.1446
+      },
+      "A": {
+        "prediction": "đúng",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "đúng",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 8.2348
+      }
+    },
+    {
+      "id": "655f16b3-a2c1-4643-8dd7-8e4e29b6ae1c",
+      "gold": "Roppongi, Minato, Tokyo, Nhật Bản",
+      "baseline": {
+        "prediction": "Roppongi, Minato, Tokyo, Nhật Bản",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.7247
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 5.7268
+      },
+      "A": {
+        "prediction": "Roppongi, Minato, Tokyo, Nhật Bản",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0.8805951010000399
+      },
+      "B": {
+        "prediction": "TV Asahi",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 10.4327
+      }
+    },
+    {
+      "id": "1a668d81-0622-4ff4-af93-40a891d0689b",
+      "gold": "2",
+      "baseline": {
+        "prediction": "6",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.0,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.7536
+      },
+      "irag": {
+        "prediction": "4",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.0,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 6.6255
+      },
+      "A": {
+        "prediction": "4",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.0,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.0,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 22.4091
+      }
+    },
+    {
+      "id": "bc0aa0e8-26e8-4436-a172-dd9c9b2d221b",
+      "gold": "Virginia",
+      "baseline": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 0.6402
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 21.0069
+      },
+      "A": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 0.9277081889999863
+      },
+      "B": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 0
+      }
+    },
+    {
+      "id": "368dc592-1641-48fb-b5f2-d6303aac08ee",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.3375
+      },
+      "irag": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 8.1568
+      },
+      "A": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 4.2183
+      }
+    },
+    {
+      "id": "f4c4755f-095e-4fdf-b9dc-1034cd772ad0",
+      "gold": "Giải vô địch bóng đá thế giới các câu lạc bộ",
+      "baseline": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 0.6205
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 14.6871
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "extra_seconds": 0.7473895469999547
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 10.922
+      }
+    },
+    {
+      "id": "967f925d-d7da-4a3e-8dfa-e3fb1ac666d7",
+      "gold": "không",
+      "baseline": {
+        "prediction": "không",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.3782
+      },
+      "irag": {
+        "prediction": "không",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 11.0958
+      },
+      "A": {
+        "prediction": "không",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "không",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 8.9618
+      }
+    },
+    {
+      "id": "661fbaa7-c97d-41bf-9488-1e48f12e720a",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.3628
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 3.7785
+      },
+      "A": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0.22896206300003996
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 11.387
+      }
+    },
+    {
+      "id": "484a2440-9f5e-4c2c-b100-b48e1f6c5a39",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.5463
+      },
+      "irag": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 11.888
+      },
+      "A": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 14.7724
+      }
+    },
+    {
+      "id": "c0d820c6-143d-4f81-9db5-29be4108fef4",
+      "gold": "không",
+      "baseline": {
+        "prediction": "không",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.4685
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 6.9898
+      },
+      "A": {
+        "prediction": "không",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0.2831483109999908
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 18.6896
+      }
+    },
+    {
+      "id": "4f819661-7288-4b9c-8fdd-3b8b5d1556f2",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.3324
+      },
+      "irag": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 6.291
+      },
+      "A": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 9.5089
+      }
+    },
+    {
+      "id": "eb2bd6e3-6877-4aba-b8a1-8d62325dbc4e",
+      "gold": "thứ hai",
+      "baseline": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 0.4184
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 9.5833
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 1,
+        "extra_seconds": 0.46301495799997383
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 9.7497
+      }
+    },
+    {
+      "id": "3cb05e17-f8a1-45b9-b497-cff93128792e",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.475
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 12.1626
+      },
+      "A": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0.5656291020000026
+      },
+      "B": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 7.4211
+      }
+    },
+    {
+      "id": "258015e4-0e08-401d-911a-8a7f8a49854d",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.3713
+      },
+      "irag": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 3.8789
+      },
+      "A": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 13.636
+      }
+    },
+    {
+      "id": "be8868d4-a513-45e2-8d12-368e62d333b2",
+      "gold": "Real Madrid C.F.",
+      "baseline": {
+        "prediction": "Real Madrid",
+        "em": 0,
+        "f1": 0.6666666666666666,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.4919
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 7.6746
+      },
+      "A": {
+        "prediction": "Real Madrid",
+        "em": 0,
+        "f1": 0.6666666666666666,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0.4283258450000176
+      },
+      "B": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 16.1401
+      }
+    },
+    {
+      "id": "755139c8-d3df-417b-8249-3ebb32d401ef",
+      "gold": "26",
+      "baseline": {
+        "prediction": "26",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.4491
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 7.9504
+      },
+      "A": {
+        "prediction": "26",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0.3418449600000031
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 13.8647
+      }
+    },
+    {
+      "id": "4f908b5e-ad66-4628-8a3b-11900176e666",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 0.4034
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 7.3003
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "extra_seconds": 0.4259368450000238
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 4.4845
+      }
+    },
+    {
+      "id": "8f65b799-885f-4ac1-87ab-0e97b1473bce",
+      "gold": "55",
+      "baseline": {
+        "prediction": "55",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.332
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 2.5999
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "extra_seconds": 0.42262379900000724
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 11.0354
+      }
+    },
+    {
+      "id": "eb1d8321-ce62-4a81-9ac7-2b6be905b69f",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 0.3834
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 5.9724
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 1,
+        "extra_seconds": 0.42243377199997667
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 7.9498
+      }
+    },
+    {
+      "id": "88f24577-8615-4d1c-8732-08e2480bf307",
+      "gold": "Cambridge, Massachusetts, Hoa Kỳ",
+      "baseline": {
+        "prediction": "Harvard",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.6166
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 4.2872
+      },
+      "A": {
+        "prediction": "Palaiseau",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0.29976440400002957
+      },
+      "B": {
+        "prediction": "Harvard University",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 28.0929
+      }
+    },
+    {
+      "id": "d5fe85ab-f490-4394-84af-2b8469a73413",
+      "gold": "1995",
+      "baseline": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 0.5143
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 8.3728
+      },
+      "A": {
+        "prediction": "2007",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0.47594720200004303
+      },
+      "B": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 10.6166
+      }
+    },
+    {
+      "id": "1efef0da-0eb0-4a74-8982-e1467382e6e0",
+      "gold": "một chiếc máy hát mạ vàng",
+      "baseline": {
+        "prediction": "chiếc máy hát mạ vàng",
+        "em": 0,
+        "f1": 0.9090909090909091,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.8883
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 12.7213
+      },
+      "A": {
+        "prediction": "chiếc cúp mô phỏng một chiếc máy hát mạ vàng.",
+        "em": 0,
+        "f1": 0.75,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 1.2848274629999992
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 15.6013
+      }
+    },
+    {
+      "id": "c53ef8fc-e319-4a90-8667-95f6ebbb27e9",
+      "gold": "354.361",
+      "baseline": {
+        "prediction": "354.361",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.8411
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 13.3037
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 1,
+        "extra_seconds": 0.8091233279999983
+      },
+      "B": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 11.2752
+      }
+    },
+    {
+      "id": "6031666d-80c4-496e-9df2-78a718e64658",
+      "gold": "9",
+      "baseline": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 0.6125
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 14.2529
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "extra_seconds": 0.4844258829999717
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 11.2546
+      }
+    },
+    {
+      "id": "fbf100eb-25f0-401b-a141-3fc4ce542fdd",
+      "gold": "Columbia Records",
+      "baseline": {
+        "prediction": "Warner Bros.",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.4248
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 9.9714
+      },
+      "A": {
+        "prediction": "American Recordings",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0.2951367919999939
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 7.4017
+      }
+    },
+    {
+      "id": "e74d653a-a289-4533-b9c0-8511e2f3d20a",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.4219
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 8.068
+      },
+      "A": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0.3612713609999787
+      },
+      "B": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 8.3414
+      }
+    },
+    {
+      "id": "6bf46dd7-5781-4934-a483-f38a6776530a",
+      "gold": "Los Angeles",
+      "baseline": {
+        "prediction": "Newark, New Jersey",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.0,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.4531
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.0,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 8.9423
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.0,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "extra_seconds": 0.47076974800000926
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.0,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 8.2487
+      }
+    },
+    {
+      "id": "f1fe12a9-ecfd-401f-9c87-2d4ba761c32d",
+      "gold": "1582",
+      "baseline": {
+        "prediction": "1929",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.9054
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 19.9187
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "extra_seconds": 0.9339196380000203
+      },
+      "B": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 23.5739
+      }
+    },
+    {
+      "id": "d6d60abf-10b1-418f-bcec-7a2f84251b1f",
+      "gold": "Thuyết Truman",
+      "baseline": {
+        "prediction": "Học thuyết Truman",
+        "em": 0,
+        "f1": 0.8,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.3711
+      },
+      "irag": {
+        "prediction": "Học thuyết Truman",
+        "em": 0,
+        "f1": 0.8,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 13.4082
+      },
+      "A": {
+        "prediction": "Học thuyết Truman",
+        "em": 0,
+        "f1": 0.8,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "Học thuyết Truman",
+        "em": 0,
+        "f1": 0.8,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 4.8989
+      }
+    },
+    {
+      "id": "fa396c3b-9310-4dbd-951e-f48bde285659",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.4474
+      },
+      "irag": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 9.4094
+      },
+      "A": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 18.4455
+      }
+    },
+    {
+      "id": "7ca29a00-1e13-4f7a-bc0c-d6df1a06e509",
+      "gold": "Ý",
+      "baseline": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 0.4618
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 26.4205
+      },
+      "A": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 0.7285689210000328
+      },
+      "B": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 0
+      }
+    },
+    {
+      "id": "5bbde15c-8698-4762-b9d7-224cee9a2129",
+      "gold": "Robert I",
+      "baseline": {
+        "prediction": "vua Robert I của Pháp",
+        "em": 0,
+        "f1": 0.5714285714285714,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.553
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 7.579
+      },
+      "A": {
+        "prediction": "vua Robert I của Pháp",
+        "em": 0,
+        "f1": 0.5714285714285714,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0.5461469579999516
+      },
+      "B": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 12.6003
+      }
+    },
+    {
+      "id": "c3f27eff-631f-42ca-ab51-74622d865066",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.2949
+      },
+      "irag": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 16.7545
+      },
+      "A": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 0
+      }
+    },
+    {
+      "id": "4b982bea-9b7c-4447-9cfe-766bb658de9c",
+      "gold": "Interscope Records",
+      "baseline": {
+        "prediction": "Interscope",
+        "em": 0,
+        "f1": 0.6666666666666666,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.4216
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 7.1253
+      },
+      "A": {
+        "prediction": "Interscope Records",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0.4671527930000252
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 11.926
+      }
+    },
+    {
+      "id": "662b934b-a5ef-46d1-aa1d-ec64343e4988",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.2789
+      },
+      "irag": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 9.8578
+      },
+      "A": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "đúng",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 0
+      }
+    },
+    {
+      "id": "54e213e5-4bae-4888-aeac-1016d497ab5e",
+      "gold": "13 tháng 9 năm 1997",
+      "baseline": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 0.5339
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 15.8462
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 0.7595751229999905
+      },
+      "B": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 0
+      }
+    },
+    {
+      "id": "cd58809e-c07c-4561-afc0-938592f4214c",
+      "gold": "Philip Warren Anderson",
+      "baseline": {
+        "prediction": "Philip Warren Anderson",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.3766
+      },
+      "irag": {
+        "prediction": "Philip Warren Anderson",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "seconds": 7.5814
+      },
+      "A": {
+        "prediction": "Philip Warren Anderson",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "Philip Warren Anderson",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 9.7321
+      }
+    },
+    {
+      "id": "0788713c-c92a-405c-a0f1-ba83ea87494a",
+      "gold": "không",
+      "baseline": {
+        "prediction": "không",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.2853
+      },
+      "irag": {
+        "prediction": "không",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 12.9277
+      },
+      "A": {
+        "prediction": "không",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 0
+      },
+      "B": {
+        "prediction": "không",
+        "em": 1,
+        "f1": 1.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "extra_seconds": 0
+      }
+    },
+    {
+      "id": "6338e0e6-c5b3-4120-8b00-20e8f076206f",
+      "gold": "New York",
+      "baseline": {
+        "prediction": "Barnard",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.7413
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 15.2123
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "extra_seconds": 0.7871859100000052
+      },
+      "B": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 16.7771
+      }
+    },
+    {
+      "id": "33fb23ac-6a9c-4f60-9c15-6d7e78c184b3",
+      "gold": "Cộng hoà Pháp",
+      "baseline": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "seconds": 0.3662
+      },
+      "irag": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 4.1139
+      },
+      "A": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "extra_seconds": 0.41641026500002454
+      },
+      "B": {
+        "prediction": "Không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 1.0,
+        "both": 1,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 7.37
+      }
+    },
+    {
+      "id": "12d570a7-3d64-4a40-94e8-19d1a3e6cf55",
+      "gold": "đúng",
+      "baseline": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 0,
+        "seconds": 0.3302
+      },
+      "irag": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 1,
+        "seconds": 4.995
+      },
+      "A": {
+        "prediction": "không",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 2,
+        "abstain": 0,
+        "extra_seconds": 0.3024944360000177
+      },
+      "B": {
+        "prediction": "không đủ thông tin",
+        "em": 0,
+        "f1": 0.0,
+        "title_recall": 0.5,
+        "both": 0,
+        "passages": 4,
+        "abstain": 1,
+        "extra_seconds": 10.3356
+      }
+    }
+  ]
+}

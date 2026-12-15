@@ -1,0 +1,3227 @@
+[
+  {
+    "id": "8a1ae65b-00da-4edf-b066-ff4eae6d4b6d",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "Theodore Roosevelt",
+        "sent_id": 0,
+        "text": "Theodore Roosevelt, Jr. (27 tháng 10 năm 1858 – 6 tháng 1 năm 1919), còn được gọi là T.R. hay Teddy, là một chính khách, chính trị gia, nhà bảo tồn học, người theo chủ nghĩa tự nhiên, nhà văn, và là Tổng thống thứ 26 của Hoa Kỳ tại nhiệm từ năm 1901 đến 1909."
+      },
+      {
+        "title": "Nicky Butt",
+        "sent_id": 0,
+        "text": "Nicholas \"Nicky\" Butt (sinh ngày 21 tháng 1 năm 1975) là một cựu cầu thủ bóng đá người Anh từng chơi chủ yếu ở vị trí tiền vệ phòng ngự."
+      }
+    ]
+  },
+  {
+    "id": "7449d049-0252-4692-9da0-7f2446abe3ca",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "Roberto Firmino",
+        "sent_id": 0,
+        "text": "Roberto Firmino Barbosa de Oliveira (sinh ngày 2 tháng 10 năm 1991) là cầu thủ bóng đá người Brasil hiện đang chơi ở vị trí tiền đạo cho câu lạc bộ bóng đá Anh Liverpool và đội tuyển Brasil."
+      },
+      {
+        "title": "Liverpool",
+        "sent_id": 5,
+        "text": "Thành phố cũng có hai câu lạc bộ bóng đá nổi tiếng thế giới là Liverpool và Everton."
+      }
+    ]
+  },
+  {
+    "id": "a01746b9-0d9d-475d-8b6a-27fb1e9a72d6",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "Stanley Rous",
+        "sent_id": 0,
+        "text": "Sir Stanley Ford Rous, CBE (25 tháng 4 năm 1895 - 18 tháng 7 năm 1986) là một trọng tài quốc tế người Anh và là chủ tịch thứ sáu của FIFA từ năm 1961 đến năm 1974."
+      },
+      {
+        "title": "Anh",
+        "sent_id": 1,
+        "text": "Quốc gia này có biên giới trên bộ với Scotland về phía bắc và với Wales về phía tây."
+      }
+    ]
+  },
+  {
+    "id": "9bb2bbee-a872-4a3c-9456-fd2f5c3142f5",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Otto Hahn",
+        "sent_id": 3,
+        "text": "Ông trở thành chủ tịch cuối cùng của Hội Kaiser Wilhelm năm 1946 và là chủ tịch sáng lập của Hội Max Planck từ 1948 đến 1960."
+      },
+      {
+        "title": "Hiệp hội Max Planck",
+        "sent_id": 0,
+        "text": "Hiệp hội Max Planck vì sự Phát triển Khoa học (tiếng Đức: Max-Planck-Gesellschaft zur Förderung der Wissenschaften e. V.; viết tắt MPG) là một hiệp hội phi lợi nhuận và độc lập với chính phủ trong các viện nghiên cứu của Đức có đóng quỹ của 16 bang và liên bang của Đức."
+      }
+    ]
+  },
+  {
+    "id": "ac7ee84c-f7f0-43b3-891f-fc24411205ed",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Miley Cyrus",
+        "sent_id": 1,
+        "text": "Sau khi tham gia diễn xuất với một vài vai diễn nhỏ trong loạt phim truyền hình Doc và bộ phim Big Daddy y Big Fish thời thơ ấu, cô đã trở thành một thần tượng tuổi teen với vai chính Miley Stewart trong loạt phim truyền hình Hannah Montana đình đám trên Disney Channel vào năm 2006."
+      },
+      {
+        "title": "Disney Channel",
+        "sent_id": 0,
+        "text": "Disney Channel là một mạng lưới truyền hình vệ tinh và truyền hình cáp của Mỹ, sở hữu do Disney-ABC Television Group (thuộc công ty Walt Disney) có trụ sở tại Burbank, California."
+      }
+    ]
+  },
+  {
+    "id": "8f69926e-0916-4d10-adec-488f5689d241",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Come Together",
+        "sent_id": 0,
+        "text": "\"Come Together\" là ca khúc của The Beatles do John Lennon viết chính và Lennon-McCartney hoàn thành."
+      },
+      {
+        "title": "The Beatles",
+        "sent_id": 7,
+        "text": "Khi sự nổi tiếng của họ ngày càng trở nên cuồng nhiệt với cộng đồng người hâm mộ được mệnh danh là \"Beatlemania\", ban nhạc được đặt cho biệt danh \"Fab Four\" (Tứ quái), với Epstein, Martin và các người khác trong đoàn quản lý của ban nhạc đôi khi được đặt cho danh hiệu không chính thức là \"Beatle thứ năm\"."
+      }
+    ]
+  },
+  {
+    "id": "8fa23ad4-c9ff-46a4-99b9-975486379002",
+    "answer": "Quỷ đỏ",
+    "evidence": [
+      {
+        "title": "Fabien Barthez",
+        "sent_id": 1,
+        "text": "Ông đã từng đoạt một số huy chương khi chơi ở vị trí thủ môn cho Marseille, Manchester United và cùng với đội tuyển bóng đá quốc gia Pháp giành chức vô địch tại World Cup 1998, Euro 2000 và lọt vào trận chung kết World Cup 2006."
+      },
+      {
+        "title": "Manchester United F.C.",
+        "sent_id": 0,
+        "text": "Câu lạc bộ bóng đá Manchester United (tiếng Anh: Manchester United Football Club, hay ngắn gọn là MU hay Man Utd) là một câu lạc bộ bóng đá chuyên nghiệp có trụ sở tại Old Trafford, Đại Manchester, Anh."
+      },
+      {
+        "title": "Manchester United F.C.",
+        "sent_id": 2,
+        "text": "Với biệt danh \"Quỷ Đỏ\", câu lạc bộ được thành lập dưới tên Newton Heath LYR Football Club vào năm 1878, đổi tên thành Manchester United vào năm 1902 và chuyển đến sân vận động hiện tại, Old Trafford, vào năm 1910."
+      }
+    ]
+  },
+  {
+    "id": "bfba38fa-d007-47fc-a06c-655ee1f18784",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Juan Cuadrado",
+        "sent_id": 0,
+        "text": "Juan Guillermo Cuadrado Bello (sinh ngày 26 tháng 5 năm 1988) là cầu thủ bóng đá người Colombia thi đấu ở vị trí tiền vệ cánh cho câu lạc bộ Juventus và Đội tuyển bóng đá quốc gia Colombia."
+      },
+      {
+        "title": "Julia Roberts",
+        "sent_id": 0,
+        "text": "Julia Fiona Roberts (sinh ngày 28 tháng 10 năm 1967) là nữ diễn viên và nhà sản xuất người Mỹ."
+      }
+    ]
+  },
+  {
+    "id": "36421ba6-edef-4976-864e-78373eb3b681",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Mohamed Salah",
+        "sent_id": 0,
+        "text": "Mohamed Salah Ghaly (tiếng Ả Rập:محمد صلاح غالي) (sinh ngày 15 tháng 6 năm 1992), hay cũng được biết đến với tên ngắn gọn  Mo Salah, là một cầu thủ bóng đá chuyên nghiệp người Ai Cập hiện đang chơi ở vị trí tiền đạo cho câu lạc bộ Liverpool  và là thành viên của Đội tuyển bóng đá quốc gia Ai Cập."
+      },
+      {
+        "title": "Kamala Harris",
+        "sent_id": 0,
+        "text": "Kamala Devi Harris ( () KAH-mə-lə-_-DAY; sinh ngày 20 tháng 10 năm 1964) là một chính trị gia và luật sư người Mỹ, phó tổng thống thứ 49 và là đương nhiệm của Hoa Kỳ."
+      }
+    ]
+  },
+  {
+    "id": "b307c8d9-0362-4bf8-ab69-e9a9cbff9f19",
+    "answer": "1918",
+    "evidence": [
+      {
+        "title": "Murray Gell-Mann",
+        "sent_id": 3,
+        "text": "Ông khám phá ra lý thuyết V-A của các neutrino chiral cùng với nhà vật lý Richard Feynman."
+      },
+      {
+        "title": "Richard Feynman",
+        "sent_id": 0,
+        "text": "Richard Phillips Feynman (; 11 tháng 5 năm 1918 – 15 tháng 2 năm 1988) là một nhà vật lý lý thuyết người Mỹ được biết đến với công trình về phương pháp tích phân đường trong cơ học lượng tử, lý thuyết điện động lực học lượng tử và về tính siêu lỏng của heli lỏng, cũng như trong vật lý hạt với đề xuất của ông về mô hình parton."
+      }
+    ]
+  },
+  {
+    "id": "5df295cc-3d3e-472c-ae2b-e6eea89b8f32",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Chelsea F.C.",
+        "sent_id": 0,
+        "text": "Câu lạc bộ bóng đá Chelsea (tiếng Anh: Chelsea Football Club) là một câu lạc bộ bóng đá chuyên nghiệp của Anh có trụ sở tại Fulham, London."
+      },
+      {
+        "title": "Fulham",
+        "sent_id": 1,
+        "text": "Fulham nằm ở bờ trái của sông Thames, giữa Putney và Chelsea."
+      }
+    ]
+  },
+  {
+    "id": "55bbd86e-49b3-4bb4-a10c-99b2256f7dab",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Tribune Publishing",
+        "sent_id": 0,
+        "text": "Tribune Publishing Company (trước đây là Tronc, Inc.)  là một tờ báo in và công ty xuất bản truyền thông trực tuyến của Hoa Kỳ có trụ sở tại Chicago, Illinois."
+      },
+      {
+        "title": "Chicago",
+        "sent_id": 0,
+        "text": "Chicago ( () shih-KAH-goh, cũng như  shih-KAW-goh tại địa phương) là thành phố đông dân thứ ba tại Hoa Kỳ, và là thành phố đông dân nhất tiểu bang Illinois và Trung Tây Hoa Kỳ."
+      }
+    ]
+  },
+  {
+    "id": "5dab4ebc-3d85-430f-b8d8-dcd1ea488811",
+    "answer": "Manchester City F.C.",
+    "evidence": [
+      {
+        "title": "Mark Hughes",
+        "sent_id": 0,
+        "text": "Leslie Mark Hughes (sinh 1 tháng 11 năm 1963 tại Ruabon, Wrexham, Wales) là cựu tiền đạo bóng đá người xứ Wales, ông từng làm huấn luyện viên cho câu lạc bộ Manchester City, một thế lực mới tại giải Ngoại hạng Anh sau khi được sở hữu và chi mạnh tay bởi các ông chủ tỷ phú Ả Rập."
+      },
+      {
+        "title": "Manchester City F.C.",
+        "sent_id": 1,
+        "text": "Tính tới nay, Manchester City đã có 7 lần vô địch bóng đá Anh, 6 lần vô địch Cúp FA, 8 lần vô địch Cúp Liên đoàn bóng đá Anh, 6 lần vô địch Siêu cúp nước Anh và 1 lần đoạt Cúp C2 châu Âu."
+      }
+    ]
+  },
+  {
+    "id": "ea7f6fbb-8490-48fb-bb5c-312c5fa46d1a",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Jim Peebles",
+        "sent_id": 0,
+        "text": "Phillip James Edwin Peebles  (sinh ngày 25 tháng 4 năm 1935) là nhà vật lý học và nhà vũ trụ học người Mỹ gốc Canada, hiện đang là Giáo sư danh dự của Albert Einstein tại Đại học Princeton."
+      },
+      {
+        "title": "Đại học Princeton",
+        "sent_id": 1,
+        "text": "Princeton là viện đại học xếp thứ tư trong các trường và viện đại học cổ xưa nhất ở Hoa Kỳ và một trong tám trường và viện đại học của Ivy League."
+      }
+    ]
+  },
+  {
+    "id": "4c65af30-6636-498f-b03f-9ce0c245147c",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Kitasato Shibasaburo",
+        "sent_id": 0,
+        "text": "Nam tước  Kitasato Shibasaburo (北里 柴三郎, Kitasato Shibasaburo, Bắc Lý Sài Tam Lang) (29 tháng 1 năm 1853 Kyūshū - 13 tháng 6 năm 1931) là bác sĩ và nghiên cứu gia người Nhật Bản trong ngành vi trùng học."
+      },
+      {
+        "title": "Nhật Bản",
+        "sent_id": 0,
+        "text": "Nhật Bản (Nhật: 日本, Hepburn: Nihon hoặc Nippon), trong khẩu ngữ thường được gọi tắt là Nhật, tên đầy đủ là Nhật Bản Quốc (日本国), là một quốc gia và đảo quốc có chủ quyền nằm ở khu vực Đông Á, tọa lạc trên biển Thái Bình Dương."
+      }
+    ]
+  },
+  {
+    "id": "1bd978be-5fa3-4656-984d-ccb2de8ddf7e",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Stripped World Tour",
+        "sent_id": 0,
+        "text": "Stripped World Tour là chuyến lưu diễn thứ ba của ca sĩ người Mỹ Christina Aguilera."
+      },
+      {
+        "title": "Stripped World Tour",
+        "sent_id": 1,
+        "text": "Đây là chuyến lưu diễn tiếp nối chuyến Justified/Stripped Tour cùng Justin Timberlake."
+      },
+      {
+        "title": "Justified/Stripped Tour",
+        "sent_id": 0,
+        "text": "The Justified/Stripped Tour là chuyến lưu diễn của hai ca sĩ/nhạc sĩ người Mỹ Christina Aguilera và Justin Timberlake."
+      }
+    ]
+  },
+  {
+    "id": "a0ebaa90-e33f-4288-88b2-3a28ceda41fe",
+    "answer": "Có",
+    "evidence": [
+      {
+        "title": "Học viện Karolinska",
+        "sent_id": 0,
+        "text": "Học viện Karolinska (tiếng Thụy Điển: Karolinska Institutet) là một trong các trường đại học y khoa lớn nhất châu Âu."
+      },
+      {
+        "title": "Thụy Điển",
+        "sent_id": 0,
+        "text": "Thụy Điển (tiếng Thụy Điển: Sverige), tên chính thức là Vương quốc Thụy Điển (tiếng Thụy Điển: Konungariket Sverige), là một quốc gia ở Bắc Âu, giáp Na Uy ở phía Tây và Phần Lan ở phía Đông Bắc, nối với Đan Mạch bằng cầu Öresund ở phía Nam, phần biên giới còn lại giáp Biển Baltic và Biển Kattegat."
+      }
+    ]
+  },
+  {
+    "id": "09ca18f1-a9ed-4fc4-a3c0-fc38ac961801",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Rutherford B. Hayes",
+        "sent_id": 0,
+        "text": "Rutherford Birchard Hayes (4 tháng 10 năm 1822 - 17 tháng 1 năm 1893) là tổng thống thứ 19 của Hoa Kỳ từ năm 1877 đến năm 1881, và từng là dân biểu của Hạ viện Hoa Kỳ và Thống đốc bang Ohio."
+      },
+      {
+        "title": "Hoa Kỳ",
+        "sent_id": 2,
+        "text": "Hoa Kỳ nằm giữa Bắc Mỹ, giáp biển Thái Bình Dương ở phía tây, Đại Tây Dương ở phía đông, Canada ở phía bắc và México ở phía nam."
+      }
+    ]
+  },
+  {
+    "id": "145bc61f-236c-4da5-9713-5b7eb09ff27e",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Geri Halliwell",
+        "sent_id": 1,
+        "text": "Halliwell nổi tiếng từ những năm 1990 với biệt danh Ginger Spice trong nhóm nhạc nữ Spice Girls."
+      },
+      {
+        "title": "Spice Girls",
+        "sent_id": 0,
+        "text": "Spice Girls là một nhóm nhạc nữ mang phong cách pop nổi tiếng của nước Anh, nhóm được thành lập vào năm 1994."
+      }
+    ]
+  },
+  {
+    "id": "d53827fa-b293-45fa-920d-f4a5dce56c62",
+    "answer": "Greta Garbo",
+    "evidence": [
+      {
+        "title": "Joan Crawford",
+        "sent_id": 2,
+        "text": "Ở thập niên 30, tên tuổi Crawford sánh ngang với những ngôi sao cùng thời của MGM như Norma Shearer và Greta Garbo."
+      },
+      {
+        "title": "Greta Garbo",
+        "sent_id": 0,
+        "text": "Greta Garbo (18 tháng 9 năm 1905 - 15 tháng 4 năm 1990) là một diễn viên người Mỹ gốc Thụy Điển và là một trong những diễn viên nổi tiếng nhất trong thời kỳ vàng son của Hollywood."
+      }
+    ]
+  },
+  {
+    "id": "27dbd5fb-392a-4f78-91eb-2b14626da49b",
+    "answer": "Skelleftehamn",
+    "evidence": [
+      {
+        "title": "David Fincher",
+        "sent_id": 2,
+        "text": "Tác phẩm mới nhất của ông là The Girl with the Dragon Tattoo, được chuyển thể từ tiểu thuyết cùng tên của nhà văn Thụy Điển Stieg Larsson."
+      },
+      {
+        "title": "Stieg Larsson",
+        "sent_id": 0,
+        "text": "Karl Stig-Erland Larsson (15/8/1954-9/11/2004) là một nhà báo và nhà văn Thụy Điển, sinh tại Skelleftehamn ở bên ngoài Skellefteå."
+      }
+    ]
+  },
+  {
+    "id": "5fc50a78-36a8-48b8-aeb4-fe64a391e8b3",
+    "answer": "Na Uy",
+    "evidence": [
+      {
+        "title": "Tomas Lindahl",
+        "sent_id": 0,
+        "text": "Tomas Robert Lindahl (sinh ngày 28 tháng 1 năm 1938) là một nhà khoa học người Thụy Điển chuyên về nghiên cứu ung thư."
+      },
+      {
+        "title": "Thụy Điển",
+        "sent_id": 0,
+        "text": "Thụy Điển (tiếng Thụy Điển: Sverige), tên chính thức là Vương quốc Thụy Điển (tiếng Thụy Điển: Konungariket Sverige), là một quốc gia ở Bắc Âu, giáp Na Uy ở phía Tây và Phần Lan ở phía Đông Bắc, nối với Đan Mạch bằng cầu Öresund ở phía Nam, phần biên giới còn lại giáp Biển Baltic và Biển Kattegat."
+      }
+    ]
+  },
+  {
+    "id": "ad53a71a-27d4-4934-bc08-9545e0436591",
+    "answer": "Barry, Robin và Maurice Gibb",
+    "evidence": [
+      {
+        "title": "Barry Gibb",
+        "sent_id": 1,
+        "text": "Ông là thành viên sáng lập (cùng với các em mình Robin và Maurice) của ban nhạc Bee Gees, một trong các ban nhạc thành công về tài chính và được đánh giá cao nhất trong lịch sử."
+      },
+      {
+        "title": "Bee Gees",
+        "sent_id": 0,
+        "text": "Bee Gees là một nhóm nhạc được thành lập vào năm 1958, bao gồm 3 anh em Barry, Robin và Maurice Gibb."
+      }
+    ]
+  },
+  {
+    "id": "c32dc72a-8557-4672-a02b-1402ba8fc416",
+    "answer": "1",
+    "evidence": [
+      {
+        "title": "James Madison",
+        "sent_id": 0,
+        "text": "James Madison Jr. (16 tháng 3 năm 1751 - 28 tháng 6 năm 1836) là một chính khách và là tổng thống thứ 4 của Hoa Kỳ, với nhiệm kỳ tổng thống từ năm 1809 cho đến năm 1817."
+      },
+      {
+        "title": "Hoa Kỳ",
+        "sent_id": 1,
+        "text": "Quốc gia này nằm tại Tây Bán cầu, lãnh thổ bao gồm 50 tiểu bang và 1 đặc khu liên bang (trong đó có 48 tiểu bang lục địa), thủ đô là Washington, D.C., thành phố lớn nhất là New York."
+      }
+    ]
+  },
+  {
+    "id": "421b19f4-d0c5-406b-850d-614a840a8628",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Ben Affleck",
+        "sent_id": 2,
+        "text": "Affleck đã tham dự khá nhiều bộ phim có kinh phí lớn, ví dụ như Armageddon, Trân Châu Cảng, Changing Lanes, The Sum of All Fears và Daredevil."
+      },
+      {
+        "title": "Trân Châu Cảng",
+        "sent_id": 2,
+        "text": "Tại đây diễn ra cuộc chiến nổi tiếng giữa Đế quốc Nhật Bản và Hoa Kỳ - trận Trân Châu Cảng - ngày 7 tháng 12 năm 1941, trận chiến này đã khởi đầu cho việc Mỹ tham gia Chiến tranh thế giới thứ hai."
+      }
+    ]
+  },
+  {
+    "id": "d1d85fa6-4f59-43d9-936c-81331e1cdc87",
+    "answer": "vai chính",
+    "evidence": [
+      {
+        "title": "Josh Radnor",
+        "sent_id": 1,
+        "text": "Anh được biết đến rộng rãi nhờ vai diễn Ted Mosby trong bộ phim hài kịch tình huống nổi tiếng từng thắng Giải Emmy của kênh CBS - How I Met Your Mother."
+      },
+      {
+        "title": "Ted Mosby",
+        "sent_id": 0,
+        "text": "Theodore Evelyn \"Ted\" Mosby là một nhân vật hư cấu và là vai chính trong bộ phim truyền hình hài kịch tình huống của Hoa Kỳ How I Met Your Mother, do Josh Radnor thủ vai."
+      }
+    ]
+  },
+  {
+    "id": "3185ea61-dbca-40e5-8b47-b490b04ca9dc",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "Theodore William Richards",
+        "sent_id": 0,
+        "text": "Theodore William Richards (sinh 31 tháng 1 năm 1868 - mất năm 1928) là một nhà hóa học Hoa Kỳ."
+      },
+      {
+        "title": "Hoa Kỳ",
+        "sent_id": 2,
+        "text": "Hoa Kỳ nằm giữa Bắc Mỹ, giáp biển Thái Bình Dương ở phía tây, Đại Tây Dương ở phía đông, Canada ở phía bắc và México ở phía nam."
+      }
+    ]
+  },
+  {
+    "id": "9bc5dae2-f7ce-499f-9cf6-d60a1ce62ae3",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Frits Zernike",
+        "sent_id": 0,
+        "text": "Frits Zernike (1888-1966) là nhà vật lý người Hà Lan."
+      },
+      {
+        "title": "Hà Lan",
+        "sent_id": 8,
+        "text": "Hà Lan có mật độ dân số trên 400 người/km², nếu không tính mặt nước thì sẽ hơn 500 người/km², thuộc vào hàng các quốc gia có mật độ dân số dày đặc nhất thế giới."
+      }
+    ]
+  },
+  {
+    "id": "be8be2ff-d516-4d87-88cc-b8cb9e3ccc69",
+    "answer": "Cúp FA",
+    "evidence": [
+      {
+        "title": "Patrick Vieira",
+        "sent_id": 2,
+        "text": "Anh đã từng đeo băng đội trưởng và cùng Arsenal giành được 3 chức vô địch ngoại hạng Anh và 4 Cúp FA."
+      },
+      {
+        "title": "Cúp FA",
+        "sent_id": 2,
+        "text": "Nó được tổ chức và được đặt theo tên của Liên đoàn bóng đá Anh (FA)."
+      }
+    ]
+  },
+  {
+    "id": "705d7d14-9016-4328-a98b-ecaaadf87f7e",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Fujiko Fujio",
+        "sent_id": 0,
+        "text": "Fujiko Fujio (藤子 不二雄 (Đằng Tử Bất Nhị Hùng), ふじこ ふじお, IPA: /ɸɯdʒiko ɸɯdʒio/) là bút danh chung của hai nghệ sĩ manga Nhật Bản, người Việt gọi là Ông Hai Phú hay Ông Phú Sĩ."
+      },
+      {
+        "title": "Nhật Bản",
+        "sent_id": 0,
+        "text": "Nhật Bản (Nhật: 日本, Hepburn: Nihon hoặc Nippon), trong khẩu ngữ thường được gọi tắt là Nhật, tên đầy đủ là Nhật Bản Quốc (日本国), là một quốc gia và đảo quốc có chủ quyền nằm ở khu vực Đông Á, tọa lạc trên biển Thái Bình Dương."
+      }
+    ]
+  },
+  {
+    "id": "da52c5d5-7f70-4d15-8e06-fc4d8060be67",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Just Fontaine",
+        "sent_id": 0,
+        "text": "Just Fontaine (sinh 18 tháng 8 năm 1933 tại Marrakech, Maroc thuộc Pháp) là cựu cầu thủ bóng đá Pháp."
+      },
+      {
+        "title": "Javier Saviola",
+        "sent_id": 0,
+        "text": "Javier Pedro Saviola Fernández (phát âm tiếng Tây Ban Nha: [xaˈβjeɾ ˈpeðɾo saˈβjola feɾˈnandes]; sinh ngày 11 tháng 12 năm 1981) là một cựu cầu thủ bóng đá Argentina thi đấu ở vị trí tiền đạo."
+      }
+    ]
+  },
+  {
+    "id": "cd2c0fed-db0f-46b8-9fd6-e5718dacfd06",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "James Monroe",
+        "sent_id": 0,
+        "text": "James Monroe (28 tháng 4 năm 1758 - 4 tháng 7 năm 1831) là tổng thống thứ 5 của Hoa Kỳ (1817-1825), và người thứ tư thuộc tiểu bang Virginia giữ nhiệm kỳ tổng thống."
+      },
+      {
+        "title": "Just Fontaine",
+        "sent_id": 0,
+        "text": "Just Fontaine (sinh 18 tháng 8 năm 1933 tại Marrakech, Maroc thuộc Pháp) là cựu cầu thủ bóng đá Pháp."
+      }
+    ]
+  },
+  {
+    "id": "4fff9094-6c04-43f9-a72f-5d506d56e102",
+    "answer": "2",
+    "evidence": [
+      {
+        "title": "Claudio Bravo",
+        "sent_id": 1,
+        "text": "Anh dành phần lớn sự nghiệp cầu thủ của mình chơi cho câu lạc bộ Real Sociedad ở Tây Ban Nha, tham gia 237 trận đấu chính thức."
+      },
+      {
+        "title": "Real Sociedad",
+        "sent_id": 2,
+        "text": "Real Sociedad giành danh hiệu vô địch La Liga 2 lần vào mùa giải 1980-1981 và 1981–1982 và kết thúc ở vị trí á quân mùa giải 2002-2003."
+      }
+    ]
+  },
+  {
+    "id": "12af79fd-6b9e-4605-8d9b-cd1abd151247",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Lionel Messi",
+        "sent_id": 2,
+        "text": "Trước khi rời câu lạc bộ vào năm 2021, anh đã cống hiến toàn bộ sự nghiệp của mình cho Barcelona, tại đây anh đã giành được kỷ lục 35 danh hiệu cấp câu lạc bộ, bao gồm 10 chức vô địch La Liga, 7 Copa del Rey và 4 UEFA Champions League."
+      },
+      {
+        "title": "UEFA Champions League",
+        "sent_id": 0,
+        "text": "UEFA Champions League (viết tắt là UCL, còn được biết đến với tên gọi Cúp C1 châu Âu) là một giải đấu bóng đá cấp câu lạc bộ thường niên được tổ chức bởi Liên đoàn bóng đá châu Âu (UEFA) dành cho các câu lạc bộ có thứ hạng cao tại các giải vô địch quốc gia châu Âu."
+      }
+    ]
+  },
+  {
+    "id": "7e3b79de-a29d-41a0-ba88-e1f3e1427c22",
+    "answer": "7",
+    "evidence": [
+      {
+        "title": "Villa Park",
+        "sent_id": 2,
+        "text": "Đây là sân nhà của câu lạc bộ Premier League Aston Villa kể từ năm 1897."
+      },
+      {
+        "title": "Aston Villa F.C.",
+        "sent_id": 5,
+        "text": "Họ cũng vô địch Football League First Division 7 lần, Cúp FA 7 lần, Cúp Liên đoàn 5 lần và Siêu cúp bóng đá châu Âu 1 lần."
+      }
+    ]
+  },
+  {
+    "id": "3a5ce475-e3d0-4196-951d-4ce963acfbd3",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Saturday Night Fever (nhạc phim)",
+        "sent_id": 1,
+        "text": "Nó được phát hành vào ngày 15 tháng 11 năm 1977, với phần lớn những bài hát được sáng tác và trình diễn bởi the Bee Gees."
+      },
+      {
+        "title": "Bee Gees",
+        "sent_id": 0,
+        "text": "Bee Gees là một nhóm nhạc được thành lập vào năm 1958, bao gồm 3 anh em Barry, Robin và Maurice Gibb."
+      }
+    ]
+  },
+  {
+    "id": "3dd411b8-b758-448e-b2a5-cc99aa478e32",
+    "answer": "Trường Phù thủy và Pháp sư Hogwarts nước Anh",
+    "evidence": [
+      {
+        "title": "Severus Snape",
+        "sent_id": 0,
+        "text": "Severus Tobias Snape là một nhân vật hư cấu trong bộ tiểu thuyết dài 7 tập Harry Potter của nữ nhà văn Anh Quốc J. K. Rowling."
+      },
+      {
+        "title": "Harry Potter",
+        "sent_id": 1,
+        "text": "Bộ truyện viết về những cuộc phiêu lưu phù thủy của cậu bé Harry Potter cùng hai người bạn thân là Ronald Weasley và Hermione Granger, lấy bối cảnh tại Trường Phù thủy và Pháp sư Hogwarts nước Anh."
+      }
+    ]
+  },
+  {
+    "id": "369069c0-9336-439a-bef8-44324d4c5c62",
+    "answer": "Nhật Bản",
+    "evidence": [
+      {
+        "title": "Sport Ranger",
+        "sent_id": 0,
+        "text": "Squadron Sport Ranger (Thai: ขบวนการ ปอร์ตเรนเจอร์ - Kà-buan Gaan Sà-bpordtà Renje) là chương trình truyền hình siêu anh hùng người đóng tương tự như Super Sentai của Nhật Bản và Power Rangers của Mỹ."
+      },
+      {
+        "title": "Nhật Bản",
+        "sent_id": 0,
+        "text": "Nhật Bản (Nhật: 日本, Hepburn: Nihon hoặc Nippon), trong khẩu ngữ thường được gọi tắt là Nhật, tên đầy đủ là Nhật Bản Quốc (日本国), là một quốc gia và đảo quốc có chủ quyền nằm ở khu vực Đông Á, tọa lạc trên biển Thái Bình Dương."
+      }
+    ]
+  },
+  {
+    "id": "c0d7d093-eae2-41cf-93b4-1d0a4f0a52d8",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Aleksandar Kolarov",
+        "sent_id": 0,
+        "text": "Aleksandar Kolarov (tiếng Serbia: Александар Коларов, sinh ngày 10 tháng 11, năm 1985 ở Beograd, Nam Tư) là một cầu thủ bóng đá người Serbia hiện chơi ở vị trí hậu vệ trái cho câu lạc bộ Inter Milan tại Serie A. Mặc dù chơi chủ yếu ở vị trí hậu vệ trái, Kolarov có thể chơi ở trung tâm cũng như chạy chồng chéo về bên cánh trái và cú sút mạnh mẽ của mình.Sự nghiệp bóng đá của Kolarov bắt đầu trong hệ thống thanh niên Red Star Belgrade."
+      },
+      {
+        "title": "Arjen Robben",
+        "sent_id": 0,
+        "text": "Arjen Robben (phát âm tiếng Hà Lan: [ˈɑrjən ˈrɔbə(n)]  ( nghe); sinh ngày 23 tháng 01 năm 1984) là cựu cầu thủ bóng đá người Hà Lan thi đấu ở vị trí tiền vệ hoặc tiền đạo."
+      }
+    ]
+  },
+  {
+    "id": "de8c0330-bc64-429f-b7e1-19426159cb91",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Jari Litmanen",
+        "sent_id": 0,
+        "text": "Jari Olavi Litmanen (sinh ngày 20 tháng 2 năm 1971 tại Lahti) là một cầu thủ bóng đá Phần Lan hiện đã giải nghệ."
+      },
+      {
+        "title": "Phần Lan",
+        "sent_id": 1,
+        "text": "Phần Lan giáp với Thụy Điển về phía Tây, Nga về phía Đông, Na Uy về phía Bắc và Estonia về phía Nam qua Vịnh Phần Lan."
+      }
+    ]
+  },
+  {
+    "id": "ac91b7c5-2bca-4d48-82fd-b07eec678a74",
+    "answer": "Nicki Minaj",
+    "evidence": [
+      {
+        "title": "Bitch I'm Madonna",
+        "sent_id": 2,
+        "text": "Với sự tham gia góp giọng của rapper Nicki Minaj, bài hát được đồng sáng tác và sản xuất bởi Madonna, Diplo, và Sophie, với sự tham gia sáng tác của MoZella, Toby Gad, Ariel Rechtshaid và Minaj."
+      },
+      {
+        "title": "Nicki Minaj",
+        "sent_id": 0,
+        "text": "Onika Tanya Maraj (sinh ngày 8 tháng 12 năm 1982), thường được biết đến với nghệ danh Nicki Minaj, là một nữ rapper, ca sĩ, nhạc sĩ, diễn viên, người mẫu người Trinidad và Tobago."
+      },
+      {
+        "title": "Nicki Minaj",
+        "sent_id": 1,
+        "text": "Sinh ra ở quận Saint James, thành phố Port of Spain, Trinidad và Tobago và lớn lên ở quận Queens, thành phố New York, cô được công chúng biết đến rộng rãi sau khi phát hành ba mixtape từ năm 2007 đến 2009, mang tên Playtime Is Over (2007), Sucka Free (2008), và Beat Me Up Scotty (2009)."
+      }
+    ]
+  },
+  {
+    "id": "6b24f871-fbfc-49a5-b882-ce9361a7936c",
+    "answer": "Ciro Immobile",
+    "evidence": [
+      {
+        "title": "Roy Makaay",
+        "sent_id": 3,
+        "text": "Anh cũng đã giành được Copa del Rey vào năm 2002 và mùa giải tiếp theo đã được trao Chiếc giày vàng châu Âu với 29 bàn."
+      },
+      {
+        "title": "Chiếc giày vàng châu Âu",
+        "sent_id": 5,
+        "text": "Hiện tại Ciro Immobile là chủ nhân của giải thưởng này sau 36 bàn thắng ghi được tại Serie A."
+      }
+    ]
+  },
+  {
+    "id": "640e1cf7-95ed-40be-a375-d544b97f7e17",
+    "answer": "Tập đoàn ENIC ",
+    "evidence": [
+      {
+        "title": "Jimmy Greaves",
+        "sent_id": 1,
+        "text": "Ông đứng thứ 4 trong danh sách các cầu thủ Anh ghi bàn quốc tế nhiều nhất (44 bàn), là cầu thủ ghi bàn nhiều nhất lịch sử câu lạc bộ Tottenham Hotspur (266 bàn), cầu thủ ghi nhiều bàn nhất trong lịch sử hạng đấu cao nhất của Anh (357 bàn) và cũng là người ghi nhiều hat-trick (ba) cho Đội tuyển Anh hơn bất cứ ai khác."
+      },
+      {
+        "title": "Tottenham Hotspur F.C.",
+        "sent_id": 3,
+        "text": "Tập đoàn ENIC là chủ sở hữu câu lạc bộ."
+      }
+    ]
+  },
+  {
+    "id": "c162ad37-64e5-479b-b551-8f0c24bbaa11",
+    "answer": "2006",
+    "evidence": [
+      {
+        "title": "Tell Me I'm Pretty",
+        "sent_id": 0,
+        "text": "Tell Me I'm Pretty là album phòng thu thứ tư của ban nhạc rock người Mỹ Cage the Elephant, phát hành ngày 18 tháng 12 năm 2015 và được công bố trực tuyến vào 5 tháng 10 năm 2015."
+      },
+      {
+        "title": "Cage the Elephant",
+        "sent_id": 0,
+        "text": "Cage the Elephant là một ban nhạc rock người Mỹ từ Bowling Green, Kentucky, được thành lập vào năm 2006."
+      }
+    ]
+  },
+  {
+    "id": "47aff03f-66f5-40fb-ab6f-7686240f4773",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "No Angel",
+        "sent_id": 2,
+        "text": "Tính đến năm 2005, album đã bán hơn 21 triệu bản trên toàn thế giới, và trở thành album bán chạy thứ hai tại Anh trong thập niên 2000, chỉ đứng sau album Back to Bedlam của James Blunt."
+      },
+      {
+        "title": "James Blunt",
+        "sent_id": 0,
+        "text": "James Blunt (tên khai sinh James Hillier Blount; sinh ngày 22 tháng 2 năm 1974) là một ca sĩ kiêm nhạc sĩ người Anh."
+      }
+    ]
+  },
+  {
+    "id": "092bd719-c7b5-421d-b482-7a555e6203be",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Harry Styles",
+        "sent_id": 0,
+        "text": "Harry Edward Styles (/ˈharē ˈstɑɪ.əlz/) (sinh ngày 1 tháng 2, năm 1994) tại Worcestershire, Redditch, Anh, là một ca sĩ, nhạc sĩ, diễn viên người Anh, là cựu thành viên của nhóm nhạc nam One Direction."
+      },
+      {
+        "title": "John O'Shea",
+        "sent_id": 0,
+        "text": "John Francis O'Shea (sinh ngày 30 tháng 4 năm 1981) là một cựu cầu thủ bóng đá người Ireland và hiện là huấn luyện viên đội một cho Reading."
+      }
+    ]
+  },
+  {
+    "id": "c8d09dae-14f0-4a41-a419-acb4a3ae4058",
+    "answer": "1997",
+    "evidence": [
+      {
+        "title": "Kelly Rowland",
+        "sent_id": 1,
+        "text": "Cô bắt đầu sự nghiệp ca hát của mình khi vào nhóm nhạc thành công mọi thời đại Destiny's Child."
+      },
+      {
+        "title": "Destiny's Child",
+        "sent_id": 1,
+        "text": "Nhóm được thành lập năm 1997 tại Houston, Texas với tên gọi là Girl's Tyme, gồm Knowles, Rowland, LaTavia Roberson và LeToya Luckett."
+      }
+    ]
+  },
+  {
+    "id": "5f8359b7-ae4a-4edd-a393-38d598a88981",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "Javier Zanetti",
+        "sent_id": 1,
+        "text": "Anh gia nhập câu lạc bộ bóng đá Inter Milan năm 1995 và là đội trưởng câu lạc bộ này từ năm 1999 đến khi kết thúc sự nghiệp thi đấu quốc tế vào năm 2014."
+      },
+      {
+        "title": "Inter Milan",
+        "sent_id": 0,
+        "text": "Football Club Internazionale Milano S.p.A. (Công ty cổ phần Câu lạc bộ bóng đá Internazionale Milan), thường được biết đến với tên gọi tắt Internazionale, Inter Milan hay đơn giản là Inter, là một câu lạc bộ bóng đá Ý có trụ sở tại Milano, Lombardia, được thành lập ngày 9 tháng 3 năm 1908."
+      }
+    ]
+  },
+  {
+    "id": "48f7d906-ed47-47ad-a40d-2db9e4e7c8fd",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Esaki Reona",
+        "sent_id": 0,
+        "text": "Esaki Reona (江崎 玲於奈, えさき れおな) (sinh 12 tháng 3 năm 1925) là một nhà vật lý người Nhật Bản, người đã giành giải Nobel Vật lý năm 1973 cùng với Ivar Giaever và Brian David Josephson cho công trình khám phá ra hiện tượng đường hầm lượng tử."
+      },
+      {
+        "title": "Nhật Bản",
+        "sent_id": 1,
+        "text": "Quốc gia này nằm bên rìa phía đông của các biển: Nhật Bản, Hoa Đông, phía tây giáp với bán đảo Triều Tiên qua biển Nhật Bản, phía bắc giáp với vùng Viễn Đông của Liên bang Nga theo biển Okhotsk và phía nam giáp với đảo Đài Loan qua biển Hoa Đông."
+      }
+    ]
+  },
+  {
+    "id": "ea325ab3-7404-47b9-b061-ebbcdbcf0516",
+    "answer": "75",
+    "evidence": [
+      {
+        "title": "Robert Zemeckis",
+        "sent_id": 4,
+        "text": "Trong những năm 1990, ông chuyển sang đa dạng hóa kịch bản, đáng chú ý nhất là phim năm 1994 Forrest Gump, nhờ đó ông đã giành giải Oscar cho đạo diễn xuất sắc nhất."
+      },
+      {
+        "title": "Forrest Gump",
+        "sent_id": 0,
+        "text": "Forrest Gump là một bộ phim điện ảnh của Mỹ nói về cuộc đời của Forrest Gump, một người có chỉ số IQ là 75."
+      }
+    ]
+  },
+  {
+    "id": "6d26a74b-6548-48ce-987b-84a24e68866c",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Henry Wilson",
+        "sent_id": 0,
+        "text": "Henry Wilson (tên khai sinh là Jeremiah Jones Colbath; 16 tháng 2 năm 1812 – 22 tháng 11 năm 1875) là Phó Tổng thống thứ 18 của Hoa Kỳ (1873-75) và là Thượng Nghị sĩ từ Massachusetts (1855-73)."
+      },
+      {
+        "title": "Herbie Hancock",
+        "sent_id": 0,
+        "text": "Herbert Jeffrey Hancock (sinh ngày 12 tháng 4 năm 1940) là nghệ sĩ piano, nhạc sĩ, nhà sản xuất thu âm và diễn viên người Mỹ."
+      }
+    ]
+  },
+  {
+    "id": "4964d51a-a81b-445d-bcc9-493e3f1d035f",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Christian Fuchs",
+        "sent_id": 0,
+        "text": "Christian Fuchs (phát âm tiếng Đức: [ˈkʁis.ti̯an ˈfʊks]: sinh ngày 7 tháng 4 năm 1986) là cầu thủ bóng đá người Áo thi đấu ở vị trí hậu vệ cánh trái cho câu lạc bộ Charlotte Independence theo dạng cho mượn từ câu lạc bộ đang thi đấu ở giải Giải bóng đá nhà nghề Mỹ Charlotte FC."
+      },
+      {
+        "title": "Paolo Maldini",
+        "sent_id": 0,
+        "text": "Paolo Cesare Maldini (sinh ngày 26 tháng 6 năm 1968 tại Milano, Ý) là một cựu cầu thủ bóng đá người Ý."
+      }
+    ]
+  },
+  {
+    "id": "34f4fed0-3c6a-4272-ba4e-636f383a32b6",
+    "answer": "1796",
+    "evidence": [
+      {
+        "title": "Wes Craven",
+        "sent_id": 2,
+        "text": "Ông sống những năm đầu đời tại Cleveland, Ohio."
+      },
+      {
+        "title": "Cleveland",
+        "sent_id": 2,
+        "text": "Nó được thành lập vào năm 1796 gần cửa sông Cuyahoga và trở thành trung tâm sản xuất vì nằm ở nơi mà nhiều kênh và đường sắt gặp nhau."
+      }
+    ]
+  },
+  {
+    "id": "0080f208-0659-4de2-85f6-09acfb8f278d",
+    "answer": "cuối Đệ Nhị Đế quốc Pháp",
+    "evidence": [
+      {
+        "title": "Jean Casimir-Perier",
+        "sent_id": 2,
+        "text": "Ông là tổng thống Đệ tam Cộng hòa Pháp từ ngày 27 tháng 6 năm 1894 đến 16 tháng 1 năm 1895, khi ông từ chức khi chưa hết nhiệm kỳ tổng thống."
+      },
+      {
+        "title": "Đệ Tam Cộng hòa Pháp",
+        "sent_id": 0,
+        "text": "Đệ Tam Cộng hòa Pháp (tiếng Pháp: la Troisième République, đôi khi còn được viết là la IIIe République) là Chính thể cộng hòa của Pháp tồn tại từ cuối Đệ Nhị Đế quốc Pháp được thành lập sau thất bại của Louis-Napoloén trong Chiến tranh Pháp - Phổ năm 1870 đến khi xuất hiện Chế độ Vichy trên đất Pháp sau cuộc xâm lược Pháp của Đệ Tam đế chế Đức năm 1940."
+      }
+    ]
+  },
+  {
+    "id": "61069fa8-1f47-471a-a816-c78e2bcc704c",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Giuseppe Bergomi",
+        "sent_id": 0,
+        "text": "Giuseppe Bergomi (sinh 22 tháng 12 năm 1963 tại Milan) là một cựu cầu thủ bóng đá người Ý, người đã dành cả sự nghiệp thi đấu của mình cho câu lạc bộ Inter Milan."
+      },
+      {
+        "title": "Inter Milan",
+        "sent_id": 0,
+        "text": "Football Club Internazionale Milano S.p.A. (Công ty cổ phần Câu lạc bộ bóng đá Internazionale Milan), thường được biết đến với tên gọi tắt Internazionale, Inter Milan hay đơn giản là Inter, là một câu lạc bộ bóng đá Ý có trụ sở tại Milano, Lombardia, được thành lập ngày 9 tháng 3 năm 1908."
+      }
+    ]
+  },
+  {
+    "id": "cd73183c-61f7-447d-b6bd-c49a613ba6c3",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Woodrow Wilson",
+        "sent_id": 1,
+        "text": "Là một người mộ đạo Giáo hội Trưởng Lão và là nhà trí thức hàng đầu của Thời kỳ tiến bộ, ông đã làm chủ tịch của Đại học Princeton và sau đó là một thống đốc cải tổ của tiểu bang New Jersey năm 1910."
+      },
+      {
+        "title": "Đại học Princeton",
+        "sent_id": 1,
+        "text": "Princeton là viện đại học xếp thứ tư trong các trường và viện đại học cổ xưa nhất ở Hoa Kỳ và một trong tám trường và viện đại học của Ivy League."
+      }
+    ]
+  },
+  {
+    "id": "8fa78631-bf50-49da-9272-82a7cfb7606b",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Sport Ranger",
+        "sent_id": 0,
+        "text": "Squadron Sport Ranger (Thai: ขบวนการ ปอร์ตเรนเจอร์ - Kà-buan Gaan Sà-bpordtà Renje) là chương trình truyền hình siêu anh hùng người đóng tương tự như Super Sentai của Nhật Bản và Power Rangers của Mỹ."
+      },
+      {
+        "title": "Nhật Bản",
+        "sent_id": 0,
+        "text": "Nhật Bản (Nhật: 日本, Hepburn: Nihon hoặc Nippon), trong khẩu ngữ thường được gọi tắt là Nhật, tên đầy đủ là Nhật Bản Quốc (日本国), là một quốc gia và đảo quốc có chủ quyền nằm ở khu vực Đông Á, tọa lạc trên biển Thái Bình Dương."
+      }
+    ]
+  },
+  {
+    "id": "34392695-584e-44f8-979a-bc7b61d081de",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Crystal Palace F.C.",
+        "sent_id": 1,
+        "text": "Đội tiến sâu vào chung kết Cúp FA năm 1990 và chỉ chịu thua trong trận replay gặp Manchester United."
+      },
+      {
+        "title": "Manchester United F.C.",
+        "sent_id": 0,
+        "text": "Câu lạc bộ bóng đá Manchester United (tiếng Anh: Manchester United Football Club, hay ngắn gọn là MU hay Man Utd) là một câu lạc bộ bóng đá chuyên nghiệp có trụ sở tại Old Trafford, Đại Manchester, Anh."
+      }
+    ]
+  },
+  {
+    "id": "78caf49b-497c-46aa-8d2b-c350165a91c7",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Lyndon B. Johnson",
+        "sent_id": 0,
+        "text": "Lyndon Baines Johnson hay còn gọi là LBJ (phát âm tiếng Anh: ; 27 tháng 8 năm 1908 –  22 tháng 1 năm 1973) là một chính trị gia người Mỹ."
+      },
+      {
+        "title": "Roger Milla",
+        "sent_id": 0,
+        "text": "Roger Milla (tên khai sinh Albert Roger Miller, sinh 20 tháng 5 năm 1952) là cựu cầu thủ bóng đá người Cameroon, chơi ở vị trí tiền đạo."
+      }
+    ]
+  },
+  {
+    "id": "ab807b75-156d-4a16-8fe3-91b17a51f4ef",
+    "answer": "19",
+    "evidence": [
+      {
+        "title": "Anna Paquin",
+        "sent_id": 1,
+        "text": "Phim thành công đầu tiên của Paquin là phim The Piano, đã mang lại cho cô Giải Oscar cho nữ diễn viên phụ xuất sắc nhất vào năm 1994 ở tuổi 11 – người trẻ thứ nhì đoạt giải trong lịch sử."
+      },
+      {
+        "title": "The Piano",
+        "sent_id": 1,
+        "text": "Đặt bối cảnh giữa thế kỷ 19 trong một thị trấn biên giới bên bờ sông đầy bùn và ẩm ướt ở mạn biển phía tây của New Zealand, câu chuyện xoay quanh niềm đam mê chơi piano của một nghệ sĩ chơi nhạc cụ này và những cố gắng của cô để chuộc lại cây đàn sau khi nó bị bán."
+      }
+    ]
+  },
+  {
+    "id": "a67e4e09-6c14-4f73-bef1-163820519b69",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Luca Toni",
+        "sent_id": 2,
+        "text": "Trong suốt sự nghiệp của mình, Toni đã từng thi đấu cho 17 câu lạc bộ khác nhau, trong đó đáng chú ý có Palermo, Fiorentina, Bayern München, Roma, Juventus, Al Nasr và Verona."
+      },
+      {
+        "title": "FC Bayern München",
+        "sent_id": 1,
+        "text": "Câu lạc bộ này được biết đến nhiều nhất bởi đội bóng đá chuyên nghiệp đang chơi ở Bundesliga, hạng đấu cao nhất của hệ thống giải đấu bóng đá Đức, và là câu lạc bộ thành công nhất trong lịch sử bóng đá Đức, với 31 chức vô địch quốc gia và 20 cúp quốc gia, cùng với vô số danh hiệu châu Âu.Câu lạc bộ được thành lập năm 1900 bởi 11 cầu thủ bóng đá, được dẫn dắt bởi Franz John."
+      }
+    ]
+  },
+  {
+    "id": "39575c17-0412-4ecc-9b80-8fa0f00e7101",
+    "answer": "Old Trafford",
+    "evidence": [
+      {
+        "title": "Patrice Evra",
+        "sent_id": 2,
+        "text": "Anh từng là một trong những hậu vệ trái của Manchester United."
+      },
+      {
+        "title": "Manchester United F.C.",
+        "sent_id": 0,
+        "text": "Câu lạc bộ bóng đá Manchester United (tiếng Anh: Manchester United Football Club, hay ngắn gọn là MU hay Man Utd) là một câu lạc bộ bóng đá chuyên nghiệp có trụ sở tại Old Trafford, Đại Manchester, Anh."
+      }
+    ]
+  },
+  {
+    "id": "41aefc36-66b6-416d-a448-abd629e282c5",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Bobby Charlton",
+        "sent_id": 0,
+        "text": "Sir Robert \"Bobby\" Charlton (sinh ngày 11 tháng 10 năm 1937 tại Ashington, Northumberland) là cựu cầu thủ bóng đá chuyên nghiệp của Anh, người đã giành chức vô địch World Cup và danh hiệu Quả Bóng Vàng năm 1966."
+      },
+      {
+        "title": "Brian Laudrup",
+        "sent_id": 0,
+        "text": "Brian Laudrup (sinh 22 tháng 2 năm 1969 tại Viên, Áo) là một cựu cầu thủ bóng đá chuyên nghiệp người Đan Mạch, người đã cùng đội tuyển Đan Mạch giành chức vô địch Euro 1992."
+      }
+    ]
+  },
+  {
+    "id": "d1acd292-bc2e-4b65-bca7-53ee207d582e",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "A.I. – Trí tuệ nhân tạo",
+        "sent_id": 3,
+        "text": "Phim có sự tham gia của Haley Joel Osment, Jude Law, Frances O'Connor, Brendan Gleeson và William Hurt."
+      },
+      {
+        "title": "William Hurt",
+        "sent_id": 1,
+        "text": "Ông theo học diễn xuất tại trường Juilliard và bắt đầu diễn trên sân khấu vào thập niên 1970."
+      }
+    ]
+  },
+  {
+    "id": "c5d0b287-58b7-4b30-9e05-cb9257dda2ed",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Toei Company",
+        "sent_id": 0,
+        "text": "Đông Ánh Châu Thức Hội Xã (東映株式会社, Tōei Kabushiki-gaisha)(TYO: 9605, thường gọi là Toei Company) là một tập đoàn sản xuất và phân phối phim cũng như chương trình truyền hình của Nhật Bản."
+      },
+      {
+        "title": "Nhật Bản",
+        "sent_id": 1,
+        "text": "Quốc gia này nằm bên rìa phía đông của các biển: Nhật Bản, Hoa Đông, phía tây giáp với bán đảo Triều Tiên qua biển Nhật Bản, phía bắc giáp với vùng Viễn Đông của Liên bang Nga theo biển Okhotsk và phía nam giáp với đảo Đài Loan qua biển Hoa Đông."
+      }
+    ]
+  },
+  {
+    "id": "62b899c0-7fbc-4393-abf8-cb44dd8b757c",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Forest Whitaker",
+        "sent_id": 2,
+        "text": "Ông cũng đóng vai chính trong các bộ phim bom tấn như Rogue One: Câu chuyện về Chiến tranh giữa các vì sao với vai Saw Gerrera và Black Panther với vai Zuri."
+      },
+      {
+        "title": "Black Panther: Chiến binh Báo Đen",
+        "sent_id": 0,
+        "text": "Black Panther: Chiến binh Báo Đen (tiếng Anh: Black Panther) là một phim của điện ảnh Hoa Kỳ dựa trên nhân vật siêu anh hùng cùng tên của hãng Marvel Comics, sản xuất bởi Marvel Studios và phân phối bởi Walt Disney Studios Motion Pictures."
+      }
+    ]
+  },
+  {
+    "id": "723c142b-d386-4972-91cf-62bf1f0f38aa",
+    "answer": "Aston Villa F.C.",
+    "evidence": [
+      {
+        "title": "Chris Sutton",
+        "sent_id": 1,
+        "text": "Anh chơi ở vị trí Tiền đạo từ năm 1991 đến năm 2007 cho các đội bóng Norwich City, Blackburn Rovers, Chelsea, Celtic, Birmingham City và Aston Villa."
+      },
+      {
+        "title": "Aston Villa F.C.",
+        "sent_id": 2,
+        "text": "Được thành lập vào năm 1874, họ thi đấu các trận đấu sân nhà của họ tại Villa Park kể từ năm 1897."
+      }
+    ]
+  },
+  {
+    "id": "f36d6b57-1271-4c3a-a71c-90a80aef8431",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Joan Crawford",
+        "sent_id": 2,
+        "text": "Ở thập niên 30, tên tuổi Crawford sánh ngang với những ngôi sao cùng thời của MGM như Norma Shearer và Greta Garbo."
+      },
+      {
+        "title": "Norma Shearer",
+        "sent_id": 0,
+        "text": "Edith Norma Shearer (10 tháng 8 năm 1902 – 12 tháng 6 năm 1983) là một nữ diễn viên người Mỹ gốc Canada đã từng đoạt tượng vàng Oscar."
+      }
+    ]
+  },
+  {
+    "id": "265d2a7c-62eb-4a46-9b35-4be2db1822d4",
+    "answer": "Robert Galbraith",
+    "evidence": [
+      {
+        "title": "Ron Weasley",
+        "sent_id": 0,
+        "text": "Ronald Bilius Weasley là một nhân vật hư cấu trong bộ truyện Harry Potter của nữ nhà văn J. K. Rowling."
+      },
+      {
+        "title": "J. K. Rowling",
+        "sent_id": 3,
+        "text": "Bà cũng viết tiểu thuyết trinh thám hình sự dưới bút danh Robert Galbraith."
+      }
+    ]
+  },
+  {
+    "id": "47a06bb2-87b9-49ee-b93d-fb9b4239e61e",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "James Milner",
+        "sent_id": 0,
+        "text": "James Philip Milner (sinh ngày 4 tháng 1 năm 1986) là một cầu thủ bóng đá người Anh hiện đang chơi ở vị trí tiền vệ cánh hoặc tiền vệ trung tâm cho câu lạc bộ Liverpool."
+      },
+      {
+        "title": "Millard Fillmore",
+        "sent_id": 0,
+        "text": "Millard Fillmore (7 tháng 1 năm 1800 - 8 tháng 3 năm 1874) là tổng thống thứ 13 của Hoa Kỳ, giữ chức từ 1850 đến 1853, và là thành viên cuối cùng của Đảng Whig giữ cương vị Tổng thống."
+      }
+    ]
+  },
+  {
+    "id": "1e72aef3-0427-4a4b-9571-7fa1e8964972",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "Blank Space",
+        "sent_id": 1,
+        "text": "Ca khúc do Swift, Max Martin và Shellback sáng tác."
+      },
+      {
+        "title": "Max Martin",
+        "sent_id": 0,
+        "text": "Martin Karl Sandberg là nhạc sĩ kiêm nhà sản xuất nổi tiếng người Thụy Điển."
+      }
+    ]
+  },
+  {
+    "id": "18d13698-5c81-4775-a91e-42201fbed3c8",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Herbert Hoover",
+        "sent_id": 0,
+        "text": "Herbert Clark Hoover (10 tháng 8 năm 1874 - 20 tháng 10 năm 1964), là một kỹ sư, doanh nhân, chính trị gia, và làTổng thống thứ 31 của Hoa Kỳ tại nhiệm từ năm 1929 đến năm 1933."
+      },
+      {
+        "title": "David Silva",
+        "sent_id": 0,
+        "text": "David Josué Jiménez Silva (sinh ngày 8 tháng 1 năm 1986) là một cầu thủ bóng đá người Tây Ban Nha đang chơi cho câu lạc bộ của La Liga Real Sociedad."
+      }
+    ]
+  },
+  {
+    "id": "cdd53ff8-6ea1-4b11-bc07-dbbb5f9bd9f9",
+    "answer": "Châu Á",
+    "evidence": [
+      {
+        "title": "Rebel Heart Tour",
+        "sent_id": 1,
+        "text": "Chuyến lưu diễn bắt đầu vào ngày 9 tháng 9 năm 2015 tại Montreal, Canada tại Bell Centre và sẽ tiếp tục xuyên qua Bắc Mỹ, Châu Âu, Châu Á và Châu Đại Dương trước khi kết thúc tại Nhà thi đấu thể thao Allphones, Sydney vào ngày 20 tháng 3 năm 2016."
+      },
+      {
+        "title": "Châu Á",
+        "sent_id": 0,
+        "text": "Châu Á hay Á Châu nằm phần lớn ở bán cầu Bắc, có diện tích lớn nhất trong các châu lục trên thế giới."
+      }
+    ]
+  },
+  {
+    "id": "6844207d-9f7e-49e6-a7a6-5e789f259881",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Clay Aiken",
+        "sent_id": 3,
+        "text": "Kể từ đó, ông đã phát hành thêm hai album, cả hai với Decca Records: Tried and True (2010) and Steadfast (2012)."
+      },
+      {
+        "title": "Decca Records",
+        "sent_id": 0,
+        "text": "Decca Records là một hãng thu âm lớn của Anh Quốc, được Edward Lewis thành lập vào năm 1929."
+      }
+    ]
+  },
+  {
+    "id": "d32d4973-b6a3-4817-9307-2ab625255c5b",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Sepp Blatter",
+        "sent_id": 0,
+        "text": "Joseph S. Blatter (sinh ngày 10 tháng 3 năm 1936) là nhà quản lý bóng đá người Thụy Sĩ."
+      },
+      {
+        "title": "Thụy Sĩ",
+        "sent_id": 0,
+        "text": "Thụy Sĩ (còn được viết là Thuỵ Sỹ), tên đầy đủ là Liên bang Thụy Sĩ, là một nước cộng hòa liên bang tại châu Âu."
+      }
+    ]
+  },
+  {
+    "id": "538d2b25-06b3-4e4b-a829-02131caaada7",
+    "answer": "Quỷ Đỏ",
+    "evidence": [
+      {
+        "title": "Luke Shaw",
+        "sent_id": 0,
+        "text": "Luke Paul Hoare Shaw (sinh ngày 12 tháng 7 năm 1995) là cầu thủ bóng đá người Anh thi đấu ở vị trí hậu vệ cánh trái cho câu lạc bộ Manchester United và Đội tuyển bóng đá quốc gia Anh."
+      },
+      {
+        "title": "Manchester United F.C.",
+        "sent_id": 2,
+        "text": "Với biệt danh \"Quỷ Đỏ\", câu lạc bộ được thành lập dưới tên Newton Heath LYR Football Club vào năm 1878, đổi tên thành Manchester United vào năm 1902 và chuyển đến sân vận động hiện tại, Old Trafford, vào năm 1910."
+      }
+    ]
+  },
+  {
+    "id": "aebce1bf-35a3-4e0c-85c1-e59b24dfb48b",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Diego Maradona",
+        "sent_id": 0,
+        "text": "Diego Armando Maradona (tiếng Tây Ban Nha: [ˈdjeɣo maɾaˈðona]; 30 tháng 10 năm 1960 – 25 tháng 11 năm 2020) là một cựu cầu thủ và huấn luyện viên bóng đá người Argentina."
+      },
+      {
+        "title": "Rutherford B. Hayes",
+        "sent_id": 0,
+        "text": "Rutherford Birchard Hayes (4 tháng 10 năm 1822 - 17 tháng 1 năm 1893) là tổng thống thứ 19 của Hoa Kỳ từ năm 1877 đến năm 1881, và từng là dân biểu của Hạ viện Hoa Kỳ và Thống đốc bang Ohio."
+      }
+    ]
+  },
+  {
+    "id": "5baa44d4-1b01-4d76-a94a-853dc841c116",
+    "answer": "Shawn Mendes",
+    "evidence": [
+      {
+        "title": "Island Records",
+        "sent_id": 3,
+        "text": "Các nghệ sĩ nổi bật trong hãng có thể kể đến như: Hozier, Demi Lovato, Fall Out Boy, The Killers, Leona Lewis, U2, Mumford & Sons, Amy Winehouse, Ben Howard, Florence anh the Machine, Sigrid, John Newman, Disclosure, Justin Bieber,Keane, Annie Lennox, John Martyn, Nick Jonas, Robyn, Shawn Mendes, Jessie J và Iggy Azalea."
+      },
+      {
+        "title": "Shawn Mendes",
+        "sent_id": 3,
+        "text": "Mendes đã phát hành EP \"The Shawn Mendes EP\" và album phòng thu \"Handwritten\", đĩa đơn \"Stitches\" của anh lọt vào top 10 tại Mỹ và Canada, và đứng đầu tại Anh."
+      }
+    ]
+  },
+  {
+    "id": "8800ad3e-715d-4876-91ba-f177dc46dfd3",
+    "answer": "Transformers: Bại binh phục hận",
+    "evidence": [
+      {
+        "title": "Michael Bay",
+        "sent_id": 1,
+        "text": "Bay nổi tiếng với những bộ phim có kinh phí lớn như Armageddon, The Rock, Bad Boys, Bad Boys II, Transformers, Transformers: Revenge of the Fallen, Transformers: Dark of the Moon, Transformers: Age of Extinction"
+      },
+      {
+        "title": "Transformers: Bại binh phục hận",
+        "sent_id": 1,
+        "text": "Transformer 2 là một siêu phẩm điện ảnh Mỹ, được công chiếu trên toàn thế giới vào mùa hè năm 2009."
+      }
+    ]
+  },
+  {
+    "id": "463e237e-d356-498e-b62a-b1472ad63711",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Mật mã gốc",
+        "sent_id": 0,
+        "text": "Mật mã gốc (tiếng Anh: Source Code) là một bộ phim hành động khoa học viễn tưởng của Mỹ sản xuất năm 2011, đạo diễn bởi Duncan Jones, kịch bản bởi Ben Ripley, với sự tham gia diễn xuất của Jake Gyllenhaal, Michelle Monaghan, Vera Farmiga, và Jeffrey Wright."
+      },
+      {
+        "title": "Jeffrey Wright",
+        "sent_id": 1,
+        "text": "Ông được biết đến với các vai diễn như Belize trong Angels in America (đài HBO), Jean-Michel Basquiat trong Basquiat, Felix Leiter trong hai phim về James Bond là Sòng bạc Hoàng gia và Định mức khuây khỏa, Valentin Narcisse trong Đế chế ngầm (đài HBO) và Beetee trong The Hunger Games."
+      }
+    ]
+  },
+  {
+    "id": "0725bc2a-3aef-4dc4-8024-13893e2e36b8",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Franz Beckenbauer",
+        "sent_id": 0,
+        "text": "Franz Anton Beckenbauer (phát âm tiếng Đức: [ˈfʁants ˈbɛkn̩ˌbaʊɐ], âm thanh ; sinh ngày 11 tháng 9 năm 1945) là một cựu cầu thủ và huấn luyện viên bóng đá người Đức."
+      },
+      {
+        "title": "John Mayer",
+        "sent_id": 0,
+        "text": "John Clayton Mayer (sinh ngày 16 tháng 10 năm 1977) là một ca sĩ, nhạc sĩ, nhà sản xuất âm nhạc thể loại pop rock/pop/blues rock người Mỹ."
+      }
+    ]
+  },
+  {
+    "id": "588c218d-fec3-46cf-a40d-1b6fa48b6afd",
+    "answer": "nam",
+    "evidence": [
+      {
+        "title": "A Little Bit Longer",
+        "sent_id": 0,
+        "text": "A Little Bit Longer là album thứ ba của Jonas Brothers sau album Jonas Brothers."
+      },
+      {
+        "title": "Jonas Brothers",
+        "sent_id": 0,
+        "text": "The Jonas Brothers là một ban nhạc pop rock nam của Mỹ."
+      }
+    ]
+  },
+  {
+    "id": "080cac74-13c6-435f-9b69-5d830e0b28ba",
+    "answer": "Washington, D.C",
+    "evidence": [
+      {
+        "title": "John F. Kennedy",
+        "sent_id": 0,
+        "text": "John Fitzgerald Kennedy (29 tháng 5 năm 1917 – 22 tháng 11 năm 1963), thường được gọi là Jack Kennedy hay JFK, là một chính trị gia và Tổng thống thứ 35 của Hợp chúng quốc Hoa Kỳ, tại nhiệm từ năm 1961 đến năm 1963."
+      },
+      {
+        "title": "Hoa Kỳ",
+        "sent_id": 1,
+        "text": "Quốc gia này nằm tại Tây Bán cầu, lãnh thổ bao gồm 50 tiểu bang và 1 đặc khu liên bang (trong đó có 48 tiểu bang lục địa), thủ đô là Washington, D.C., thành phố lớn nhất là New York."
+      }
+    ]
+  },
+  {
+    "id": "ac00f1b8-9c52-434f-b5d1-280b194c5ef9",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "BBC News",
+        "sent_id": 8,
+        "text": "Thông qua các khu vực BBC English Regions của BBC, BBC cũng có các trung tâm khu vực trên khắp nước Anh và các trung tâm tin tức quốc gia ở Bắc Ireland, Scotland và Wales."
+      },
+      {
+        "title": "Bắc Ireland",
+        "sent_id": 2,
+        "text": "Bắc Ireland có biên giới với Cộng hòa Ireland ở phía nam và phía tây."
+      }
+    ]
+  },
+  {
+    "id": "f7ca4df3-1b00-4ec5-98f1-91b19c48e093",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Kevin Bacon",
+        "sent_id": 0,
+        "text": "Kevin Norwood Bacon (sinh ngày 8 tháng 7 năm 1958) là một diễn viên điện ảnh và sân khấu kiêm nhạc sĩ người Mỹ."
+      },
+      {
+        "title": "Gary Lineker",
+        "sent_id": 0,
+        "text": "Gary Winston Lineker, OBE (sinh 30 tháng 11 năm 1960 tại Leicester) là một cựu cầu thủ bóng đá người Anh, người đã ghi 10 bàn cho đội tuyển Anh tại hai kỳ World Cup và hiện là bình luận viên thể thao cho đài BBC."
+      }
+    ]
+  },
+  {
+    "id": "236f5dac-4bb9-4e0e-bdd7-0ada7a4e7c48",
+    "answer": "phía tây nam Luân Đôn",
+    "evidence": [
+      {
+        "title": "Louis Saha",
+        "sent_id": 2,
+        "text": "Trước thềm mùa giải 2000-01, Saha chuyển đến Fulham nơi mà anh trở thành lựa chọn hàng đầu cho vị trí tiền đạo, câu lạc bộ được thăng hạng ngay trong mùa giải đầu tiên của anh."
+      },
+      {
+        "title": "Fulham",
+        "sent_id": 0,
+        "text": "Fulham () là một khu vực nằm ở phía tây nam Luân Đôn trong Khu Hammersmith và Fulham của Luân Đôn, nằm cách 3,7 dặm (6,0 km) về phía tây nam của Charing Cross."
+      }
+    ]
+  },
+  {
+    "id": "c2aa2e4c-65b1-4823-8761-20824fec1711",
+    "answer": "City Ground",
+    "evidence": [
+      {
+        "title": "Peter Withe",
+        "sent_id": 1,
+        "text": "Tại câu lạc bộ Nottingham Forest, ông đã vô địch Anglo-Scottish Cup và thăng hạng từ Second Division lên First Division mùa giải 1976-77, vô địch First Division và League Cup mùa giải 1977-78, vô địch Siêu cúp Anh năm 1978."
+      },
+      {
+        "title": "Nottingham Forest F.C.",
+        "sent_id": 0,
+        "text": "Câu lạc bộ bóng đá Nottingham Forest là một câu lạc bộ bóng đá chuyên nghiệp Anh hoạt động tại sân City Ground ở West Bridgford, một khu ngoại ô Nottingham, Anh."
+      }
+    ]
+  },
+  {
+    "id": "9b3068b6-96bc-4f7c-8df9-09d9b78526f7",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Cristiano Ronaldo",
+        "sent_id": 0,
+        "text": "Cristiano Ronaldo dos Santos Aveiro  (phát âm tiếng Bồ Đào Nha: [kɾiʃˈtjɐnu ʁɔˈnaɫdu]; sinh ngày 5 tháng 2 năm 1985) là một cầu thủ bóng đá người Bồ Đào Nha hiện đang thi đấu ở vị trí tiền đạo cho câu lạc bộ Manchester United và là đội trưởng của đội tuyển bóng đá quốc gia Bồ Đào Nha."
+      },
+      {
+        "title": "John Tyler",
+        "sent_id": 0,
+        "text": "John Tyler (29 tháng 3 năm 1790 - 18 tháng 1 năm 1862) là Tổng thống Hoa Kỳ thứ 10 tại nhiệm từ năm 1841 đến năm 1845."
+      }
+    ]
+  },
+  {
+    "id": "89c180e0-148c-41d7-90fe-a8779a734057",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "Michael Keaton",
+        "sent_id": 0,
+        "text": "Michael John Douglas (sinh ngày 5 tháng 9 năm 1951), thường được gọi theo tên sân khấu nhiều hơn, Michael Keaton, là một diễn viên, nhà sản xuất và đạo diễn người Mỹ."
+      },
+      {
+        "title": "Buddy Holly",
+        "sent_id": 0,
+        "text": "Charles Hardin Holley (7 tháng 9 năm 1936 – 3 tháng 2 năm 1959), được biết tới nhiều nhất với nghệ danh Buddy Holly, là một ca sĩ - nhạc sĩ chơi đa nhạc cụ và là một trong những người khai sinh ra nhạc rock and roll."
+      }
+    ]
+  },
+  {
+    "id": "e3e90194-ef32-41ca-8da7-e2e32175a418",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Ninja Sentai Kakuranger",
+        "sent_id": 0,
+        "text": "Ninja Sentai Kakuranger (忍者戦隊カクレンジャー (Nhẫn giả Chiến đội Kakuranger), Ninja Sentai Kakurenjā); dịch là Chiến đội Nhẫn giả Kakuranger', là seri Super Sentai thứ 18 của Toei Company."
+      },
+      {
+        "title": "Toei Company",
+        "sent_id": 1,
+        "text": "Có trụ sở ở Tokyo, Toei sở hữu và điều hơn 34 rạp chiếu phim khắp Nhật Bản, một hệ thống phòng thu theo tiêu chuẩn Hoa Kỳ thập niên 30; điều hành nhiều studio ở Tokyo và Kyoto; và là cổ đông của nhiều công ty truyền hình."
+      }
+    ]
+  },
+  {
+    "id": "3b817f00-4c56-4937-8cd2-da113a988410",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Gilberto Silva",
+        "sent_id": 0,
+        "text": "Gilberto Aparecido da Silva (sinh ngày 7 tháng 10 năm 1976 ở Lagoa da Prata, Minas Gerais), thường được biết đến là Gilberto Silva (IPA: [ʒɪwbextu siwvɐ]), là một cựu cầu thủ bóng đá Brasil, anh thường chơi ở vị trí tiền vệ thủ."
+      },
+      {
+        "title": "Chris Smalling",
+        "sent_id": 0,
+        "text": "Christopher Lloyd Smalling (sinh ngày 22 tháng 11 năm 1989) là một cầu thủ bóng đá người Anh hiện đang thi đấu cho câu lạc bộ A.S. Roma tại Serie A và đội tuyển bóng đá quốc gia Anh ở vị trí trung vệ."
+      }
+    ]
+  },
+  {
+    "id": "571f5e39-3278-45c6-8165-dd522246c7ba",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Daniel Sturridge",
+        "sent_id": 0,
+        "text": "Daniel Andre \"Danny\" Sturridge (sinh ngày 1 tháng 9 năm 1989) là cầu thủ bóng đá người Anh thi đấu ở vị trí tiền đạo và tiền vệ cánh cho câu lạc bộ Perth Glory."
+      },
+      {
+        "title": "Paolo Maldini",
+        "sent_id": 0,
+        "text": "Paolo Cesare Maldini (sinh ngày 26 tháng 6 năm 1968 tại Milano, Ý) là một cựu cầu thủ bóng đá người Ý."
+      }
+    ]
+  },
+  {
+    "id": "b7969950-73b3-4996-a47f-792e8e3c91a4",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "Billie Eilish",
+        "sent_id": 10,
+        "text": "Năm 2019, TIME đã điểm tên cô trong danh sách Time 100 của họ."
+      },
+      {
+        "title": "Time 100",
+        "sent_id": 0,
+        "text": "Time 100 là danh sách công bố hằng năm do tạp chí TIME bầu chọn."
+      }
+    ]
+  },
+  {
+    "id": "ee012131-9c57-4f5c-8e82-d3faf59a8416",
+    "answer": "Giải vô địch bóng đá thế giới 1998",
+    "evidence": [
+      {
+        "title": "Laurent Blanc",
+        "sent_id": 3,
+        "text": "Ông từng là nhà vô địch thế giới ở World Cup 1998 tại quê nhà và là nhà vô địch châu Âu 2 năm sau đó tại Euro 2000."
+      },
+      {
+        "title": "Giải vô địch bóng đá thế giới 1998",
+        "sent_id": 0,
+        "text": "Giải bóng đá vô địch thế giới 1998 (tên chính thức là 1998 Football World Cup - France / Coupe du Monde - France 98) là giải vô địch bóng đá thế giới lần thứ 16 và đã được tổ chức từ 10 tháng 6 đến 12 tháng 7 năm 1998 tại Pháp."
+      }
+    ]
+  },
+  {
+    "id": "003d9ce0-398c-4119-9f4d-8775e0e1e74e",
+    "answer": "Giải vô địch bóng đá thế giới 2014",
+    "evidence": [
+      {
+        "title": "Eliaquim Mangala",
+        "sent_id": 1,
+        "text": "Anh cũng là thành viên của đội tuyển bóng đá quốc gia Pháp tham dự hai giải đấu lớn là World Cup 2014 và Euro 2016."
+      },
+      {
+        "title": "Giải vô địch bóng đá thế giới 2014",
+        "sent_id": 0,
+        "text": "Giải bóng đá vô địch thế giới 2014 hay còn gọi là Cúp bóng đá thế giới 2014 (tên chính thức là 2014 FIFA World Cup - Brasil) được tổ chức tại Brasil là Giải bóng đá vô địch thế giới lần thứ 20."
+      }
+    ]
+  },
+  {
+    "id": "030d196e-44a5-4fe3-b90f-546ccb2d2099",
+    "answer": "Rhett Butle",
+    "evidence": [
+      {
+        "title": "Carole Lombard",
+        "sent_id": 3,
+        "text": "Sự nghiệp của Lombard thành công rực rỡ nhưng lại rất ngắn ngủi khi bà ra đi ở tuổi 33 trong một tai nạn máy bay, để lại sự đau khổ vô hạn cho chồng bà, diễn viên Clark Gable."
+      },
+      {
+        "title": "Clark Gable",
+        "sent_id": 0,
+        "text": "William Clark Gable (ngày 1 tháng 2 năm 1901 – ngày 16 tháng 11 năm 1960) là một nam diễn viên điện ảnh Hoa Kỳ, được biết đến nhiều qua vai Rhett Butler trong bộ phim năm 1939 về nội chiến Mỹ Cuốn theo chiều gió, đóng cặp cùng Vivien Leigh."
+      }
+    ]
+  },
+  {
+    "id": "6b06a5f8-1746-4abe-adad-15bff1602c02",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "George Best",
+        "sent_id": 0,
+        "text": "Best là một trong những cầu thủ ngôi sao đầu tiên trong bóng đá, tuy nhiên cuộc sống phóng túng quá mức đã lôi ông tới với rượu, thứ đã rút ngắn sự nghiệp thi đấu của Best và cũng là thứ đã dẫn đến cái chết của ông ở tuổi 59."
+      },
+      {
+        "title": "George Best",
+        "sent_id": 3,
+        "text": "Khoảng 100.000 người đã có mặt trong đám tang của ông tại quê hương Belfast."
+      },
+      {
+        "title": "Belfast",
+        "sent_id": 0,
+        "text": "Belfast nằm ở duyên hải bờ biển phía đông của Bắc Ireland, liền kề với hai hạt Antrim và Down."
+      }
+    ]
+  },
+  {
+    "id": "ce827826-fd4e-4443-8555-b77a85259419",
+    "answer": "Nobels fredspris",
+    "evidence": [
+      {
+        "title": "Shirin Ebadi",
+        "sent_id": 1,
+        "text": "Năm 2001 Ebadi đã được tặng Giải tưởng niệm Thorolf Rafto và năm 2003 bà nhận được Giải Nobel Hòa bình vì những nỗ lực tiên phong cho sự dân chủ và quyền con người, đặc biệt là nữ quyền, quyền trẻ em và quyền của người tị nạn."
+      },
+      {
+        "title": "Giải Nobel Hòa bình",
+        "sent_id": 0,
+        "text": "Giải Nobel Hòa bình (tiếng Thụy Điển và tiếng Na Uy: Nobels fredspris) là một trong năm nhóm giải thưởng ban đầu của Giải Nobel."
+      }
+    ]
+  },
+  {
+    "id": "b275c5e0-41c6-47a4-87a7-01f7d6d9b09b",
+    "answer": "thuốc nổ",
+    "evidence": [
+      {
+        "title": "Corneille Heymans",
+        "sent_id": 0,
+        "text": "Corneille Heymans tên đầy đủ là Corneille Jean François Heymans (28.3.1892, Ghent, Flanders – 18.7.1968, Knokke, Flanders) là một nhà sinh lý học người Bỉ, đã đoạt giải Nobel Sinh lý và Y khoa năm 1938 cho công trình nghiên cứu chỉ ra cho biết cách mà huyết áp và dung lượng oxy của máu được cơ thể đo lường và truyền lên não như thế nào."
+      },
+      {
+        "title": "Giải Nobel Sinh lý học hoặc Y học",
+        "sent_id": 1,
+        "text": "Nó là một trong năm Giải Nobel được thành lập từ năm 1895 bởi nhà hóa học Thụy Điển Alfred Nobel, người phát minh ra thuốc nổ và giàu lên nhờ kinh doanh chất này."
+      }
+    ]
+  },
+  {
+    "id": "08a16115-5166-41a7-b84f-04881f77423d",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Laurent Blanc",
+        "sent_id": 4,
+        "text": "Sự nghiệp cầu thủ nổi tiếng của ông cũng từng qua rất nhiều đội bóng lớn như FC Barcelona, Marseille, Inter Milan hay Manchester United."
+      },
+      {
+        "title": "Marseille",
+        "sent_id": 1,
+        "text": "Đây cũng là thành phố cảng đầu tiên của Pháp trên biển Địa Trung Hải và là nơi có một trong những đội bóng lớn nhất của Pháp, Olympique de Marseille."
+      }
+    ]
+  },
+  {
+    "id": "3b8cc22a-42d0-4617-9f1c-bac38163d3de",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Swindon Town F.C.",
+        "sent_id": 1,
+        "text": "Hiện nay, câu lạc bộ đang thi đấu tại League One, giải hạng ba trong hệ thống giải bóng đá Anh."
+      },
+      {
+        "title": "EFL League One",
+        "sent_id": 1,
+        "text": "Giải League One đã được giới thiệu tại mùa giải 2004-2005."
+      }
+    ]
+  },
+  {
+    "id": "c0249029-cd15-4113-82bc-b83b006bf815",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "Traveling Wilburys",
+        "sent_id": 0,
+        "text": "Traveling Wilburys là một siêu ban nhạc bao gồm Bob Dylan, George Harrison, Jeff Lynne, Roy Orbison và Tom Petty, đi kèm là tay trống Jim Keltner."
+      },
+      {
+        "title": "Roy Orbison",
+        "sent_id": 1,
+        "text": "Orbison sinh ra ở Texas và tham gia vào một ban nhạc chơi rockabilly/đồng quê ở trường trung học để rồi sau đó được hãng Sun Records ở Memphis ký hợp đồng."
+      }
+    ]
+  },
+  {
+    "id": "bc30926a-dcb8-4487-88e5-dc566ce4b010",
+    "answer": "Hawaii",
+    "evidence": [
+      {
+        "title": "Barack Obama",
+        "sent_id": 1,
+        "text": "Lớn lên ở Honolulu, Hawaii, cá nhân ông thừa hưởng những nền văn hoá Phi-Âu-Á-Mỹ của thế giới từ thuở thiếu thời, Obama tốt nghiệp Viện Đại học Columbia và Trường Luật Viện Đại học Harvard, nơi ông từng là chủ tịch Harvard Law Review."
+      },
+      {
+        "title": "Honolulu",
+        "sent_id": 0,
+        "text": "Honolulu là thủ phủ của tiểu bang Hawaii của Hoa Kỳ."
+      }
+    ]
+  },
+  {
+    "id": "bec461bd-dd14-4fa3-99d1-e82abc9cd05b",
+    "answer": "Quả bóng vàng châu Âu",
+    "evidence": [
+      {
+        "title": "Fabio Cannavaro",
+        "sent_id": 2,
+        "text": "Anh đã giành danh hiệu Cầu thủ xuất sắc nhất năm của FIFA và Quả bóng vàng châu Âu vào năm 2006, là người đầu tiên và duy nhất cho đến nay là hậu vệ giành được cả hai danh hiệu này, cũng như là người cao tuổi nhất từng nhận giải."
+      },
+      {
+        "title": "Quả bóng vàng châu Âu",
+        "sent_id": 1,
+        "text": "Giải thưởng này xuất phát từ ý tưởng của phóng viên thể thao Gabriel Hanot, người đã đề nghị các đồng nghiệp của mình bình chọn cho cầu thủ chơi hay nhất tại châu Âu trong năm 1956."
+      }
+    ]
+  },
+  {
+    "id": "d8685641-b334-4903-8df3-096575c19f7f",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Vẻ đẹp cuộc sống",
+        "sent_id": 1,
+        "text": "Phim có sự tham gia của dàn diễn viên nổi tiếng là Will Smith, Edward Norton, Keira Knightley, Michael Peña, Naomie Harris, Jacob Latimore, Kate Winslet và Helen Mirren."
+      },
+      {
+        "title": "Keira Knightley",
+        "sent_id": 0,
+        "text": "Keira Christina Knightley (OBE, phát âm /ˌkɪərəˈnaɪtlɪ/; sinh 26 tháng 3 năm 1985) là một diễn viên, người mẫu người Anh."
+      }
+    ]
+  },
+  {
+    "id": "f1a77b2f-a378-4b61-a3a5-00f125780084",
+    "answer": "John Schrieffer",
+    "evidence": [
+      {
+        "title": "John Bardeen",
+        "sent_id": 0,
+        "text": "John Bardeen (23 tháng 5 năm 1908 - 30 tháng 1 năm 1991) là một nhà vật lý và kĩ sư điện người Mỹ, ông là người đã hai lần giành được giải Nobel: lần thứ nhất là vào năm 1956 cho công trình phát minh ra transistor cùng với William Shockley và Walter Brattain, lần thứ hai vào năm 1972 với công trình về lý thuyết siêu dẫn đối lưu (Lý thuyết BCS) cùng với hai nhà khoa học khác là Leon Neil Cooper và John Robert Schrieffer."
+      },
+      {
+        "title": "John Schrieffer",
+        "sent_id": 0,
+        "text": "John Robert Schrieffer (sinh 31 tháng 5 năm 1931) là một nhà vật lý nổi tiếng người Mỹ."
+      }
+    ]
+  },
+  {
+    "id": "2bb3096d-67c3-46b5-9b7c-7d509270bfee",
+    "answer": "Thống đốc New York",
+    "evidence": [
+      {
+        "title": "Theodore Roosevelt",
+        "sent_id": 1,
+        "text": "Ông từng là Phó Tổng thống thứ 25 của Hoa Kỳ tại nhiệm từ tháng 3 đến tháng 9 năm 1901 và là Thống đốc bang New York từ năm 1899 đến năm 1900."
+      },
+      {
+        "title": "Thống đốc New York",
+        "sent_id": 0,
+        "text": "Thống đốc bang New York là người đứng đầu chính phủ tiểu bang New York của Hoa Kỳ."
+      }
+    ]
+  },
+  {
+    "id": "2ef025dd-da29-48c3-b2a4-3c3845e9684a",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Herbert A. Simon",
+        "sent_id": 4,
+        "text": "Bao gồm: thành viên Viện hàn lâm khoa học và nghệ thuật Hoa Kỳ năm 1959; được bầu vào Viện Hàn lâm Khoa học Quốc gia vào năm 1967; giải Turing của ACM cho \"đóng góp cơ bản về trí tuệ nhân tạo, tâm lý nhận thức của cong người, và xử lý danh sách\"(1975); giải Nobel kinh tế \"cho nghiên cứu tiên phong của ông vào quá trình ra quyết định trong các tổ chức kinh tế\" (1978); huân chương Khoa học Quốc gia (1986); và giải thưởng APA cho các đóng góp nổi bật suốt đời về tâm lý học (1993)."
+      },
+      {
+        "title": "Huân chương Khoa học Quốc gia",
+        "sent_id": 0,
+        "text": "Huân chương Khoa học Quốc gia của Hoa Kỳ là một danh dự do Tổng thống Hoa Kỳ trao tặng cho các cá nhân là công dân Hoa Kỳ hoặc đã định cư lâu năm ở Hoa Kỳ có đóng góp quan trọng vào phát triển tri thức trong các lĩnh vực khoa học xã hội và nhân văn, sinh học, hóa học, cơ khí, toán học và vật lý học."
+      }
+    ]
+  },
+  {
+    "id": "f991573b-eff5-42f3-9618-67f4fe7fada3",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Akasaki Isamu",
+        "sent_id": 1,
+        "text": "Năm 2014, Giải Nobel Vật lý được trao cho ông và Hiroshi Amano và Shuji Nakamura do họ đã “phát minh ra các diode phát ánh sáng (LED) màu xanh hiệu cho phép tạo ra các nguồn sáng trắng sáng hơn và tiết kiệm năng lượng\"."
+      },
+      {
+        "title": "Nakamura Shuji",
+        "sent_id": 1,
+        "text": "Ông sinh năm 1954 tại Ikara, Nhật Bản, ông có bằng tiến sĩ tại Trường đại học Tokushima Nhật Bản năm 1994."
+      }
+    ]
+  },
+  {
+    "id": "279d571a-ee10-4f94-a81a-eecd9e10a029",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Jim Morrison",
+        "sent_id": 1,
+        "text": "Anh được biết đến nhiều nhất trong vai trò ca sĩ hát chính và sáng tác ca từ của bạn nhạc Rock nổi tiếng của Mĩ là nhóm The Doors, và anh cũng được coi như một trong những người có sức hút và ảnh hưởng nổi bật nhất trong lịch sử nhạc Rock."
+      },
+      {
+        "title": "The Doors",
+        "sent_id": 0,
+        "text": "The Doors là ban nhạc rock huyền thoại của Mỹ, được thành lập năm 1965 ở Los Angeles, California, bởi ca sĩ Jim Morrison, keyboard Ray Manzarek, guitar Robby Krieger, và tay trống John Densmore."
+      }
+    ]
+  },
+  {
+    "id": "0dd35c42-f609-4a87-a8d7-aeef8c360c5b",
+    "answer": "Võ sĩ đạo cuối cùng",
+    "evidence": [
+      {
+        "title": "Hans Zimmer",
+        "sent_id": 2,
+        "text": "Các tác phẩm của ông bao gồm phần nhạc phim cho The Lion King, tác phẩm giúp ông được trao giải Giải Oscar cho nhạc phim hay nhất năm 1994, bộ ba Pirates of the Caribbean, The Thin Red Line, Gladiator, The Last Samurai, The Dark Knight Trilogy, Inception, và Interstellar."
+      },
+      {
+        "title": "Võ sĩ đạo cuối cùng",
+        "sent_id": 0,
+        "text": "Võ sĩ đạo cuối cùng hay Võ sĩ Samurai cuối cùng (tựa tiếng Anh: The Last Samurai) là một bộ phim lịch sử - chiến tranh Mỹ được sản xuất năm 2003."
+      }
+    ]
+  },
+  {
+    "id": "8032a180-d664-435e-8feb-45ccfc64d984",
+    "answer": "Amy Winehouse",
+    "evidence": [
+      {
+        "title": "Mark Ronson",
+        "sent_id": 1,
+        "text": "Anh đã sản xuất nhiều album đa đĩa bạch kim cũng như thắng giải Grammy cho các ca sĩ như: Amy Winehouse, Adele và Bruno Mars."
+      },
+      {
+        "title": "Amy Winehouse",
+        "sent_id": 0,
+        "text": "Amy Jade Winehouse (14 tháng 9 năm 1983 – 23 tháng 7 năm 2011) là một nữ ca sĩ, nhạc sĩ người Anh."
+      }
+    ]
+  },
+  {
+    "id": "a80e736c-2dd5-4d22-9dbf-a3f4656fe37f",
+    "answer": "Luận ngữ",
+    "evidence": [
+      {
+        "title": "Chu Hi",
+        "sent_id": 1,
+        "text": "Đối với triết học Trung Quốc, ông định ra Đại Học, Trung Dung, Luận Ngữ cùng Mạnh Tử làm nhóm Tứ thư, hình thành nền tảng quan trọng cho khoa cử xuyên suốt các triều đại Trung Quốc từ năm 1313 đến năm 1905 và ảnh hưởng rất lớn tư duy từ nhà Minh về sau."
+      },
+      {
+        "title": "Luận ngữ",
+        "sent_id": 0,
+        "text": "Luận Ngữ (論語) là một cuốn sách do Khổng Tử (551 TCN - 479 TCN) và những đệ tử của mình biên soạn.Luận Ngữ là một cuốn trong bốn cuốn sách gọi là Tứ Thư."
+      }
+    ]
+  },
+  {
+    "id": "500141b1-960c-4e7d-8d03-c2b66c230c65",
+    "answer": "công ty của Anh quốc chuyên điều hành dịch vụ tài chính trên toàn thế giới",
+    "evidence": [
+      {
+        "title": "Premier League Asia Trophy",
+        "sent_id": 0,
+        "text": "Premier League Asia Trophy (còn được gọi là Barclays Asia Trophy theo tên là nhà tài trợ, trước đó có tên FA Premier League Asia Cup),  là giải đấu giao hữu bóng đá trước mùa giải."
+      },
+      {
+        "title": "Barclays",
+        "sent_id": 0,
+        "text": "Barclays là một công ty của Anh quốc chuyên điều hành dịch vụ tài chính trên toàn thế giới."
+      }
+    ]
+  },
+  {
+    "id": "d6351803-8590-484e-aa48-6c9f40eac4c5",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Arunachal Pradesh",
+        "sent_id": 0,
+        "text": "Arunachal Pradesh () hay A Lỗ Nạp Tra (阿魯納查) là một trong hai mươi chín bang của Ấn Độ."
+      },
+      {
+        "title": "Ấn Độ",
+        "sent_id": 1,
+        "text": "Đây là quốc gia lớn thứ 7 về diện tích và đông dân thứ 2 trên thế giới với dân số trên 1,366 tỷ người."
+      }
+    ]
+  },
+  {
+    "id": "fa33f9bf-063c-4df1-851b-489f1b259534",
+    "answer": "The Rolling Stones",
+    "evidence": [
+      {
+        "title": "Gary Clark Jr.",
+        "sent_id": 7,
+        "text": "Anh còn từng đứng chung sân khấu với những cây đại thụ như Eric Clapton, Tom Petty and the Heartbreakers, B.B. King và The Rolling Stones."
+      },
+      {
+        "title": "The Rolling Stones",
+        "sent_id": 1,
+        "text": "Ban nhạc này đã được thành lập ở Luân Đôn năm 1962 bởi Brian Jones, và cuối cùng đã được dẫn dắt bởi ca sĩ Mick Jagger và nghệ sĩ chơi guitar Keith Richards."
+      }
+    ]
+  },
+  {
+    "id": "44fc3f2c-5900-4331-ac9e-0a2c5ec0075e",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Jules Rimet",
+        "sent_id": 0,
+        "text": "Jules Rimet (14 tháng 10 năm 1873 - 16 tháng 10 năm 1956) là chủ tịch của Liên đoàn bóng đá Pháp từ 1919 đến 1945 và là chủ tịch FIFA thứ 3 từ 1921 đến 1954."
+      },
+      {
+        "title": "Adrian Cronauer",
+        "sent_id": 0,
+        "text": "Adrian Joseph Cronauer (8 tháng 9 năm 1938 – 18 tháng 7 năm 2018) từng là một trung sĩ Không quân Hoa Kỳ và là một người nổi tiếng trong ngành truyền thanh như là một DJ của đài truyền thanh quân đội Hoa Kỳ."
+      }
+    ]
+  },
+  {
+    "id": "afb03816-b61b-4293-9699-941e0b7a5feb",
+    "answer": "Scotland và Wales",
+    "evidence": [
+      {
+        "title": "Newcastle United F.C.",
+        "sent_id": 0,
+        "text": "Câu lạc bộ bóng đá Newcastle United là một câu lạc bộ bóng đá chuyên nghiệp Anh đặt trụ sở tại thành phố Newcastle ở miền Đông Bắc nước Anh."
+      },
+      {
+        "title": "Anh",
+        "sent_id": 1,
+        "text": "Quốc gia này có biên giới trên bộ với Scotland về phía bắc và với Wales về phía tây."
+      }
+    ]
+  },
+  {
+    "id": "ec94d11c-a3d2-4bb1-a3a3-9af8034ac0d1",
+    "answer": "1",
+    "evidence": [
+      {
+        "title": "Glen Johnson",
+        "sent_id": 2,
+        "text": "Anh bắt đầu sự nghiệp tại câu lạc bộ West Ham United, và đến Chelsea với giá chuyển nhượng 6 triệu £ vào năm 2003."
+      },
+      {
+        "title": "West Ham United F.C.",
+        "sent_id": 1,
+        "text": "West Ham United đã 3 lần đoạt Cúp FA, 1 lần đoạt Cúp C2 châu Âu và 1 lần đoạt cúp Intertoto."
+      }
+    ]
+  },
+  {
+    "id": "b6a68f76-477f-4221-a0a3-851e6bfe5097",
+    "answer": "John Lennon",
+    "evidence": [
+      {
+        "title": "The Beatles",
+        "sent_id": 1,
+        "text": "Với 4 thành viên John Lennon, Paul McCartney, George Harrison và Ringo Starr, họ được coi là ban nhạc có ảnh hưởng nhất mọi thời đại."
+      },
+      {
+        "title": "John Lennon",
+        "sent_id": 3,
+        "text": "Sau khi The Beatles tan rã vào năm 1970, Lennon tiếp tục sự nghiệp của một nghệ sĩ solo và hợp tác với Ono."
+      }
+    ]
+  },
+  {
+    "id": "210ed2dd-8aae-4ce5-bb18-a95d0c8b9a63",
+    "answer": "2",
+    "evidence": [
+      {
+        "title": "Didier Deschamps",
+        "sent_id": 1,
+        "text": "Ông hiện đang là huấn luyện viên trưởng của Đội tuyển bóng đá quốc gia Pháp."
+      },
+      {
+        "title": "Đội tuyển bóng đá quốc gia Pháp",
+        "sent_id": 0,
+        "text": "Đội tuyển bóng đá quốc gia Pháp (tiếng Pháp: \"Équipe de France de football\") là đội bóng đá đại diện Pháp tham dự các giải đấu quốc tế và nằm trong số những đội tuyển đã vô địch thế giới, với 2 lần vào các năm 1998 và 2018 bên cạnh hai lần vô địch châu Âu vào các năm 1984 và 2000 và một lần vô địch UEFA Nations League vào năm 2021."
+      }
+    ]
+  },
+  {
+    "id": "e31b4a60-946b-4cd2-945b-1acb1335c3ba",
+    "answer": "SuperStar Weltweit",
+    "evidence": [
+      {
+        "title": "Kelly Clarkson",
+        "sent_id": 2,
+        "text": "Cô cũng là á quân của cuộc thi World Idol được tổ chức năm tiếp theo."
+      },
+      {
+        "title": "World Idol",
+        "sent_id": 0,
+        "text": "World Idol (tiếng Đức: SuperStar Weltweit, Trung Đông: SuperStar El Alaam) là tiêu đề của một phiên bản quốc tế thực hiện một lần duy nhất của chương trình truyền hình Pop Idol, với thí sinh là những người thắng cuộc từ các chương trình Idol của nhiều quốc gia khác nhau trên khắp thế giới."
+      }
+    ]
+  },
+  {
+    "id": "a0ec46c7-c896-468a-8382-9fee8e9c4305",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "Choi Soo-young",
+        "sent_id": 0,
+        "text": "Đây là một tên người Triều Tiên, họ là Choi.Choi Soo-young (Hangul: 최수영, sinh ngày 10 tháng 2 năm 1990), thường được biết đến với nghệ danh Sooyoung, là một nữ ca sĩ và diễn viên người Hàn Quốc, thành viên nhóm nhạc nữ huyền thoại Girls' Generation do công ty S.M Entertainment thành lập và quản lý."
+      },
+      {
+        "title": "Girls' Generation",
+        "sent_id": 1,
+        "text": "Nhóm bao gồm 8 thành viên: Taeyeon, Sunny, Yoona, Hyoyeon, Yuri, Sooyoung, Tiffany và Seohyun."
+      }
+    ]
+  },
+  {
+    "id": "90740350-557e-4cde-a7e2-7505c2c8bfa2",
+    "answer": "thứ tám",
+    "evidence": [
+      {
+        "title": "Little Busters!",
+        "sent_id": 14,
+        "text": "Tháng 6 năm 2010, Key đã phát hành một spin-off dành cho người lớn của Ecstasy mang tựa đề Kud Wafter, nó mở rộng thêm kịch bản của Noumi Kudryavka, một trong số các nhân vật nữ chính trong Little Busters!"
+      },
+      {
+        "title": "Kud Wafter",
+        "sent_id": 1,
+        "text": "Đây là trò chơi thứ tám trong lịch sử phát hành của Key."
+      }
+    ]
+  },
+  {
+    "id": "f5c903f5-9bb5-4b71-bcd7-812fd9b8063a",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Benny Andersson",
+        "sent_id": 0,
+        "text": "Göran Bror Benny Andersson (phát âm tiếng Thụy Điển: [jœːɾan bɾuːɾ bɛnʏ andɛʂɔn]) (sinh ngày 16 tháng 12 năm 1946) , được biết đến với tên nghề nghiệp như Benny Andersson, là một nhạc sĩ, nhà soạn nhạc người Thụy Điển, cựu thành viên của nhóm nhạc Thụy Điển ABBA (1972-1982), và đồng soạn nhạc của các vở nhạc kịch Chess, Kristina Fran Duvemåla, và Mamma Mia!"
+      },
+      {
+        "title": "Orson Welles",
+        "sent_id": 0,
+        "text": "George Orson Welles (6 tháng 5 năm 1915 – 10 tháng 10 năm 1985) là một đạo diễn, nhà biên kịch, diễn viên, nhà sản xuất phim từng đoạt giải Oscar người Mỹ."
+      }
+    ]
+  },
+  {
+    "id": "66e64757-5c80-4656-ba5e-7d75cbc78ad9",
+    "answer": "26",
+    "evidence": [
+      {
+        "title": "Johann Heinrich Lambert",
+        "sent_id": 0,
+        "text": "Johann Heinrich Lambert (sinh ngày 26 tháng 8 năm 1728 - mất ngày 25 tháng 9 năm 1777) là một nhà nhà toán học, vật lý học, triết học và thiên văn học người Thụy Sĩ."
+      },
+      {
+        "title": "Thụy Sĩ",
+        "sent_id": 1,
+        "text": "Quốc gia này gồm có 26 bang, và thành phố Bern là nơi đặt trụ sở nhà đương cục liên bang."
+      }
+    ]
+  },
+  {
+    "id": "6e8ac00b-d133-4022-9030-0d45439ae3ce",
+    "answer": "130 triệu",
+    "evidence": [
+      {
+        "title": "I Want It That Way",
+        "sent_id": 0,
+        "text": "\"I Want It That Way\" là một bài hát của nhóm nhạc nam nước Mỹ Backstreet Boys nằm trong album phòng thu thứ ba của họ, Millennium (1999)."
+      },
+      {
+        "title": "Backstreet Boys",
+        "sent_id": 1,
+        "text": "Backstreet Boys đã từng đứng thứ 12 trong top 40 của bảng xếp hạng Billboard Hot 100 của Mỹ, và bán được trên 130 triệu album trên toàn thế giới, riêng tại Mỹ là 38 triệu album, là ban nhạc nam bán được nhiều album nhất thế giới và kiếm được nhiều tiền nhất thế giới từ năm 1997 đến 2005 (khoảng 533,1 triệu USD)."
+      }
+    ]
+  },
+  {
+    "id": "ad341dcc-c374-46b5-ab84-234aa00fd8c4",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "Roberto Firmino",
+        "sent_id": 0,
+        "text": "Roberto Firmino Barbosa de Oliveira (sinh ngày 2 tháng 10 năm 1991) là cầu thủ bóng đá người Brasil hiện đang chơi ở vị trí tiền đạo cho câu lạc bộ bóng đá Anh Liverpool và đội tuyển Brasil."
+      },
+      {
+        "title": "Liverpool",
+        "sent_id": 5,
+        "text": "Thành phố cũng có hai câu lạc bộ bóng đá nổi tiếng thế giới là Liverpool và Everton."
+      }
+    ]
+  },
+  {
+    "id": "788703db-5de5-4fcf-b1b6-6f0d8b254554",
+    "answer": "Christina Aguilera",
+    "evidence": [
+      {
+        "title": "Justin Timberlake",
+        "sent_id": 1,
+        "text": "Justin xuất hiện lần đầu với vai trò một thí sinh trong cuộc thi tìm kiếm tài năng \"Star Search\", và đã trở thành diễn viên chính trong series phim truyền hình của kênh Disney Channel là The New Mickey Mouse Club, cùng với các ngôi sao nổi tiếng sau này như Britney Spears, Christina Aguilera, Ryan Gosling và người bạn cùng nhóm nhạc trong tương lai là JC Chasez."
+      },
+      {
+        "title": "Christina Aguilera",
+        "sent_id": 1,
+        "text": "Cô là chủ nhân của năm giải Grammy, một giải Grammy Latin và một ngôi sao trên Đại lộ Danh vọng Hollywood, cô được mệnh danh là \"Tiếng hát của một thế hệ\" và được vinh danh là Huyền thoại Disney lần lượt vào năm 2012 và năm 2019."
+      }
+    ]
+  },
+  {
+    "id": "eb4f0369-ddc6-4d9e-b287-9024373ab982",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "Joan Birman",
+        "sent_id": 2,
+        "text": "Từ năm 1973 đến nay, bà giữ chức Giáo sư nghiên cứu Emerita tại Trường đại học Barnard thuộc Đại học Columbia."
+      },
+      {
+        "title": "Đại học Columbia",
+        "sent_id": 0,
+        "text": "Viện Đại học Columbia (tiếng Anh: Columbia University in the City of New York), còn gọi là Đại học Columbia, là một viện đại học nghiên cứu tư thục ở quận Manhattan, thành phố New York, Hoa Kỳ."
+      }
+    ]
+  },
+  {
+    "id": "9d43bb2b-4d3e-4030-883f-0ef013ff4c89",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Adam Lallana",
+        "sent_id": 0,
+        "text": "Adam David Lallana (sinh ngày 10 tháng 5 năm 1988) là một cầu thủ bóng đá chuyên nghiệp của Anh hiện đang chơi ở vị trí tiền vệ tấn công cho câu lạc bộ Brighton & Hove Albion F.C. và đội tuyển bóng đá quốc gia Anh."
+      },
+      {
+        "title": "Brian Jones",
+        "sent_id": 0,
+        "text": "Lewis Brian Hopkins Jones (28 tháng 2 năm 1942 – 3 tháng 7 năm 1969) là một nhạc sĩ người Anh, người sáng lập và thủ lĩnh của ban nhạc huyền thoại, The Rolling Stones."
+      }
+    ]
+  },
+  {
+    "id": "12e68200-5dfe-46d1-a585-1c7e47922478",
+    "answer": "X",
+    "evidence": [
+      {
+        "title": "Jean-Victor Poncelet",
+        "sent_id": 0,
+        "text": "Jean-Victor Poncelet (1 tháng 7 năm 1788 – 22 tháng 12 năm 1867) là một kỹ sư và nhà toán học người Pháp, nổi tiếng với cương vị hiệu trưởng Trường Bách khoa Paris."
+      },
+      {
+        "title": "Trường Bách khoa Paris",
+        "sent_id": 0,
+        "text": "École polytechnique (Cao đẳng Bách khoa), hay còn được nhắc đến với tên X, là một trong những grande école nổi tiếng nhất Pháp và người dân Pháp coi đây là trường đào tạo kĩ sư nổi tiếng nhất tại Pháp."
+      }
+    ]
+  },
+  {
+    "id": "3968f731-6429-44f0-a92d-98b00c327313",
+    "answer": "Sony Music Entertainment",
+    "evidence": [
+      {
+        "title": "Backstreet's Back",
+        "sent_id": 0,
+        "text": "Backstreet's Back là album phòng thu thứ hai của nhóm nhạc nam nước Mỹ Backstreet Boys, phát hành trên toàn cầu (ngoại trừ Hoa Kỳ) vào ngày 11 tháng 8 năm 1997 bởi Jive Records."
+      },
+      {
+        "title": "Jive Records",
+        "sent_id": 0,
+        "text": "Jive Records là một hãng thu âm có trụ sở tại thành phố New York, thuộc sở hữu của Sony Music Entertainment, và hoạt động dưới sự quản lý của Zomba Label Group."
+      }
+    ]
+  },
+  {
+    "id": "6c0cb66b-104c-4628-81cd-a9795b2bf281",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "The Wall",
+        "sent_id": 3,
+        "text": "Ý tưởng thực hiện xuất hiện từ tour diễn In the Flesh Tour (1977) khi những thất vọng của tay bass Roger Waters từ thái độ thô lỗ của người hâm mộ đã trở nên rất nghiêm trọng tới mức anh muốn dựng nên một bức tường trên sân khấu ngăn cách ban nhạc với khán giả phía dưới."
+      },
+      {
+        "title": "Roger Waters",
+        "sent_id": 0,
+        "text": "George Roger Waters (sinh ngày 6 tháng 9 năm 1943) là một nhạc sĩ, ca sĩ và nhà sản xuất âm nhạc người Anh."
+      }
+    ]
+  },
+  {
+    "id": "3780d5ce-b2f7-4e7d-a985-8c82bc9530f7",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Javier Zanetti",
+        "sent_id": 1,
+        "text": "Anh gia nhập câu lạc bộ bóng đá Inter Milan năm 1995 và là đội trưởng câu lạc bộ này từ năm 1999 đến khi kết thúc sự nghiệp thi đấu quốc tế vào năm 2014."
+      },
+      {
+        "title": "Inter Milan",
+        "sent_id": 1,
+        "text": "Ở đấu trường quốc tế, Inter cũng sở hữu 9 danh hiệu với 3 chức vô địch Cúp C1 châu Âu/UEFA Champions League, 3 Cúp UEFA/Europa League cùng 3 Cúp Liên lục địa/Cúp thế giới các câu lạc bộ."
+      }
+    ]
+  },
+  {
+    "id": "bfaed32d-6f19-4a0f-9fe3-39ba0fa8da05",
+    "answer": "Quần đảo Eo Biển",
+    "evidence": [
+      {
+        "title": "BBC Two",
+        "sent_id": 0,
+        "text": "BBC Two là kênh truyền hình thiết yếu thứ hai của BBC, phát sóng trên toàn lãnh thổ Vương quốc Anh, Đảo Man và Quần đảo Eo Biển."
+      },
+      {
+        "title": "Quần đảo Eo Biển",
+        "sent_id": 0,
+        "text": "Quần đảo Eo Biển (tiếng Anh: Channel Islands, tiếng Norman: Îles d'la Manche, tiếng Pháp: Îles Anglo-Normandes hay Îles de la Manche) là một thuộc địa Hoàng gia Anh Quốc tại eo biển Manche, ngoài khơi bờ biển Normandy của Pháp."
+      }
+    ]
+  },
+  {
+    "id": "6fd46dd5-0f5c-463f-82f8-d653fe6ad18e",
+    "answer": "1895",
+    "evidence": [
+      {
+        "title": "Richard Smalley",
+        "sent_id": 1,
+        "text": "Ông trở thành chủ nhân của Giải Nobel Hóa học năm 1996."
+      },
+      {
+        "title": "Giải Nobel hóa học",
+        "sent_id": 1,
+        "text": "Đây là một trong 5 giải thuộc Giải Nobel thiết lập theo di chúc của Alfred Nobel năm 1895, tặng thưởng cho các đóng góp xuất sắc trong ngành hoá học, vật lý học, văn chương, hoà bình, triết học và y khoa."
+      }
+    ]
+  },
+  {
+    "id": "32abb2ea-9bdd-4829-91a7-2ba13c563363",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Business Insider",
+        "sent_id": 0,
+        "text": "Business Insider là một tờ báo điện tử về doanh nghiệp, người nổi tiếng và các tin tức tài chính và kinh doanh Mỹ khởi đầu vào tháng 2 năm 2009 và có trụ sở tại thành phố New York và thuộc công ty Insider Inc.."
+      },
+      {
+        "title": "Thành phố New York",
+        "sent_id": 0,
+        "text": "New York, thường được gọi là Thành phố New York (tiếng Anh: New York City; gọi tắt là NYC) nhằm phân biệt với tiểu bang New York, là thành phố đông dân nhất của Hoa Kỳ."
+      }
+    ]
+  },
+  {
+    "id": "4a50a4cd-4b65-4db7-a4d1-3dd6ba110e53",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Carl Linnaeus",
+        "sent_id": 0,
+        "text": "Carl Linnæus (23 tháng 5 năm 1707 - 10 tháng 1 năm 1778), cũng được biết đến với quý danh Carl von Linné, là một nhà thực vật học, một bác sĩ kiêm nhà động vật học người Thụy Điển, người đã đặt nền móng cho hệ thống danh pháp hiện đại."
+      },
+      {
+        "title": "Thụy Điển",
+        "sent_id": 0,
+        "text": "Thụy Điển (tiếng Thụy Điển: Sverige), tên chính thức là Vương quốc Thụy Điển (tiếng Thụy Điển: Konungariket Sverige), là một quốc gia ở Bắc Âu, giáp Na Uy ở phía Tây và Phần Lan ở phía Đông Bắc, nối với Đan Mạch bằng cầu Öresund ở phía Nam, phần biên giới còn lại giáp Biển Baltic và Biển Kattegat."
+      }
+    ]
+  },
+  {
+    "id": "c4e8cb92-c927-4cf1-8373-fb977dc209e4",
+    "answer": "2",
+    "evidence": [
+      {
+        "title": "Seven Nation Army",
+        "sent_id": 0,
+        "text": "\"Seven Nation Army\" là ca khúc mở đầu trong album Elephant của ban nhạc alternative rock người Mỹ, The White Stripes."
+      },
+      {
+        "title": "Seven Nation Army",
+        "sent_id": 1,
+        "text": "Ca khúc này được phát hành dưới dạng đĩa đơn vào đầu năm 2003 và trở thành sản phẩm nổi tiếng nhất của ban nhạc."
+      },
+      {
+        "title": "The White Stripes",
+        "sent_id": 1,
+        "text": "Ban nhạc bao gồm 2 thành viên: tay trống Meg White và nhạc sĩ - nghệ sĩ đa nhạc cụ Jack White."
+      }
+    ]
+  },
+  {
+    "id": "d594de22-7e2d-410d-904c-eb6791d14c5f",
+    "answer": "Okhotsk",
+    "evidence": [
+      {
+        "title": "TV Asahi",
+        "sent_id": 0,
+        "text": "Tập đoàn TV Asahi (株式会社テレビ朝日, Kabushiki-gaisha Terebi Asahi) (TYO: 9409), còn gọi là EX và Tele-Asa (テレ朝, Tere Asa), là một mạng truyền hình Nhật Bản có trụ sở đặt tại Roppongi, Minato, Tokyo, Nhật Bản."
+      },
+      {
+        "title": "Nhật Bản",
+        "sent_id": 1,
+        "text": "Quốc gia này nằm bên rìa phía đông của các biển: Nhật Bản, Hoa Đông, phía tây giáp với bán đảo Triều Tiên qua biển Nhật Bản, phía bắc giáp với vùng Viễn Đông của Liên bang Nga theo biển Okhotsk và phía nam giáp với đảo Đài Loan qua biển Hoa Đông."
+      }
+    ]
+  },
+  {
+    "id": "c2d97ba4-17be-4a99-b2fa-31b5e7a6ea51",
+    "answer": "8.804.190 người",
+    "evidence": [
+      {
+        "title": "Christina Aguilera",
+        "sent_id": 3,
+        "text": "Aguilera là một trong những nghệ sĩ âm nhạc bán đĩa nhạc chạy nhất mọi thời đại với hơn 75 triệu đĩa được bán ra trên toàn thế giới.Sinh ra ở Thành phố New York và lớn lên ở Pennsylvania, Aguilera đã xuất hiện trên các chương trình truyền hình trong những năm đầu sự nghiệp, trước khi ký hợp đồng thu âm với RCA Records vào năm 1998."
+      },
+      {
+        "title": "Thành phố New York",
+        "sent_id": 1,
+        "text": "Với dân số năm 2020 là 8.804.190 người, phân bổ trên 300,46 dặm vuông Anh (778,2 km2), Thành phố New York là thành phố có mật độ dân số cao nhất ở Hoa Kỳ."
+      }
+    ]
+  },
+  {
+    "id": "23a3d0e3-a42a-4fcd-8368-262b3ee36f54",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Roberto Rivelino",
+        "sent_id": 0,
+        "text": "Roberto Rivelino hay Rivellino (sinh 1 tháng 1 năm 1946 tại São Paulo) là một cầu thủ bóng đá người Brasil, nổi tiếng với những cú sút chân trái uy lực, những pha sút phạt sấm sét, những đường chuyền dài chuẩn xác và ông cũng nổi tiếng với bộ ria mép lớn đặc trưng."
+      },
+      {
+        "title": "Donna Summer",
+        "sent_id": 0,
+        "text": "LaDonna Adrian Gaines (31 tháng 12 năm 1948 – 17 tháng 5 năm 2012), được biết đến bởi nghệ danh Donna Summer, là nữ ca sĩ, người viết bài hát và họa sĩ người Mỹ."
+      }
+    ]
+  },
+  {
+    "id": "9fc720cd-1904-4b4b-b989-0f6b72748b34",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Anders Lindegaard",
+        "sent_id": 0,
+        "text": "Anders Rosenkrantz Lindegaard (sinh ngày 13 tháng 4 năm 1984) là 1 cầu thủ bóng đá người Đan Mạch hiện đang thi đấu cho câu lạc bộ West Bromwich Albion ở vị trí thủ môn."
+      },
+      {
+        "title": "Cat Stevens",
+        "sent_id": 0,
+        "text": "Yusuf Islam (tên khai sinh Steven Demetre Georgiou, sinh ngày 21 tháng 7 năm 1948), thường được gọi theo tên trước đây là Cat Stevens, là một ca sĩ kiêm nhạc sĩ người Anh, một nghệ sĩ sử dụng được nhiều nhạc cụ, một nhà giáo dục, nhà từ thiện, và đáng chú ý là việc ông đã cải đạo sang đạo Hồi.Đầu những năm 1970, album của ông có tên gọi Tea for the Tillerman và Teaser and the Firecat đều được chứng nhận bạch kim x3 (triple platinum) của RIAA tại Mỹ."
+      }
+    ]
+  },
+  {
+    "id": "a71fa999-6725-4ac6-a6a0-53c5c5ce429e",
+    "answer": "1964",
+    "evidence": [
+      {
+        "title": "Emmanuelle Charpentier",
+        "sent_id": 3,
+        "text": "Năm 2020, Charpentier và Jennifer Doudna được trao giải Nobel Hóa học \"vì sự phát triển của phương pháp chỉnh sửa bộ gen.\""
+      },
+      {
+        "title": "Jennifer Doudna",
+        "sent_id": 0,
+        "text": "Jennifer Anne Doudna (sinh ngày 19 tháng 2 năm 1964) là một nhà hóa sinh người Mỹ được biết đến với công trình tiên phong trong lĩnh vực chỉnh sửa gen CRISPR."
+      }
+    ]
+  },
+  {
+    "id": "286eddbb-788c-4bca-bbcc-2d50aa1c0313",
+    "answer": "X-Men: Thế hệ thứ nhất",
+    "evidence": [
+      {
+        "title": "Rose Byrne",
+        "sent_id": 3,
+        "text": "Năm 2011, cô diễn xuất trong nhiều phim thành công về thương mại như Insidious, X-Men: First Class và Bridesmaids."
+      },
+      {
+        "title": "X-Men: Thế hệ thứ nhất",
+        "sent_id": 0,
+        "text": "Dị nhân: Thế hệ đầu tiên (tựa gốc tiếng Anh: X-Men: First Class) là một bộ phim siêu anh hùng của đạo diễn Matthew Vaughn và do sản xuất Bryan Singer, dựa trên các nhân vật X-Men xuất hiện trong Marvel Comics."
+      }
+    ]
+  },
+  {
+    "id": "0f81aefc-35ac-4cbc-9e0e-de7b344a4641",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Alan Turing",
+        "sent_id": 0,
+        "text": "Alan Mathison Turing OBE FRS (23 tháng 6 năm 1912 – 7 tháng 6 năm 1954) là một nhà toán học, logic học và mật mã học người Anh, được xem là cha đẻ của ngành khoa học máy tính và A.I (Trí tuệ nhân tạo)."
+      },
+      {
+        "title": "Alicia Keys",
+        "sent_id": 0,
+        "text": "Alicia Keys (sinh ngày 25 tháng 1 năm 1981 với tên khai sinh là Alicia J. Augello-Cook) là một ca sĩ dòng nhạc R&B, nhạc sĩ và nghệ sĩ chơi dương cầm người Mỹ."
+      }
+    ]
+  },
+  {
+    "id": "f3523b5b-c611-4342-83ca-a2b5767d16f5",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "David Luiz",
+        "sent_id": 0,
+        "text": "David Luiz Moreira Marinho (sinh ngày 22 tháng 4 năm 1987 tại Diadema, São Paulo, Brasil), thường gọi là David Luiz, là cầu thủ bóng đá người Brasil thi đấu ở vị trí trung vệ cho câu lạc bộ Flamengo."
+      },
+      {
+        "title": "Christian Vieri",
+        "sent_id": 0,
+        "text": "Christian Vieri (sinh 12 tháng 7 năm 1973 tại Bologna, Ý), biệt danh Bobo, là một cựu cầu thủ bóng đá người Ý, thi đấu ở vị trí tiền đạo trung tâm."
+      }
+    ]
+  },
+  {
+    "id": "dafb9d48-c10d-441b-9265-68fb58b2cbd3",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Frits Zernike",
+        "sent_id": 0,
+        "text": "Frits Zernike (1888-1966) là nhà vật lý người Hà Lan."
+      },
+      {
+        "title": "Hà Lan",
+        "sent_id": 0,
+        "text": "Hà Lan hay Hòa Lan (tiếng Hà Lan: Nederland [ˈneːdərˌlɑnt]  ( nghe)) là một quốc gia tại Tây Âu."
+      }
+    ]
+  },
+  {
+    "id": "6e95c972-2a8e-4356-8720-1ac026174768",
+    "answer": "NAS",
+    "evidence": [
+      {
+        "title": "Barbara McClintock",
+        "sent_id": 8,
+        "text": "Bà được công nhận là một trong những chuyên gia hàng đầu trong lĩnh vực này, được trao các quỹ hỗ trợ nghiên cứu danh giá, và được bầu làm viện sĩ Viện Hàn lâm Khoa học Quốc gia Hoa Kỳ năm 1944."
+      },
+      {
+        "title": "Viện Hàn lâm Khoa học Quốc gia Hoa Kỳ",
+        "sent_id": 0,
+        "text": "Viện Hàn lâm Khoa học Quốc gia Hoa Kỳ (tiếng Anh: National Academy of Sciences, viết tắt NAS) là một tổ chức ở Hoa Kỳ mà các thành viên phục vụ pro bono (tình nguyện vì lợi ích chung) như \"các cố vấn cho quốc gia về khoa học, kỹ thuật và y học\"."
+      }
+    ]
+  },
+  {
+    "id": "7623a476-8f6a-4446-ab2c-5ae9bc0d0458",
+    "answer": "Real Madrid C.F.",
+    "evidence": [
+      {
+        "title": "Javier Saviola",
+        "sent_id": 1,
+        "text": "Nổi tiếng với tốc độ, khả năng dẫn bóng và ghi bàn từ nhiều vị trí trên sân, anh từng thi đấu cho cả Barcelona và Real Madrid."
+      },
+      {
+        "title": "Real Madrid C.F.",
+        "sent_id": 0,
+        "text": "Được thành lập vào ngày 6 tháng 3 năm 1902 với tên gọi Câu lạc bộ bóng đá Madrid, câu lạc bộ có truyền thống mặc bộ trang phục sân nhà màu trắng kể từ khi thành lập."
+      }
+    ]
+  },
+  {
+    "id": "ef6e5af6-d077-40a4-8a87-ef556e115667",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "Oprah Winfrey",
+        "sent_id": 1,
+        "text": "Bà được biết đến với chương trình trò chuyện The Oprah Winfrey Show, đây là chương trình truyền hình được đánh giá cao nhất trong lịch sử và được phát sóng trên toàn quốc trong vòng 25 năm liên tục, từ năm 1986 đến 2011 từ Chicago."
+      },
+      {
+        "title": "The Oprah Winfrey Show",
+        "sent_id": 13,
+        "text": "Chương trình kết thúc phát sóng vào ngày 25 tháng 5 năm 2011."
+      }
+    ]
+  },
+  {
+    "id": "3396bfca-95b8-4962-abda-9bd51e63891b",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Diego Costa",
+        "sent_id": 0,
+        "text": "Diego da Silva Costa (tiếng Tây Ban Nha: [ˈdjeɣo ða ˈsilβa ˈkosta], tiếng Bồ Đào Nha: [ˈdʒjeɡu dɐ ˈsiwvɐ ˈkɔstɐ]; sinh ngày 7 tháng 10 năm 1988) là cầu thủ bóng đá người Tây Ban Nha gốc Brasil thi đấu ở vị trí tiền đạo cho Atlético Mineiro tại Brasil và đội tuyển Tây Ban Nha."
+      },
+      {
+        "title": "Bette Midler",
+        "sent_id": 0,
+        "text": "Bette Midler (sinh ngày 1 tháng 12 năm 1945) là một nữ ca sĩ, diễn viên người Mỹ (một nghệ danh khác là The Divine Miss M)."
+      }
+    ]
+  },
+  {
+    "id": "86a661ea-c0c8-4a7a-ab27-5de423fb9bda",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Roy Makaay",
+        "sent_id": 0,
+        "text": "Rudolphus Antonius \"Roy\" Makaay (sinh ngày 9 tháng 3 năm 1975) là một HLV bóng đá người Hà Lan và là cựu cầu thủ bóng đá, từng chơi ở vị trí Tiền đạo."
+      },
+      {
+        "title": "Brad Pitt",
+        "sent_id": 0,
+        "text": "Brad Pitt (tên thật là William Bradley Pitt sinh ngày 18 tháng 12 năm 1963) là một diễn viên và nhà sản xuất phim người Mỹ."
+      }
+    ]
+  },
+  {
+    "id": "e498769f-666e-4bca-91ee-eaa7cf8d9d75",
+    "answer": "cho người đã có đóng góp to lớn trong việc đẩy mạnh tình đoàn kết giữa các quốc gia, trong việc giải trừ hoặc hạn chế các lực lượng vũ trang và trong việc tổ chức hay xúc tiến các hội nghị hòa bình",
+    "evidence": [
+      {
+        "title": "Juan Manuel Santos",
+        "sent_id": 1,
+        "text": "Ông được trao giải Nobel Hòa bình 2016 vì \"những nỗ lực kiên định của ông để kết thúc cuộc nội chiến kéo dài hơn 50 năm ở đất nước mình\"."
+      },
+      {
+        "title": "Giải Nobel Hòa bình",
+        "sent_id": 1,
+        "text": "Theo nguyện vọng ghi trong di chúc của Alfred Nobel, Giải Nobel hòa bình nên được trao \"cho người đã có đóng góp to lớn trong việc đẩy mạnh tình đoàn kết giữa các quốc gia, trong việc giải trừ hoặc hạn chế các lực lượng vũ trang và trong việc tổ chức hay xúc tiến các hội nghị hòa bình\"."
+      }
+    ]
+  },
+  {
+    "id": "8f8c3d67-8fb7-469b-9aef-d21a37915be8",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Roy Makaay",
+        "sent_id": 0,
+        "text": "Rudolphus Antonius \"Roy\" Makaay (sinh ngày 9 tháng 3 năm 1975) là một HLV bóng đá người Hà Lan và là cựu cầu thủ bóng đá, từng chơi ở vị trí Tiền đạo."
+      },
+      {
+        "title": "Gary Lineker",
+        "sent_id": 0,
+        "text": "Gary Winston Lineker, OBE (sinh 30 tháng 11 năm 1960 tại Leicester) là một cựu cầu thủ bóng đá người Anh, người đã ghi 10 bàn cho đội tuyển Anh tại hai kỳ World Cup và hiện là bình luận viên thể thao cho đài BBC."
+      }
+    ]
+  },
+  {
+    "id": "b9dce8c2-799c-4109-a19d-6bfd07deb1b9",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "Garret Hobart",
+        "sent_id": 0,
+        "text": "Garret Augustus Hobart (3 tháng 6 năm 1844 – ngày 21 tháng 11 năm 1899) là Phó Tổng thống của Hoa Kỳ thứ 24, tại vị từ năm 1897, cho đến khi ông qua đời năm 1899."
+      },
+      {
+        "title": "Kamala Harris",
+        "sent_id": 0,
+        "text": "Kamala Devi Harris ( () KAH-mə-lə-_-DAY; sinh ngày 20 tháng 10 năm 1964) là một chính trị gia và luật sư người Mỹ, phó tổng thống thứ 49 và là đương nhiệm của Hoa Kỳ."
+      }
+    ]
+  },
+  {
+    "id": "a2755922-3529-42fe-8dc5-55e9117755b5",
+    "answer": "Edinburgh",
+    "evidence": [
+      {
+        "title": "Grand Theft Auto V",
+        "sent_id": 0,
+        "text": "Grand Theft Auto V là một trò chơi điện tử hành động phiêu lưu năm 2013 do Rockstar North phát triển và Rockstar Games phát hành."
+      },
+      {
+        "title": "Rockstar North",
+        "sent_id": 0,
+        "text": "Rockstar North Limited (trước đây là DMA Design Limited) là một công ty phát triển trò chơi điện tử Anh và một studio của Rockstar Games có trụ sở tại Edinburgh."
+      }
+    ]
+  },
+  {
+    "id": "4bf0abaa-b27b-45fc-a8c9-08e6765f9812",
+    "answer": "Paris, lle-de-France, ở nước Pháp",
+    "evidence": [
+      {
+        "title": "Hugues Capet",
+        "sent_id": 1,
+        "text": "Là con trai của một vị công tước của người Pháp, Hugues le Grand, Hugues Capet được xem là thủy tổ của Vương tộc Capet, dòng họ đã cầm quyền cai trị nước Pháp cho đến năm 1848 (một nhánh của họ Capet là Nhà Bourbon thậm chí còn giữ ngôi vua Tây Ban Nha cho tới ngày nay)."
+      },
+      {
+        "title": "Hugues le Grand",
+        "sent_id": 1,
+        "text": "Hugues le Grand (898-16 tháng 6 năm 956) đã là một vị công tước người Frank và là một bá tước của Paris, cha của Hugues là vua Robert I của Pháp và bác của Hugues là vua Eudes I. Hugues chào đời tại Paris, lle-de-France, ở nước Pháp."
+      }
+    ]
+  },
+  {
+    "id": "1f9c660e-e45b-4587-af5e-1380d92068a0",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Bette Davis",
+        "sent_id": 0,
+        "text": "Ruth Elizabeth \"Bette\" Davis (5 tháng 4 năm 1908 – 6 tháng 10 năm 1989) là một nữ diễn viên điện ảnh, truyền hình và sân khấu người Mỹ đã từng hai lần đoạt tượng vàng giải Oscar."
+      },
+      {
+        "title": "Eden Hazard",
+        "sent_id": 0,
+        "text": "Eden Michael Hazard (sinh ngày 7 tháng 1 năm 1991) là một cầu thủ bóng đá người Bỉ hiện đang chơi ở vị trí tiền đạo cánh cho câu lạc bộ Real Madrid tại La Liga và là Đội trưởng của Đội tuyển bóng đá quốc gia Bỉ."
+      }
+    ]
+  },
+  {
+    "id": "33f9c3c7-84c2-4a83-9877-e59e44ae3457",
+    "answer": "1",
+    "evidence": [
+      {
+        "title": "Glen Johnson",
+        "sent_id": 2,
+        "text": "Anh bắt đầu sự nghiệp tại câu lạc bộ West Ham United, và đến Chelsea với giá chuyển nhượng 6 triệu £ vào năm 2003."
+      },
+      {
+        "title": "West Ham United F.C.",
+        "sent_id": 1,
+        "text": "West Ham United đã 3 lần đoạt Cúp FA, 1 lần đoạt Cúp C2 châu Âu và 1 lần đoạt cúp Intertoto."
+      }
+    ]
+  },
+  {
+    "id": "bcba3bf6-5dda-4819-884d-354afe3feb00",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Kasper Schmeichel",
+        "sent_id": 0,
+        "text": "Kasper Peter Schmeichel (sinh 5 tháng 11 năm 1986 ở Copenhagen) là một cầu thủ bóng đá chuyên nghiệp người Đan Mạch."
+      },
+      {
+        "title": "Frank Rijkaard",
+        "sent_id": 0,
+        "text": "Franklin Edmundo \"Frank\" Rijkaard (sinh 30 tháng 9 năm 1962 tại Amsterdam) là một huấn luyện viên và cựu cầu thủ bóng đá người Hà Lan."
+      }
+    ]
+  },
+  {
+    "id": "01d88d18-ce62-4fd0-9008-fe04d8ce60cc",
+    "answer": "99,9 km²",
+    "evidence": [
+      {
+        "title": "Craig Mello",
+        "sent_id": 0,
+        "text": "Craig Cameron Mello (sinh ngày 18 tháng 10 năm 1960) là một nhà sinh vật học người Mỹ và là giáo sư về dược phẩm phân tử tại trường y thuộc Đại học Massachusetts ở Worcester, Massachusetts."
+      },
+      {
+        "title": "Worcester, Massachusetts",
+        "sent_id": 1,
+        "text": "Thành phố có tổng diện tích 99,9 km², trong đó diện tích đất là 97,3 km²."
+      }
+    ]
+  },
+  {
+    "id": "2d0f06b1-e5ba-4123-af7e-43f292b1ebf3",
+    "answer": "How I Met Your Mother",
+    "evidence": [
+      {
+        "title": "Alyson Hannigan",
+        "sent_id": 1,
+        "text": "Cô được biết đến nhờ vai diễn Willow Rosenberg trong loạt phim Buffy the Vampire Slayer (1997–2003), trong đó phải kể đến vai diễn Lily Aldrin trong loạt phim hài kịch tình huống nổi tiếng của đài CBS How I Met Your Mother (2005–2014) và Michelle Flaherty trong American Pie (1999–nay)."
+      },
+      {
+        "title": "How I Met Your Mother",
+        "sent_id": 1,
+        "text": "Lấy bối cảnh ở Manhattan, bộ phim thuật lại đời sống xã hội và tình cảm của Ted Mosby (Josh Radnor) và những người bạn của anh ấy bao gồm Marshall Eriksen (Jason Segel), Robin Scherbatsky (Cobie Smulders), Lily Aldrin (Alyson Hannigan) và Barney Stinson (Neil Patrick Harris)."
+      }
+    ]
+  },
+  {
+    "id": "81491d79-48dd-4113-a09e-3034674b4dcf",
+    "answer": "26 bang",
+    "evidence": [
+      {
+        "title": "Johann Heinrich Lambert",
+        "sent_id": 0,
+        "text": "Johann Heinrich Lambert (sinh ngày 26 tháng 8 năm 1728 - mất ngày 25 tháng 9 năm 1777) là một nhà nhà toán học, vật lý học, triết học và thiên văn học người Thụy Sĩ."
+      },
+      {
+        "title": "Thụy Sĩ",
+        "sent_id": 1,
+        "text": "Quốc gia này gồm có 26 bang, và thành phố Bern là nơi đặt trụ sở nhà đương cục liên bang."
+      }
+    ]
+  },
+  {
+    "id": "41d2d19b-7433-4ff7-b537-fda82495ec5c",
+    "answer": "Newcastle United F.C.",
+    "evidence": [
+      {
+        "title": "Alan Shearer",
+        "sent_id": 0,
+        "text": "Alan Shearer (Sinh 13 tháng 8 năm 1970 ở Gosforth, Northumberland) là một cầu thủ bóng đá người Anh, Alan Shearer từng khoác áo đội tuyển Anh và 3 câu lạc bộ  Premiership của Anh: Southampton, Blackburn Rovers và Newcastle United."
+      },
+      {
+        "title": "Newcastle United F.C.",
+        "sent_id": 0,
+        "text": "Câu lạc bộ bóng đá Newcastle United là một câu lạc bộ bóng đá chuyên nghiệp Anh đặt trụ sở tại thành phố Newcastle ở miền Đông Bắc nước Anh."
+      }
+    ]
+  },
+  {
+    "id": "22a06ecf-a247-4618-9f18-3d215e5ff9a0",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Don't Mess Up My Tempo",
+        "sent_id": 1,
+        "text": "Được phát hành vào ngày 2 tháng 11 năm 2018 bởi SM Entertainment."
+      },
+      {
+        "title": "SM Entertainment",
+        "sent_id": 1,
+        "text": "Đây là một trong những công ty giải trí lớn nhất Hàn Quốc, được thành lập vào năm 1995 bởi CEO và nhà sản xuất âm nhạc Lee Soo-man."
+      }
+    ]
+  },
+  {
+    "id": "802d47d5-81a4-4cde-bf8f-17b4344b7f98",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Danny Welbeck",
+        "sent_id": 0,
+        "text": "Daniel Nii Tackie Mensah Welbeck hay còn được gọi là Danny Welbeck (sinh ngày 26 Tháng 11 năm 1990) là một cầu thủ bóng đá Anh hiện đang thi đấu cho Brighton & Hove Albion  và đội tuyển Anh ở vị trí tiền đạo."
+      },
+      {
+        "title": "Dwight Yorke",
+        "sent_id": 0,
+        "text": "Dwight Eversley Yorke (sinh ngày 3 tháng 11 năm 1971) là một cựu cầu thủ bóng đá người Trinidad và Tobago."
+      }
+    ]
+  },
+  {
+    "id": "ff038f9d-c076-46f7-8975-c913a6a1cf41",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Tomorrow X Together",
+        "sent_id": 0,
+        "text": "Tomorrow X Together (tiếng Triều Tiên: 투모로우바이투게더; tiếng Nhật: トゥモローバイトゥギャザー), thường được gọi là TXT ( TEE-eks-tee), là một nhóm nhạc nam Hàn Quốc được thành lập bởi Big Hit Music."
+      },
+      {
+        "title": "Big Hit Music",
+        "sent_id": 0,
+        "text": "Big Hit Music (tiếng Triều Tiên: 빅히트 뮤직; trước đây là Big Hit Entertainment) là một công ty giải trí của Hàn Quốc được thành lập vào năm 2005 bởi Bang Si-hyuk."
+      }
+    ]
+  },
+  {
+    "id": "3de879b1-3ba5-484e-9bc3-a10aacb6af0d",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Daniel Passarella",
+        "sent_id": 0,
+        "text": "Daniel Alberto Passarella (sinh 25 tháng 5 năm 1953 tại Chacabuco, thuộc tỉnh Buenos Aires) là một cựu trung vệ bóng đá người Argentina đồng thời là cựu huấn luyện viên của Argentina và Đội tuyển bóng đá quốc gia Uruguay."
+      },
+      {
+        "title": "William A. Wheeler",
+        "sent_id": 0,
+        "text": "William Almon Wheeler (30 tháng 6 năm 1819 –  4 tháng 6 năm 1887) là một chính trị gia và luật sư."
+      }
+    ]
+  },
+  {
+    "id": "40a5eac1-0b2b-428d-ac0e-3d5e38bdf396",
+    "answer": "có diện tích là 301.338 km²",
+    "evidence": [
+      {
+        "title": "Dino Zoff",
+        "sent_id": 0,
+        "text": "Dino Zoff (sinh ngày 28 tháng 2 năm 1942) là cựu cầu thủ bóng đá Ý, chơi ở vị trí thủ môn và là cầu thủ lớn tuổi nhất trong lịch sử từng vô địch World Cup, vào năm ông 40 tuổi khi đang là đội trưởng đội tuyển Ý tại World Cup 1982 tổ chức tại Tây Ban Nha."
+      },
+      {
+        "title": "Ý",
+        "sent_id": 3,
+        "text": "Ý có diện tích là 301.338 km², và phần lớn có khí hậu ôn đới theo mùa và Địa Trung Hải."
+      }
+    ]
+  },
+  {
+    "id": "8df55b36-7333-4664-9e81-b03442998993",
+    "answer": "2",
+    "evidence": [
+      {
+        "title": "Bo Peep Bo Peep",
+        "sent_id": 1,
+        "text": "Bài hát được phát hành vào ngày 27 tháng 11 năm 2009, nằm trong album phòng thu đầu tay của nhóm Absolute First Album."
+      },
+      {
+        "title": "Absolute First Album",
+        "sent_id": 1,
+        "text": "Album đạt vị trí thứ 2 trên Gaon tuần."
+      }
+    ]
+  },
+  {
+    "id": "0a18b1bc-32c2-43f2-9dea-3e9175cc1a01",
+    "answer": "George Wells Beadle",
+    "evidence": [
+      {
+        "title": "Charles Townes",
+        "sent_id": 3,
+        "text": "Ông cùng với George Beadle, Charles Draper, John Enders, Donald A. Glaser, Joshua Lederberg, Willard Libby, Linus Pauling, Edward Purcell, Isidor Rabi, Emilio Segrè, William Shockley, Edward Teller, James Van Allen và Robert Woodward trở thành đại diện của các nhà khoa học Hoa Kỳ, các nhân vật của năm 1960."
+      },
+      {
+        "title": "George Wells Beadle",
+        "sent_id": 0,
+        "text": "George Wells Beadle (22.10 1903 – 9.6.1989) là nhà di truyền học người Mỹ, đã đoạt giải Nobel Sinh lý và Y khoa chung với Edward Lawrie Tatum cho công trình phát hiện ra vai trò cụ thể của gen trong hình thành tính trạng của sinh vật bằng giả thuyết một gen - một enzym."
+      }
+    ]
+  },
+  {
+    "id": "f0d39be7-bb74-4c1d-9d96-7ecc929d9761",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Ozzy Osbourne",
+        "sent_id": 7,
+        "text": "Ông được ghi danh vào Đại sảnh danh vọng Rock and Roll dưới tư cách thành viên của Black Sabbath, đồng thời có tên trong Đại sảnh danh vọng âm nhạc Anh dưới tư cách nghệ sĩ solo và thành viên của Black Sabbath."
+      },
+      {
+        "title": "Đại sảnh Danh vọng Rock and Roll",
+        "sent_id": 0,
+        "text": "Đại sảnh Danh vọng Rock and Roll (tiếng Anh: Rock and Roll Hall of Fame) là một bảo tàng nằm ở bờ hồ Erie tại khu thương mại Cleveland, Ohio, Hoa Kỳ."
+      }
+    ]
+  },
+  {
+    "id": "a6dd8a0c-2d1f-43e4-b129-1f84922e9314",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Frank Rijkaard",
+        "sent_id": 0,
+        "text": "Franklin Edmundo \"Frank\" Rijkaard (sinh 30 tháng 9 năm 1962 tại Amsterdam) là một huấn luyện viên và cựu cầu thủ bóng đá người Hà Lan."
+      },
+      {
+        "title": "Hà Lan",
+        "sent_id": 3,
+        "text": "Năm thành phố lớn nhất của Hà Lan là Amsterdam, Rotterdam, Den Haag (La Haye), Utrecht và Eindhoven."
+      }
+    ]
+  },
+  {
+    "id": "aa3228b8-9aa3-4664-93d8-ed0a6c88561d",
+    "answer": "có diện tích là 301.338 km²",
+    "evidence": [
+      {
+        "title": "Dino Zoff",
+        "sent_id": 0,
+        "text": "Dino Zoff (sinh ngày 28 tháng 2 năm 1942) là cựu cầu thủ bóng đá Ý, chơi ở vị trí thủ môn và là cầu thủ lớn tuổi nhất trong lịch sử từng vô địch World Cup, vào năm ông 40 tuổi khi đang là đội trưởng đội tuyển Ý tại World Cup 1982 tổ chức tại Tây Ban Nha."
+      },
+      {
+        "title": "Ý",
+        "sent_id": 3,
+        "text": "Ý có diện tích là 301.338 km², và phần lớn có khí hậu ôn đới theo mùa và Địa Trung Hải."
+      }
+    ]
+  },
+  {
+    "id": "9f74b1be-d279-4d07-acd8-c0d13a2a5141",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Bette Davis",
+        "sent_id": 0,
+        "text": "Ruth Elizabeth \"Bette\" Davis (5 tháng 4 năm 1908 – 6 tháng 10 năm 1989) là một nữ diễn viên điện ảnh, truyền hình và sân khấu người Mỹ đã từng hai lần đoạt tượng vàng giải Oscar."
+      },
+      {
+        "title": "Gene Kelly",
+        "sent_id": 0,
+        "text": "Eugene Curran \"Gene\" Kelly (23 tháng 8 năm 1912 – 2 tháng 2 năm 1996) là một vũ sư, diễn viên, ca sĩ, đạo diễn phim, nhà sản xuất phim và biên đạo múa người Mỹ."
+      }
+    ]
+  },
+  {
+    "id": "5d09b404-e315-4e22-998e-58c0069c9298",
+    "answer": "cách mà chất khí nở ra vì nhiệt",
+    "evidence": [
+      {
+        "title": "Jacques Charles",
+        "sent_id": 1,
+        "text": "Ông nổi tiếng nhờ đinh luật mang tên mình, Định luật Charles."
+      },
+      {
+        "title": "Định luật Charles",
+        "sent_id": 0,
+        "text": "Định luật Charles (hay còn gọi là định luật thể tích) là một định luật khí thí nghiệm mô tả cách mà chất khí nở ra vì nhiệt."
+      }
+    ]
+  },
+  {
+    "id": "0fbc5987-6c13-45d5-bd8a-1d0837db7c39",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "De Kuip",
+        "sent_id": 0,
+        "text": "Sân vận động Feijenoord (tiếng Hà Lan: Stadion Feijenoord, phát âm [ˌstaːdijɔn ˈfɛiənoːrt]), thường được biết đến nhiều hơn với biệt danh De Kuip (phát âm [də ˈkœyp]), là một sân vận động ở Rotterdam, Hà Lan."
+      },
+      {
+        "title": "Hà Lan",
+        "sent_id": 0,
+        "text": "Hà Lan hay Hòa Lan (tiếng Hà Lan: Nederland [ˈneːdərˌlɑnt]  ( nghe)) là một quốc gia tại Tây Âu."
+      }
+    ]
+  },
+  {
+    "id": "b4f0715c-f754-4896-ab24-216ad2dc452f",
+    "answer": "1936",
+    "evidence": [
+      {
+        "title": "F.K. Dinamo Moskva",
+        "sent_id": 2,
+        "text": "Khẩu hiệu của Dinamo là \"Sức mạnh là Động lực\", do nhà văn nổi tiếng Liên Xô Maksim Gorky đề xuất, ông từng là thành viên tích cực của hiệp hội thể thao Dinamo."
+      },
+      {
+        "title": "Maksim Gorky",
+        "sent_id": 0,
+        "text": "Aleksey Maksimovich Peshkov (tiếng Nga: Алексей Максимович Пешков) (28 tháng 3 năm 1868 – 18 tháng 6 năm 1936), được biết đến nhiều hơn với cái tên Maksim Gorky (Максим Горький, Maksim Gor'kij), là một nhà văn, người đặt nền móng cho trường phái hiện thực xã hội trong văn chương và là một nhà hoạt động chính trị người Nga."
+      }
+    ]
+  },
+  {
+    "id": "f4d6aca3-d227-4d0d-88f1-544282ec12d5",
+    "answer": "Okhotsk",
+    "evidence": [
+      {
+        "title": "TV Asahi",
+        "sent_id": 0,
+        "text": "Tập đoàn TV Asahi (株式会社テレビ朝日, Kabushiki-gaisha Terebi Asahi) (TYO: 9409), còn gọi là EX và Tele-Asa (テレ朝, Tere Asa), là một mạng truyền hình Nhật Bản có trụ sở đặt tại Roppongi, Minato, Tokyo, Nhật Bản."
+      },
+      {
+        "title": "Nhật Bản",
+        "sent_id": 1,
+        "text": "Quốc gia này nằm bên rìa phía đông của các biển: Nhật Bản, Hoa Đông, phía tây giáp với bán đảo Triều Tiên qua biển Nhật Bản, phía bắc giáp với vùng Viễn Đông của Liên bang Nga theo biển Okhotsk và phía nam giáp với đảo Đài Loan qua biển Hoa Đông."
+      }
+    ]
+  },
+  {
+    "id": "b29ffd54-7f8a-47fb-b08c-d738bf8cfe19",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Villarreal CF",
+        "sent_id": 1,
+        "text": "Câu lạc bộ hiện đang chơi tại La Liga, giải vô địch quốc gia hàng đầu Tây Ban Nha."
+      },
+      {
+        "title": "La Liga",
+        "sent_id": 0,
+        "text": "Giải bóng đá vô địch quốc gia Tây Ban Nha (tiếng Tây Ban Nha: Campeonato Nacional de Liga de Primera División), thường được biết đến với tên gọi Primera División ở Tây Ban Nha; và La Liga ở nhiều quốc gia khác (La Liga Santander vì lý do tài trợ của Santander), là hạng đấu bóng đá chuyên nghiệp cao nhất dành cho nam thuộc hệ thống giải đấu bóng đá Tây Ban Nha."
+      }
+    ]
+  },
+  {
+    "id": "8c5f2fc5-dada-4ad8-84d2-b1cd026ad565",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Andrew Garfield",
+        "sent_id": 0,
+        "text": "Andrew Russell Garfield (sinh ngày 20 tháng 8 năm 1983) là diễn viên mang hai quốc tịch Hoa Kỳ và Anh Quốc."
+      },
+      {
+        "title": "Dwight D. Eisenhower",
+        "sent_id": 0,
+        "text": "Thống tướng Dwight David \"Ike\" Eisenhower (phát âm: ; 14 tháng 10 năm 1890 – 28 tháng 3 năm 1969) là một vị Thống tướng Lục quân Hoa Kỳ và là Tổng thống Hoa Kỳ thứ 34 từ năm 1953 đến 1961."
+      }
+    ]
+  },
+  {
+    "id": "3248489d-8f88-4dbb-bdb4-f1412e435c7b",
+    "answer": "không",
+    "evidence": [
+      {
+        "title": "Gabriel Lippmann",
+        "sent_id": 1,
+        "text": "Ông được nhận Giải Nobel Vật lý về phát minh tạo hình ảnh màu bằng phương pháp giao thoa, chế tạo các tấm phim Lippmann của ông."
+      },
+      {
+        "title": "Giải Nobel Vật lý",
+        "sent_id": 0,
+        "text": "Giải Nobel về vật lý là một trong những giải Nobel được trao hàng năm cho các nhà vật lý và thiên văn có những khám phá và những đóng góp nổi trội trong lĩnh vực vật lý hàng năm."
+      }
+    ]
+  },
+  {
+    "id": "867e18f3-e1cb-4d98-9027-7d29d520258b",
+    "answer": "Đức",
+    "evidence": [
+      {
+        "title": "Robert S. Mulliken",
+        "sent_id": 2,
+        "text": "Ông cùng với Friedrich Hund đã phát triển phương pháp Hund-Mulliken."
+      },
+      {
+        "title": "Friedrich Hund",
+        "sent_id": 0,
+        "text": "Friedrich Hermann Hund (1896-1997) là nhà vật lý người Đức, được biết đến nhờ các công trình khoa học về nguyên tử và phân tử ."
+      }
+    ]
+  },
+  {
+    "id": "8da04c62-da8d-4db8-bb4c-a77824a53917",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Aleksandar Kolarov",
+        "sent_id": 0,
+        "text": "Aleksandar Kolarov (tiếng Serbia: Александар Коларов, sinh ngày 10 tháng 11, năm 1985 ở Beograd, Nam Tư) là một cầu thủ bóng đá người Serbia hiện chơi ở vị trí hậu vệ trái cho câu lạc bộ Inter Milan tại Serie A. Mặc dù chơi chủ yếu ở vị trí hậu vệ trái, Kolarov có thể chơi ở trung tâm cũng như chạy chồng chéo về bên cánh trái và cú sút mạnh mẽ của mình.Sự nghiệp bóng đá của Kolarov bắt đầu trong hệ thống thanh niên Red Star Belgrade."
+      },
+      {
+        "title": "Al Green",
+        "sent_id": 0,
+        "text": "Albert Leornes Greene (sinh ngày 13 tháng 4 năm 1946 tại Arkansas), còn được biết đến dưới tên The Reverend Al Green, là ca sĩ, nhạc sĩ, nhà sản xuất thu âm người Mỹ."
+      }
+    ]
+  },
+  {
+    "id": "359b7595-d210-4ea5-897a-04fe0387b433",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Roll Over Beethoven",
+        "sent_id": 0,
+        "text": "\"Roll Over Beethoven\" là bản hit toàn cầu năm 1956 của Chuck Berry được phát hành bởi Chess Records với \"Drifting Heart\" nằm ở mặt B. Phần lời của ca khúc này là lời kêu gọi đưa rock 'n' roll và giai điệu của R&B thay thế nhạc cổ điển truyền thống."
+      },
+      {
+        "title": "Chuck Berry",
+        "sent_id": 0,
+        "text": "Charles Edward Anderson \"Chuck\" Berry (18 tháng 10 năm 1926 – 18 tháng 3 năm 2017), là một nghệ sĩ guitar, ca sĩ, nhạc sĩ và là một trong những người khai sinh ra nhạc rock 'n' roll."
+      }
+    ]
+  },
+  {
+    "id": "4fb1ef87-ed7b-4d8c-9491-1d2b14292390",
+    "answer": "56",
+    "evidence": [
+      {
+        "title": "VfB Stuttgart",
+        "sent_id": 0,
+        "text": "Verein für Bewegungsspiele Stuttgart 1893 e. V., thường được biết tới với tên VfB Stuttgart, là một câu lạc bộ thể thao Đức có trụ sở ở Stuttgart, thủ phủ của bang Baden-Württemberg, đang chơi ở Giải bóng đá vô địch quốc gia Đức."
+      },
+      {
+        "title": "Giải bóng đá vô địch quốc gia Đức",
+        "sent_id": 0,
+        "text": "56 câu lạc bộ đã góp mặt ở Bundesliga kể từ khi giải được thành lập."
+      }
+    ]
+  },
+  {
+    "id": "5acd29af-ab91-4318-83a6-d97c296a40e2",
+    "answer": "năm 1899 đến năm 2017",
+    "evidence": [
+      {
+        "title": "Tottenham Hotspur F.C.",
+        "sent_id": 1,
+        "text": "Sân nhà của họ kể từ tháng 4 năm 2019 là Sân vận động Tottenham Hotspur thay thế cho White Hart Lane đã bị phá dỡ trước đó."
+      },
+      {
+        "title": "White Hart Lane",
+        "sent_id": 1,
+        "text": "Đây là sân nhà của Tottenham Hotspur F.C. từ năm 1899 đến năm 2017."
+      }
+    ]
+  },
+  {
+    "id": "df04b4d1-4c67-47b4-91a4-2d3c026a69b6",
+    "answer": "Broadway",
+    "evidence": [
+      {
+        "title": "Ginger Rogers",
+        "sent_id": 1,
+        "text": "Bà được biết đến với những bộ phim khiêu vũ trong đó bà diễn cặp với Fred Astaire và bà đã xuất hiện trong các bộ phim, trên sân khấu, đài phát thanh và truyền hình trong suốt thế kỷ 20."
+      },
+      {
+        "title": "Fred Astaire",
+        "sent_id": 0,
+        "text": "Fred Astaire (sinh ngày 10 tháng 5 năm 1899 - mất ngày 22 tháng 6 năm 1987) là một vũ công sân khấu kịch Broadway, biên đạo múa, ca sĩ và diễn viên từng giành được giải Oscar người Mỹ."
+      }
+    ]
+  },
+  {
+    "id": "5a78da40-19dc-4f04-a3b1-b8f17a6b79e7",
+    "answer": "King Power",
+    "evidence": [
+      {
+        "title": "Demarai Gray",
+        "sent_id": 3,
+        "text": "Gray ký hợp đồng với Leicester City vào tháng 1 năm 2016 và là cầu thủ đóng góp vào chức vô địch Premier League 2015–16 của họ."
+      },
+      {
+        "title": "Leicester City F.C.",
+        "sent_id": 0,
+        "text": "Leicester City Football Club  (phát âm tiếng Việt: Lét-xtơ Xi-ti), còn được biết đến là The Foxes (bầy cáo), là một đội bóng chuyên nghiệp ở Anh đặt trụ sở tại sân vận động King Power (trước đó được gọi là sân Walkers) ở Leicester.Câu lạc bộ được thành lập năm 1884 với tên gọi Leicester Fosse, chơi trên sân vận động gần Fosse Road."
+      }
+    ]
+  },
+  {
+    "id": "dc28f82c-9eb0-47ed-be10-1504556a50df",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Javier Zanetti",
+        "sent_id": 1,
+        "text": "Anh gia nhập câu lạc bộ bóng đá Inter Milan năm 1995 và là đội trưởng câu lạc bộ này từ năm 1999 đến khi kết thúc sự nghiệp thi đấu quốc tế vào năm 2014."
+      },
+      {
+        "title": "Inter Milan",
+        "sent_id": 0,
+        "text": "Football Club Internazionale Milano S.p.A. (Công ty cổ phần Câu lạc bộ bóng đá Internazionale Milan), thường được biết đến với tên gọi tắt Internazionale, Inter Milan hay đơn giản là Inter, là một câu lạc bộ bóng đá Ý có trụ sở tại Milano, Lombardia, được thành lập ngày 9 tháng 3 năm 1908."
+      }
+    ]
+  },
+  {
+    "id": "7571e9ef-254f-4941-9c93-88f1c1388eed",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Hiệp hội Công nghiệp ghi âm Úc",
+        "sent_id": 1,
+        "text": "Hiệp hội này cung cấp chứng nhận doanh số đĩa thu âm và quản lý bảng xếp hạng ARIA Charts."
+      },
+      {
+        "title": "ARIA Charts",
+        "sent_id": 0,
+        "text": "ARIA Charts là tên của một loại bảng xếp hạng thuộc lĩnh vực âm nhạc ở Úc dựa trên doanh số phát hành, tiêu thụ đĩa đơn do Hiệp hội Công nghiệp Thu âm Úc đảm nhận và quản lý."
+      }
+    ]
+  },
+  {
+    "id": "0771564b-8189-4ec4-9ec3-b26c00dd373a",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "John Bonham",
+        "sent_id": 0,
+        "text": "John Henry Bonham (31 tháng 5 năm 1948 – 25 tháng 9 năm 1980) là một nhạc công và một nhạc sĩ người Anh, được biết tới nhiều nhất trong vai trò là tay trống cho ban nhạc rock Led Zeppelin."
+      },
+      {
+        "title": "Ingrid Bergman",
+        "sent_id": 0,
+        "text": "Ingrid Bergman (29 tháng 8 năm 1915 – 29 tháng 8 năm 1982) là một diễn viên người Thụy Điển, bà đã đóng vai chính trong nhiều bộ phim Âu-Mỹ, phim truyền hình và kịch."
+      }
+    ]
+  },
+  {
+    "id": "aa269b68-f4c9-4f71-b98b-63646575f866",
+    "answer": "55",
+    "evidence": [
+      {
+        "title": "Michel Platini",
+        "sent_id": 0,
+        "text": "Michel François Platini (phiên âm tiếng Việt như: Mi-sen Ph-răng-xoa Pla-ti-ni) (sinh ngày 21 tháng 6 năm 1955 tại Jœuf, Pháp) là một cựu cầu thủ của Juventus, cựu huấn luyện viên bóng đá và cũng là cựu Chủ tịch Liên đoàn bóng đá châu Âu (UEFA) từ năm 2007 đến năm 2016."
+      },
+      {
+        "title": "UEFA",
+        "sent_id": 2,
+        "text": "UEFA gồm 55 liên đoàn quốc gia thành viên."
+      }
+    ]
+  },
+  {
+    "id": "04a05de1-a91d-45ed-97d8-ef3fed45f399",
+    "answer": "1",
+    "evidence": [
+      {
+        "title": "Nhà Trắng",
+        "sent_id": 0,
+        "text": "Nhà Trắng (còn gọi là Tòa Bạch Ốc hay Bạch Cung; tiếng Anh: White House) là nơi ở và làm việc chính thức của Tổng thống Hoa Kỳ."
+      },
+      {
+        "title": "Hoa Kỳ",
+        "sent_id": 1,
+        "text": "Quốc gia này nằm tại Tây Bán cầu, lãnh thổ bao gồm 50 tiểu bang và 1 đặc khu liên bang (trong đó có 48 tiểu bang lục địa), thủ đô là Washington, D.C., thành phố lớn nhất là New York."
+      }
+    ]
+  },
+  {
+    "id": "ba208ee1-e0b8-46db-9c95-150cb8a4a086",
+    "answer": "13",
+    "evidence": [
+      {
+        "title": "One Thing",
+        "sent_id": 1,
+        "text": "Bài hát được phát hành  vào ngày 6 tháng 1 năm 2012 tại các nước châu Âu dưới dạng đĩa đơn (single) thứ hai trích từ album đầu tay của nhóm, Up All Night (2011) và ngày 12 tháng 2 năm 2012 tại Anh dưới dạng đĩa đơn thứ ba."
+      },
+      {
+        "title": "Up All Night",
+        "sent_id": 2,
+        "text": "Album bao gồm 13 bài hát (phiên bản chuẩn), và 15 bài hát (phiên bản cao cấp)."
+      }
+    ]
+  },
+  {
+    "id": "7af4a80c-4afd-44d9-b269-d4214815d4fd",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "William McKinley",
+        "sent_id": 0,
+        "text": "William McKinley, Jr. (29 tháng 1 năm 1843 - 14 tháng 9 năm 1901) là Tổng thống thứ 25 của Hoa Kỳ tại nhiệm từ năm 1897 cho đến khi ông bị ám sát vào năm 1901."
+      },
+      {
+        "title": "Hoa Kỳ",
+        "sent_id": 2,
+        "text": "Hoa Kỳ nằm giữa Bắc Mỹ, giáp biển Thái Bình Dương ở phía tây, Đại Tây Dương ở phía đông, Canada ở phía bắc và México ở phía nam."
+      }
+    ]
+  },
+  {
+    "id": "9c9f0b87-838a-4bb3-b425-3356938881f4",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "Martin Landau",
+        "sent_id": 0,
+        "text": "Martin Landau  (20 tháng 6 năm 1928 – 15 tháng 7 năm 2017) là một diễn viên điện ảnh và phim truyền hình người Mỹ."
+      },
+      {
+        "title": "Charlton Heston",
+        "sent_id": 0,
+        "text": "Charlton Heston (tên khai sinh John Charles Carter; 4 tháng 10 1923 - 5 tháng 4 năm 2008) là một diễn viên điện ảnh người Mỹ nổi tiếng với các vai diễn anh hùng như Moses trong The Ten Commandments (Mười giới luật), Colonel George Taylor trong Planet of the Apes và Judah Ben-Hur trong Ben-Hur, vai diễn đã giúp ông giành được giải Oscar cho nam diễn viên chính xuất sắc nhất."
+      }
+    ]
+  },
+  {
+    "id": "511a1cc4-8f33-44e5-a7f0-233718438e18",
+    "answer": "đúng",
+    "evidence": [
+      {
+        "title": "George H. W. Bush",
+        "sent_id": 0,
+        "text": "George Herbert Walker Bush (còn gọi là George Bush cha, Bush Sr. hoặc là Bush 41, 12 tháng 6 năm 1924 – 30 tháng 11 năm 2018) là một chính trị gia, doanh nhân, và là Tổng thống thứ 41 của Hoa Kỳ tại nhiệm từ năm 1989 đến năm 1993."
+      },
+      {
+        "title": "Florence Ballard",
+        "sent_id": 0,
+        "text": "Florence Glenda Ballard Chapman, tên thường gọi \"Flo\" hay \"Blondie\" (30 tháng 6 năm 1943 – 22 tháng 2 năm 1976), là một ca sĩ Mỹ, một trong những thành viên sáng lập nhóm nhạc The Supremes của Motown."
+      }
+    ]
+  }
+]

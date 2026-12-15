@@ -1,7 +1,6 @@
 """Tạo lại mẫu LM06 v1 và đo BM25. Chạy từ repo với duckdb, rank-bm25==0.2.2."""
 import hashlib
 import json
-import sys
 import unicodedata
 from importlib.metadata import version
 from pathlib import Path
@@ -11,8 +10,10 @@ import duckdb
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 DATA = ROOT / "data" / "VIMQA"
-sys.path.insert(0, str(ROOT / "CIRAG_Shared_Components"))
-from baseline.shared import rank_passages  # noqa: E402
+if __package__:
+    from .baseline.shared import rank_passages
+else:
+    from baseline.shared import rank_passages
 
 ID_HASH = "670548735c1594eee264acad64c5c2a438dcb969a03ef717abe35d6fcafb6bc8"
 

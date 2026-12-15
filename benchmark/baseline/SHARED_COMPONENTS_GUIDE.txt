@@ -43,9 +43,8 @@ Mỗi câu lấy tối đa 2 đoạn lượt đầu + 2 đoạn mới lượt sa
 Đầu ra irag_predictions.json theo WORK_PLAN.md:
     id, prediction, retrieved_titles, elapsed_seconds
 
-Trạng thái bàn giao: BM25 đã chạy trên 20 câu và kiểm thử luồng đã đạt.
-Chưa chạy Qwen thật trên GPU; ZIP này là mã dùng chung, không phải kết quả
-thực nghiệm đã hoàn tất. Notebook baseline tự chứa được gửi kèm để tham khảo.
+Tài liệu này mô tả phần dùng chung của đợt đầu. Kết quả đã chấm nằm trong
+benchmark/results/. Hướng dẫn chạy 200 câu ở benchmark/confirm/README.md.
 
 Nguồn:
 https://github.com/Meg-0911/CIRAG

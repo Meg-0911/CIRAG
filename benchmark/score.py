@@ -32,7 +32,7 @@ def scores(prediction, gold):
 def index(rows, ids):
     table = {row["id"]: row for row in rows}
     if len(rows) != len(table) or set(table) != set(ids):
-        raise ValueError("Có ID trùng, thiếu hoặc ngoài mẫu 100 câu")
+        raise ValueError(f"Có ID trùng, thiếu hoặc ngoài mẫu {len(ids)} câu")
     return table
 
 
