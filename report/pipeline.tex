@@ -1,0 +1,15 @@
+% Original diagram of the decision rule. The benchmark also computes all controls.
+\begin{tikzpicture}[
+    x=1cm,y=1cm,font=\small,
+    stagebox/.style={draw=ink,rounded corners=2pt,align=center,
+                 text=ink,minimum height=9mm,text width=3.15cm,inner sep=3pt},
+    arrow/.style={->,>=stealth,thick,draw=ink}]
+  \node[stagebox,fill=ink!5] (q) at (0,0) {Vietnamese question\\and ten passages};
+  \node[stagebox,fill=tealqa!10] (b) at (4.1,0) {Rank with title rule\\Read top four};
+  \node[stagebox,fill=tealqa!10] (v) at (4.1,-1.85) {Try triples, sentences,\\then passages};
+  \node[stagebox,fill=ink!5] (o) at (0,-1.85) {Return answer\\or abstain};
+  \draw[arrow] (q)--(b);
+  \draw[arrow] (b)--node[right,font=\footnotesize]{Abstains} (v);
+  \draw[arrow] (v)--(o);
+  \draw[arrow] (b.south west)--node[above,sloped,font=\footnotesize]{Answers} (o.north east);
+\end{tikzpicture}

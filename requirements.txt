@@ -1,0 +1,2 @@
+# Chấm test trên CPU và tạo notebook. Thư viện suy luận được khóa trong notebook.
+duckdb==2.0.1

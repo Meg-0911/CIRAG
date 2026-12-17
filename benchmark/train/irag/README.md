@@ -1,5 +1,7 @@
 # LM06 · iRAG V1 trên 20 câu VIMQA
 
+> Đây là bản ghi thử nghiệm ban đầu. F1 37% bên dưới dùng cách chấm cũ. Quy tắc chính thức đặt F1 bằng EM cho câu nhị phân, tương ứng 35% trên mẫu này. Xem [kết quả test](../../results/test1003/README.md).
+
 V1 so sánh truy xuất lặp bằng bộ ba với RAG văn bản một lượt của TV2. Hai phương pháp có cùng ngân sách tối đa 4 đoạn. V1 thay đổi cả số lượt và cách biểu diễn bằng chứng, nên phép so sánh đo tác động chung của hai thay đổi.
 
 ## Kết quả chạy thử

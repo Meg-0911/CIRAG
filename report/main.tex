@@ -1,0 +1,179 @@
+\documentclass[11pt]{article}
+\usepackage[final]{acl}
+\usepackage{times,latexsym}
+\usepackage{fontspec}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{TeX Gyre Termes}}
+\usepackage{booktabs,tikz}
+\definecolor{ink}{HTML}{19384B}
+\definecolor{tealqa}{HTML}{006E68}
+
+\title{When Do Knowledge Triples Help\\Vietnamese Multi-Hop Question Answering?}
+\author{Đào Thị Quỳnh Anh \quad Nguyễn Hà Minh Hiền \quad Đoàn Hàm Triêm\\
+  Team LM06, University of Science, VNU-HCM\\
+  \texttt{\{24120018,24120046,24120473\}@student.hcmus.edu.vn}}
+\begin{document}
+\maketitle
+\begin{abstract}
+A triple can identify who won an award while omitting how many awards they won. We study this loss of information in Vietnamese multi-hop question answering. On 1,003 VIMQA test questions, a reader using extracted triples achieves 17.45\% exact match. Reading the same passages directly achieves 29.41\%. Returning to passages after an abstention recovers 113 correct answers but leaves the triple-first system behind a simple BM25 reader. We then prioritize matching titles for a subset of questions and read text first. A fallback restricted to the same four passages brings exact match to 36.29\%, up from 29.71\% for BM25. The fallback recovers 31 correct answers but also turns 66 abstentions into errors.
+\end{abstract}
+
+\section{Introduction}
+
+Multi-hop question answering requires a reader to connect facts across passages. A structured representation can make the connection explicit. Yet a representation that preserves the right entities may discard the attribute the question asks for. This creates a practical choice between extracting triples before answering and consulting them only when direct reading fails.
+
+We investigate this choice on VIMQA \citep{le2022vimqa}. We first compare a triple reader with a reader given the same passages in the same order. We then test whether expanding the context after abstention closes the gap to direct reading. Finally, we separate the effect of a Vietnamese title-matching rule from the effect of changing the reading order. We track the source of each recovered answer and count incorrect answers introduced by the fallback.
+
+\section{Task and Example}
+
+Each instance provides a Vietnamese question and ten candidate passages with titles. A system uses at most four distinct passages for its final prediction. It returns a short answer, a binary response, or an explicit abstention. We withhold the reference answer and supporting sentence annotations during inference.
+
+Consider a translated test question asking how many Oscars Clark Gable's co-star in \emph{Gone with the Wind} won. The passage on Clark Gable identifies Vivien Leigh. The passage on Leigh supplies the number two. A correct answer requires both the link to the actor and the count. We revisit this example in Section~\ref{sec:results}.
+
+\section{Related Work}
+
+VIMQA contains human-written Vietnamese questions grounded in Wikipedia passages with annotated supporting sentences \citep{le2022vimqa}. BM25 \citep{bm25} provides a lexical retrieval baseline for this setting.
+
+CIRAG \citep{wei2026cirag} iteratively integrates triples, generates follow-up queries and expands the evidence available to its reader from triples to sentences and documents. We adapt this sequence to a fixed set of Vietnamese passages. We use a single frozen model for extraction, selection and answering. We omit the separate triple ranker and trajectory distillation. CIRAG evaluates retrieval over pooled passages. Our results measure selection among ten candidates per question, so we only compare systems within our experiment.
+
+\section{Method}
+
+\paragraph{Passage baseline.}
+We score each title and its passage text together with BM25. Ties preserve input order. The reader receives the four highest-ranked passages and the original question.
+
+\begin{figure}[t]
+\centering
+\input{pipeline}
+\caption{Hybrid answer selection. The fallback is eligible only when all its passages belong to the initial top four. Otherwise the system retains the abstention.}
+\label{fig:hybrid}
+\end{figure}
+
+\paragraph{Triple reader (V1).}
+We retrieve two passages and prompt the model to extract up to eight facts per passage. Each triple retains a title and sentence index. Given the question, current query, history and candidates, the model selects facts and may issue a follow-up query. A second round retrieves two unseen passages. If the first round produces neither a selected fact nor a query, we retry the original question on the remaining passages. Otherwise an empty query ends retrieval. The model answers from the selected triples and abstains if there are none.
+
+\paragraph{Matched passages.}
+We give the baseline reader exactly the passages retrieved by V1, preserving their order. Comparing the readers holds retrieval fixed while changing how the evidence is presented.
+
+\paragraph{Expanding the context.}
+V2 keeps every V1 answer except the normalized refusal \emph{không đủ thông tin} (insufficient information). On refusal it uses the matched passage answer. V3 inserts an intermediate step. It reads the source sentences of selected triples, deduplicated by title and sentence index. If no sentence is available or the reader still abstains, it uses the passage answer. At this final level we include all passages retrieved by V1, including those with no selected triple.
+
+\paragraph{Conditional ranking.}
+For questions ending in the normalized words \emph{phải không} (roughly, “is that right?”), we promote titles with at least two tokens that occur as a complete phrase in the question. We retain BM25 order within each group. The rule only affects the first retrieval round. A conditional baseline reads the resulting top four.
+
+\paragraph{Hybrid.}
+As Figure~\ref{fig:hybrid} shows, Hybrid accepts the conditional baseline answer whenever it is substantive. On abstention it considers V3 with the same first-round ranking rule. We reject the fallback if it requires any passage outside the initial four. For evaluation we compute the controls independently and apply this decision rule to saved predictions.
+
+\section{Experimental Setup}
+
+\paragraph{Data and development.}
+The VIMQA release contains 8,041 training, 1,003 validation and 1,003 test questions. We used 20 training examples to check the implementation. We filtered validation to 620 questions with two distinct supporting titles and no normalized question overlap with training. We ordered them by a fixed hash and used disjoint samples of 100 and 200 questions.
+
+On the first sample, forcing two retrieval rounds increased complete title coverage from 49 to 70 questions but yielded only four additional exact matches overall. Reading passages after abstention instead gained nine. This motivated our primary comparison of V2 with the baseline and the matched reader.
+
+On the next 200 questions, promoting matching titles unconditionally gained six binary answers and lost six other answers for V3. We designed the conditional rule after inspecting these results. Hybrid reached 49.50\% exact match on this development sample. On the remaining 703 validation questions we checked retrieval only. Conditional ranking increased complete top-four coverage from 568 to 588. We fixed all seven configurations before test inference.
+
+\paragraph{Implementation.}
+We use Qwen2.5-3B-Instruct \citep{qwen} in FP16 with greedy decoding on NVIDIA T4 GPUs. Generation limits are 640, 192 and 96 tokens for extraction, integration and answering. BM25 uses $k_1=1.5$, $b=0.75$ and $\epsilon=0.25$. The same answer instruction applies to all readers.
+
+\paragraph{Metrics.}
+We apply Unicode NFC, lowercase, replace punctuation with spaces and collapse whitespace, retaining Vietnamese diacritics. Exact match (EM) compares normalized strings. We compute token F1 with whitespace tokenization and repeated token counts. For binary references and abstentions we set F1 equal to EM, so a refusal containing \emph{không} earns no partial credit for a negative answer. We average scores over questions. Complete coverage requires all annotated titles. We report percentile intervals for paired EM differences from 10,000 bootstrap resamples of question IDs with seed 42.
+
+\begin{table*}[t]
+\centering
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+System & Correct & EM (\%) & F1 (\%) & Covered & Abstained & Seconds \\
+\midrule
+BM25 reader & 298 & 29.71 & 41.64 & 766 & 250 & 0.76 \\
+Triples (V1) & 175 & 17.45 & 23.96 & 636 & 519 & 12.50 \\
+Matched passages & 295 & 29.41 & 40.34 & 636 & 282 & 0.55 \\
+Triples to passages (V2) & 288 & 28.71 & 40.44 & 636 & 210 & 12.77 \\
+Triples to sentences to passages (V3) & 291 & 29.01 & 40.67 & 636 & 181 & 12.88 \\
+Conditional BM25 reader & 333 & 33.20 & 45.13 & 806 & 223 & 0.76 \\
+\textbf{Hybrid} & \textbf{364} & \textbf{36.29} & \textbf{49.34} & 806 & 126 & 3.72 \\
+\bottomrule
+\end{tabular*}
+\caption{Results on all 1,003 test questions. Covered counts questions with all annotated titles retrieved. Seconds per question exclude model loading. Matched passages measures reading only. V2, V3 and Hybrid use summed component times, including fallback attempts later discarded by the passage limit.}
+\label{tab:main}
+\end{table*}
+
+\section{Results and Analysis}\label{sec:results}
+
+\paragraph{What is lost in triples?}
+With retrieval held fixed, the matched reader answers 120 more questions correctly than V1 (Table~\ref{tab:main}). Of this difference, 113 answers come from questions on which V1 abstains. Among the 484 questions that V1 answers, only V1 is correct in 55 cases and only the matched reader is correct in 62. The largest gap arises from the failure to produce an answer at all.
+
+Retrieval also limits V1. It stops after one round on 842 questions, including 316 missing at least one supporting title. Even when V1 retrieves every supporting title, it answers just 134 of 636 questions correctly.
+
+\paragraph{Can expansion close the gap?}
+Of 519 V1 abstentions, V2 recovers 113 correct answers, gives 196 incorrect answers and retains 210 abstentions. Compared with the BM25 reader, V2 gains 92 exact matches and loses 102. The difference is $-1.00$ percentage point with a 95\% interval of $[-3.69,1.79]$. Against matched passages the difference is $-0.70$ points $[-2.79,1.50]$. Neither comparison establishes an advantage for V2. Inserting sentences in V3 fixes 14 V2 errors but breaks 11 correct answers.
+
+\paragraph{Where do Hybrid's gains come from?}
+Hybrid gains 70 exact matches and loses four relative to the BM25 reader, a net gain of 6.58 points $[4.99,8.28]$. Conditional ranking accounts for 35 additional correct answers. In 67 cases the set of retrieved passages changes, yielding a net gain of 27. In 82 others only their order changes, yielding eight. Thus increased title coverage explains only part of the gain.
+
+The remaining 31 correct answers come from retrying conditional reader abstentions, a gain of 3.09 points $[2.09,4.19]$. Table~\ref{tab:retry} shows that only 17 come directly from triples. The other 14 require sentences or passages. These stages receive different subsets of questions, so their raw success rates cannot isolate the effect of evidence granularity.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Final source & Correct & Wrong & Refusal \\
+\midrule
+Triples & 17 & 27 & 0 \\
+Sentences & 6 & 18 & 0 \\
+Passages & 8 & 21 & 105 \\
+Outside top four & 0 & 0 & 21 \\
+\midrule
+Total & 31 & 66 & 126 \\
+\bottomrule
+\end{tabular}
+\caption{Outcomes for all 223 conditional reader refusals. A fallback outside the passage budget leaves the original refusal in place.}
+\label{tab:retry}
+\end{table}
+
+\paragraph{Cost of answering.}
+The fallback can only maintain or improve EM over the conditional reader because it replaces zero-credit abstentions. However, 66 of the 97 new answers are incorrect. This matters when an incorrect answer costs more than a refusal. Estimated time also rises from 0.76 to 3.72 seconds per question. Measuring a deployed early-exit implementation would require a separate timing experiment.
+
+\paragraph{Question types.}
+The test split contains 385 questions with one annotated title and 618 with two. Removing normalized question overlap with training and validation leaves 617 two-title questions. On these, Hybrid reaches 41.00\% EM and 46.18\% F1, compared with 31.44\% and 35.86\% for BM25. The number of annotated titles is an imperfect proxy for the number of reasoning steps.
+
+Of Hybrid's 66 net gains, 47 come from affirmative references, none from negative references and 19 from other answers. Hybrid gets 172 of 302 binary questions right. Always predicting the majority affirmative label would get 248 right on that subset.
+
+\paragraph{Development versus test.}
+The 200-question development sample contained 54\% binary questions, compared with 30\% on test. All development examples in that sample required two supporting titles. Both the shift in composition and selection on development results limit comparisons across splits.
+
+\begin{figure}[t]
+\centering
+\input{intervals}
+\caption{Paired EM differences on test. Dots show estimates and lines show 95\% bootstrap intervals. Positive values favor the first system. Cond.\ denotes the conditional BM25 reader.}
+\label{fig:intervals}
+\end{figure}
+
+\paragraph{Recovering a missing count.}
+In the Clark Gable example, V1 retrieves both relevant passages but keeps only the triple \emph{(Vivien Leigh, won, Oscar)}. The triple loses the count. The four-passage baseline and the sentence reader both abstain. Reading the two passages selected by V1 recovers the answer 2. The choice of context and its length both change here.
+
+\paragraph{A confident error.}
+Another question asks for the continent containing the country of the De Kuip stadium. The first two passages place the stadium in the Netherlands and the Netherlands in Western Europe. The baseline predicts Asia. V3 returns the intermediate country. Hybrid accepts Asia because the initial reader never abstains. A refusal check cannot detect this type of failure.
+
+\paragraph{Surface forms.}
+For a question asking the ordinal position of Nirvana's album \emph{In Utero}, the system returns the digit 3 while the reference is \emph{ba} (three). Both metrics give zero. We retain the fixed scoring rule. A separate evaluation could quantify such equivalences.
+
+\paragraph{Scope of the evidence.}
+Figure~\ref{fig:intervals} separates the small changes between expansion strategies from the larger gains for Hybrid. The latter comparison combines retrieval and answer selection. It does not establish that triples alone improve over text. In particular, the baseline already gives a correct answer on 298 questions. Keeping its answer when retrieval is unchanged protects those successes but also preserves confident mistakes.
+
+\paragraph{Sensitivity to passage order.}
+In a question about Mary McDonnell's birthday, both rankings contain her biography and the cast of \emph{Donnie Darko}. Moving the film from fourth to second place changes a correct affirmative response to an incorrect negative response. This is one of four lost exact matches between BM25 and Hybrid. A controlled permutation study could test how consistently this effect appears.
+
+\section{Conclusion and Future Work}
+
+The matched comparison identifies abstention as the main source of the triple reader's deficit. Reading passages first gives the best results among our seven systems, although many fallback answers are incorrect. Future work should test extraction that preserves counts and dates, and require evidence for the expected answer type before accepting a retry. A balanced development set with alternative Vietnamese question endings would test how well the title rule generalizes.
+
+\section{Proposed Method in Brief}
+
+Promote exact title matches for confirmation questions, then read the four leading passages. If the reader abstains, try triples followed by their source sentences and retrieved passages. Accept the retry only within the initial passage budget.
+
+\section{Data, Code and Notebooks}
+
+\input{availability}
+
+\clearpage
+\bibliography{references}
+\end{document}

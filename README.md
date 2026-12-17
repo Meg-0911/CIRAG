@@ -2,7 +2,7 @@
 
 Nhóm nghiên cứu cách kết hợp dữ kiện từ nhiều đoạn để trả lời câu hỏi tiếng Việt. Với mỗi câu hỏi [VIMQA](https://huggingface.co/datasets/nguyenlab/vimqa), hệ thống xếp hạng 10 đoạn ứng viên và dùng tối đa bốn đoạn cho một đáp án. Nhóm so sánh cách đọc trực tiếp văn bản với cách trích, chọn và sử dụng bộ ba *(chủ thể, quan hệ, đối tượng)* lấy cảm hứng từ [CIRAG](docs/2026.acl-long.1203.pdf).
 
-**[Phân tích và đề cương báo cáo](docs/REPORT_ANALYSIS.md)** · [Kết quả test](benchmark/results/test1003/README.md) · [Bài toán LM06](docs/LM06_SCOPE.md) · [Đề bài của giảng viên](docs/Project_requirement.md)
+[Báo cáo ACL](report/) · [Kết quả test](benchmark/results/test1003/README.md) · [Phân tích thực nghiệm](docs/REPORT_ANALYSIS.md) · [Bài toán LM06](docs/LM06_SCOPE.md)
 
 ## Kết quả trên 1.003 câu test
 
@@ -18,7 +18,7 @@ Nhóm nghiên cứu cách kết hợp dữ kiện từ nhiều đoạn để tr�
 | Baseline ưu tiên tiêu đề có điều kiện | 333 | 33,20% | 45,13% |
 | **Hybrid · Đọc văn bản trước, thử V3 khi cần** | **364** | **36,29%** | **49,34%** |
 
-**V2 chưa vượt baseline.** Đọc lại đoạn giúp V2 trả lời đúng thêm 113 câu so với V1, nhưng V2 vẫn ít hơn baseline 10 câu. Đối chứng cùng đoạn cho thấy nhiều dữ kiện có ích bị mất khi chỉ đọc bộ ba.
+**Đọc lại đoạn** giúp V2 trả lời đúng thêm 113 câu so với V1, nhưng V2 vẫn ít hơn baseline 10 câu.
 
 **Hybrid đúng thêm 66 câu so với baseline**, tương ứng +6,58 điểm phần trăm EM, khoảng tin cậy 95% từ +4,99 đến +8,28. Trong đó, 35 câu tăng ròng đến từ ưu tiên tiêu đề khớp nguyên cụm ở câu hỏi kết thúc bằng “phải không”. Thêm 31 câu được trả lời đúng khi baseline có điều kiện từ chối và Hybrid dùng V3 trong phạm vi bốn đoạn ban đầu. Bước này cũng biến 66 lời từ chối thành câu trả lời sai.
 
@@ -35,15 +35,23 @@ Ví dụ, câu hỏi về số giải Oscar của diễn viên đóng cặp vớ
 
 Hai mẫu validation 100 và 200 câu tách biệt, đều có hai tiêu đề bằng chứng. Nhóm chỉ đo truy xuất trên 703 câu validation còn lại. Bảng chính sử dụng toàn bộ test với cấu hình khóa tại [5574e93](https://github.com/Meg-0911/CIRAG/commit/5574e93).
 
-## Chấm lại trên máy
+## Kiểm chứng trên CPU
 
-Dùng Python 3.10 trở lên và DuckDB. Chạy từ thư mục gốc trong PowerShell. Lệnh dưới đây sao chép ZIP vào thư mục tạm mới để giữ nguyên bảng điểm gốc. Không cần GPU để chấm lại.
+Dùng Python 3.11 trở lên trong môi trường riêng. Từ thư mục gốc, chạy các lệnh sau. Trên Windows có thể thay `python` bằng `py`.
 
-```powershell
-py -m pip install duckdb
-$out = New-Item -ItemType Directory -Path (Join-Path $env:TEMP ([guid]::NewGuid().ToString()))
-Copy-Item benchmark/results/test1003/lm06_test_*.zip -Destination $out.FullName
-py -B -X utf8 benchmark/full.py score test $out.FullName
+```sh
+python -m pip install -r requirements.txt
+python -B -X utf8 benchmark/reproduce.py
 ```
 
-Kết quả nằm trong `test_scores.json` ở thư mục vừa tạo. Xem [cách dựng notebook Kaggle, chấm validation và chuẩn bị gói nộp](docs/REPORT_ANALYSIS.md#7-tái-lập-và-nộp-bài) nếu cần tái lập toàn bộ quy trình.
+Chương trình đọc 11 ZIP, chấm 1.003 ID, tính lại các khoảng tin cậy và đối chiếu toàn bộ với bảng điểm gốc. Không cần GPU hoặc tải trọng số. Kiểm thử nhanh bằng `python -B -m unittest benchmark.test_title`.
+
+## Chuẩn bị bản nộp
+
+```sh
+python -B -X utf8 tools/package.py
+```
+
+Lệnh tạo `dist/LM06-VIMQA.zip` từ danh sách tệp cố định, gồm ba tập dữ liệu, mã chấm, mã tạo notebook, bốn notebook suy luận final, 11 ZIP kết quả, bảng điểm và mã băm. [Hướng dẫn kèm gói](tools/SUBMISSION.md) mô tả cách kiểm tra độc lập. Tài liệu nội bộ, tệp bàn giao, cache và log không nằm trong gói.
+
+[Bản thảo và hướng dẫn biên dịch](report/README.md) dùng mẫu ACL. [Đề bài](docs/Project_requirement.md) yêu cầu đính kèm đường dẫn Google Drive trong PDF. Các tệp phân phối được tạo trong `dist/` và không theo dõi bằng Git.

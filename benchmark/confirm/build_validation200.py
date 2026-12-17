@@ -1,4 +1,4 @@
-"""Tạo hai notebook tự chứa, chỉ nhúng câu hỏi train."""
+"""Tạo hai notebook cho 200 câu validation, không nhúng đáp án chuẩn."""
 import base64
 import gzip
 import json
@@ -66,16 +66,16 @@ def build(role):
         nb["cells"].append(c)
     task = ("Kiểm tra BM25 top 4, prompt và đáp án baseline." if role=="TV2" else
             "Kiểm tra V1, văn bản cùng đoạn và nhánh thay đáp án khi V1 từ chối.")
-    add(f"""# LM06 · {role} · 200 câu validation · hạn 17/12
+    add(f"""# LM06 · {role} · 200 câu validation
 {task} Mở notebook riêng tư trên Kaggle hoặc Colab, bật GPU miễn phí và Internet.
 Chạy từ đầu, thử 3 rồi tiếp tục đến 100 và 200. Tải {role}_validation200.zip và lưu bản notebook đã chạy.
 Nếu mất phiên, đưa ZIP cũ vào Kaggle Input hoặc thư mục hiện tại trên Colab rồi chạy lại.
 Không cần tệp dữ liệu khác. Các bước dùng mã nhóm từ LM06_VIMQA.ipynb.
 [VIMQA](https://huggingface.co/datasets/nguyenlab/vimqa) · [BM25](https://github.com/dorianbrown/rank_bm25) · [Qwen](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct) · [CIRAG](https://aclanthology.org/2026.acl-long.1203/)""",True)
-    guide=(HERE/"README.md").read_text(encoding="utf8")
-    brief=guide.split("## "+role+" · ")[1].split("\n## ")[0]
-    add("## "+brief.split("\n",1)[0]+"\n\n"+brief[brief.index("- **16/12**"):]+
-        "\n## Cách chạy chung\n"+guide.split("## Cách chạy chung")[1].split("## Trưởng nhóm")[0],True)
+    add("""## Kiểm tra thiết lập
+Chạy lần lượt các mốc 3, 100 và 200 ID. Mỗi mốc tiếp tục trên cùng ZIP.
+Giữ cấu hình mô hình và truy xuất trong toàn bộ phiên. Dừng khi hết hạn mức.
+Chấm hai tệp ZIP bằng benchmark/confirm/check_validation200.py trên máy.""",True)
     add("""import os,torch
 if not torch.cuda.is_available():
     raise RuntimeError("Cần GPU miễn phí")
@@ -129,7 +129,6 @@ print(config["gpu"],ROLE)
 else:
     from IPython.display import FileLink,display
     display(FileLink(str(archive)))''')
-    add("## Ghi nhận khi kiểm tra\nĐiền các ID, quan sát và thay đổi kỹ thuật theo yêu cầu ở đầu notebook trước khi bàn giao.",True)
     (HERE/f"{role}_validation200.ipynb").write_text(json.dumps(nb,ensure_ascii=False,indent=1),encoding="utf8")
 
 if __name__=="__main__":

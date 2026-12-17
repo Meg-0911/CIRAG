@@ -289,8 +289,6 @@ foreach ($first in 1,4,7,10) {
 | Hạng mục | Trạng thái |
 | --- | --- |
 | Lựa chọn dữ liệu, thử nghiệm phát triển, khóa cấu hình và chấm test | Hoàn tất. Giữ riêng điểm 100 câu, 200 câu, kiểm tra truy xuất 703 câu và test 1.003 câu. |
-| Bản thảo và hình | Dùng mục 1–6 để viết tiếng Anh. Dựng lại sơ đồ cho vừa cột ACL. Đối chiếu mọi số với JSON và các ca với câu nguồn. |
-| Gói tái lập | Nén phần dữ liệu VIMQA đã dùng, mã, notebook, hướng dẫn, cấu hình và kết quả cần để chấm lại. Loại khóa truy cập, cache, trọng số và log. Kiểm tra gói trên thư mục sạch rồi tải lên Google Drive. |
-| PDF và liên kết | Bổ sung liên kết Drive có thể truy cập ở mục 9. Kiểm tra trích dẫn, chú thích bảng hình, giới hạn bốn trang và định dạng ACL nguyên bản trước khi nộp PDF. |
-
-Mốc nội bộ của kế hoạch ban đầu là hoàn thiện hình và phân tích ngày 23–24/12, viết bản thảo 25–27/12, rà soát và đóng gói 28–30/12. Đây là lịch dự kiến của nhóm. Đợt benchmark đã hoàn tất sớm, còn bản thảo, gói Drive và PDF cần được xác nhận riêng.
+| Bản thảo và hình | Đã biên dịch [bản thảo tiếng Anh](../report/main.tex) với sơ đồ Hybrid và biểu đồ khoảng tin cậy. Bốn trang nội dung, một trang tài liệu tham khảo. |
+| Gói tái lập | [Mã đóng gói](../tools/package.py) tạo ZIP gồm dữ liệu, mã, bốn notebook final và kết quả. Đã giải nén và chấm lại trên môi trường Python riêng. |
+| PDF và liên kết | Còn tải ZIP lên Drive, kiểm tra quyền xem và chèn liên kết vào [mục 9](../report/availability.tex) trước khi biên dịch PDF nộp. |
