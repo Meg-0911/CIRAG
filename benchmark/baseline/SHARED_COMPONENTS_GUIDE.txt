@@ -40,7 +40,7 @@ và trả lời từ bộ ba. Mỗi bộ ba giữ title và sent_id của câu n
 Chỉ dùng questions.json khi truy xuất/sinh; references.json dùng sau để chấm.
 Mỗi câu lấy tối đa 2 đoạn lượt đầu + 2 đoạn mới lượt sau.
 
-Đầu ra irag_predictions.json theo WORK_PLAN.md:
+Đầu ra irag_predictions.json của giai đoạn thử nghiệm (xem ../../docs/REPORT_ANALYSIS.md):
     id, prediction, retrieved_titles, elapsed_seconds
 
 Tài liệu này mô tả phần dùng chung của đợt đầu. Kết quả đã chấm nằm trong
