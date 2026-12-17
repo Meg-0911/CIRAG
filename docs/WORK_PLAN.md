@@ -52,29 +52,84 @@ Chỉ 10/100 ID có bộ ba được giữ từ mọi câu nguồn chuẩn. Vi�
 
 ## 3. Benchmark 200 câu và kế hoạch chạy toàn bộ · 16–30/12
 
-**Mục tiêu bàn giao 17/12.** TV2 và TV3 chạy độc lập trên cùng [200 ID validation](../benchmark/confirm/validation200_manifest.json). Mẫu gồm 108 câu nhị phân và 92 câu còn lại, ở vị trí 101–300 sau khi lọc và sắp xếp theo mục 4. Không trùng train hoặc 100 ID đợt đầu. Mỗi người chỉ cần notebook của mình. [Hướng dẫn chạy, khôi phục ZIP và chấm](../benchmark/confirm/README.md).
+**Đã nghiệm thu ngày 17/12.** Cả bốn hệ có đủ [200 ID validation](../benchmark/confirm/validation200_manifest.json) ở vị trí 101–300, tách biệt với mẫu 100 câu đợt đầu. [Điểm từng câu và theo nhóm](../benchmark/results/validation200/scores.json) · [TV2](../benchmark/results/validation200/TV2_validation200.zip) · [TV3](../benchmark/results/validation200/TV3_validation200.zip) · [Notebook đã chạy và ghi chú](../benchmark/results/validation200/submission_notes.zip).
 
-| Phụ trách | 16/12 | 17/12 · giao trước 20 giờ (đề xuất) |
-| --- | --- | --- |
-| [TV2](../benchmark/confirm/TV2_validation200.ipynb) | Kiểm tra 3 ID, thứ hạng BM25 và prompt 4 đoạn, tiếp tục đến 100 | Hoàn tất 200 ID, giao `TV2_validation200.zip` và notebook đã chạy kèm 2 ca kiểm tra |
-| [TV3](../benchmark/confirm/TV3_validation200.ipynb) | Kiểm tra 3 ID, nguồn bộ ba, văn bản cùng đoạn và nhánh V2, tiếp tục đến 100 | Hoàn tất 200 ID, giao `TV3_validation200.zip` và notebook đã chạy kèm 2 ca kiểm tra |
-| Trưởng nhóm | Giữ nhãn tách khỏi suy luận | Chạy [mã nghiệm thu](../benchmark/confirm/check_validation200.py) trên máy. Kiểm tra đủ 4 cấu hình, đối chiếu các ca lỗi và ghi nhận thay đổi trước khi chạy toàn bộ |
+| Hệ | Đúng theo EM | EM | F1 | Đủ hai đoạn | Từ chối | Giây/câu |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Baseline | 82 | 41% | 43,72% | 145 | 50 | 0,49 |
+| V1 | 58 | 29% | 29,98% | 110 | 98 | 11,30 |
+| Văn bản cùng đoạn | 75 | 37,5% | 41,83% | 110 | 59 | 0,41 |
+| V2 | 83 | 41,5% | 45,26% | 110 | 37 | 11,51 |
 
-Lưu sau mỗi ID. Các mốc 3, 100 và 200 là lũy kế. Nếu hết hạn mức miễn phí, dừng và giữ ZIP để chạy tiếp. Chỉ chấm khi đủ hai bộ 200 ID. Dự kiến khoảng 36 phút suy luận nếu chạy nối tiếp với tốc độ cũ, chưa gồm tải mô hình và chờ GPU.
+Thời gian của đối chứng văn bản chỉ tính bước đọc lại và sinh đáp án. Thời gian V2 được tính từ V1 cộng bước đọc lại khi V1 từ chối. Cả hai phiên đều dùng Tesla T4.
 
-### 18–22/12 · Trưởng nhóm chạy toàn bộ
+- **V2 hơn baseline một câu.** Chỉ V2 đúng 26 câu, chỉ baseline đúng 25 câu. Khoảng tin cậy 95% cho chênh lệch EM là −6,5 đến +7,5 điểm phần trăm. So với văn bản cùng đoạn, V2 hơn 4 điểm, khoảng −2 đến +10 điểm. Cả hai khoảng đều chứa 0 (bootstrap ghép cặp 10.000 lần, seed 42).
+- **Kết quả phụ thuộc loại câu.** V2 đúng 59/108 câu nhị phân so với 48/108 của baseline. Với 92 câu khác, V2 đúng 24 so với 34 của baseline. Nhóm nhị phân có 91 nhãn “đúng” và 17 nhãn “không”. Luôn đoán “đúng” sẽ đạt 84,26% trong nhóm này. Cần báo cáo riêng từng nhãn khi đánh giá cuối.
+- **Đọc lại văn bản khôi phục 25 đáp án đúng.** Trong 98 câu V1 từ chối, V2 trả lời khớp 25, trả lời không khớp 36 và vẫn từ chối 37. Ví dụ ở ID `5dab4ebc…`, V2 trả lời “Manchester City F.C.”, baseline trả lời “Manchester City”. Khác biệt tên gọi cũng ảnh hưởng EM.
+- **Truy xuất vẫn còn hạn chế.** V1 chạy lượt hai ở 37 câu, trong đó 27 câu chuyển từ thiếu sang đủ đoạn. Có 81 câu vẫn thiếu đoạn nhưng dừng sau lượt đầu. V2 dùng lại đúng các đoạn của V1.
 
-| Mốc | Phạm vi và điều kiện |
+### 17/12 · Thử nghiệm V3 đọc câu nguồn
+
+[Notebook Kaggle riêng tư](https://www.kaggle.com/code/megumi911/lm06-vimqa-sentence-dec17) · [Đầu ra trên T4](../benchmark/results/validation200/sentence.json) · [Điểm V3](../benchmark/results/validation200/v3_scores.json) · [Mã tạo notebook](../benchmark/v3.py) · [Mã chấm](../benchmark/score_v3.py)
+
+**Bằng chứng còn lại sau khi trích và chọn.** Trong 405 câu bằng chứng chuẩn, 94 nằm ở đoạn chưa lấy, 51 nằm trong đoạn đã lấy nhưng không có ứng viên, 81 có ứng viên bị loại và 179 có bộ ba được giữ. Chỉ 27/200 ID có bộ ba từ đủ mọi câu nguồn chuẩn. Các con số phản ánh liên kết nguồn, chưa đánh giá quan hệ có chính xác không.
+
+**Thiết kế.** Theo [CIRAG §3.3–3.4, Hình 2 và phương trình 5–6](2026.acl-long.1203.pdf), thử trả lời theo thứ tự bộ ba, câu nguồn, đoạn. Nhóm dùng lại truy xuất V1, nhận diện từ chối bằng chuỗi chuẩn hóa “không đủ thông tin”. Ở mức câu, lấy các câu gắn với bộ ba đã chọn, loại trùng theo tiêu đề và chỉ số câu, giữ thứ tự đoạn truy xuất rồi thứ tự câu gốc. Ở mức cuối, nhóm dùng toàn bộ đoạn V1 đã lấy như V2. Đây là biến thể giản lược của ACMG. Chỉ thay bước sinh để so sánh được với V2.
+
+- V1 trả lời 102 câu. Trong 98 ca từ chối, có 97 ca với tổng cộng 153 câu nguồn được gửi đến Qwen và một ca đi thẳng đến mức đoạn. Không đưa đáp án chuẩn vào notebook.
+- V3 lấy đáp án cuối từ bộ ba ở 102 ca, câu nguồn ở 22 ca, đoạn ở 76 ca. Số khớp EM lần lượt là 58, 8 và 20. Tổng cộng **86/200 đúng, EM 43%, F1 45,89%, từ chối 35/200**. Ước tính 11,64 giây/câu từ thời gian từng bước, gồm các bước dùng lại. Riêng 97 lần đọc câu mới mất khoảng 36 giây suy luận, chưa tính tải mô hình.
+- V3 sửa đúng 5 và làm sai 2 câu so với V2. Chênh lệch EM là +1,5 điểm phần trăm, khoảng tin cậy 95% từ −1 đến +4. So với baseline, V3 tăng 2 điểm, khoảng từ −5,5 đến +9,5. Chưa đủ bằng chứng kết luận V3 tốt hơn. Trên 92 câu ngoài nhóm nhị phân, V3 đúng 25 câu so với 24 của V2 và 34 của baseline. F1 nhóm này giảm từ 34,25% của V2 xuống 33,45%.
+- **Ca đúng** `01d88d18…` · Câu nguồn tại Worcester chứa cả diện tích tổng 99,9 km² và diện tích đất 97,3 km². V3 chọn đúng 99,9 km², V2 từ chối. Câu nguồn vẫn thiếu quan hệ giữa trường và thành phố.
+- **Ca sai** `41aefc36…` · Câu nguồn chỉ có năm sinh của Brian Laudrup. V3 trả lời “không” khi thiếu ngày sinh của Bobby Charlton, nên dừng trước khi đọc đoạn. V2 trả lời đúng “đúng”. Cơ chế dựa vào từ chối không phát hiện được câu trả lời sai nhưng dứt khoát.
+
+**Đề xuất.** Giữ V2 làm so sánh chính đã định trước. Thêm V3 như phân tích bổ sung khi kiểm chứng toàn bộ vì có thể dùng lại truy xuất. Không trộn 200 câu này vào điểm test. Chạy `py -B -X utf8 benchmark/score_v3.py` để đối chiếu lại kết quả đã lưu.
+
+### 17/12 · Ưu tiên tiêu đề và chỉ gọi V3 khi cần
+
+[Notebook Kaggle riêng tư](https://www.kaggle.com/code/megumi911/lm06-title-validation-dec17) · [ZIP đã chạy](../benchmark/results/validation200/lm06_title200_01.zip) · [Điểm và các cặp dự đoán](../benchmark/results/validation200/title_scores.json) · [Mã tạo notebook](../benchmark/title_trial.py) · [Mã chấm](../benchmark/score_title.py)
+
+**Thử nghiệm trên T4.** Ở lượt đầu, đưa tiêu đề có ít nhất hai từ khớp nguyên cụm trong câu hỏi sau chuẩn hóa lên trước. Giữ thứ tự BM25 trong từng nhóm. Chạy lại 88 câu đổi thứ tự top 4, dùng lại 112 câu còn lại. Với V1–V3 và đối chứng, chỉ thay 87 câu đổi top 2. Tỷ lệ lấy đủ hai tiêu đề tăng từ 83 lên 123/200 ở top 2 và từ 145 lên 161/200 ở top 4. V3 đúng thêm 6 câu nhị phân nhưng mất 6 câu ở nhóm khác, nên EM giữ nguyên.
+
+**Mô phỏng từ dự đoán đã lưu.** Sau khi xem điểm, thử chỉ ưu tiên tiêu đề nếu câu hỏi kết thúc bằng “phải không” (`conditional`). Quy tắc này khớp 108 câu trong mẫu. Với `four`, lấy đáp án baseline trước. Nếu baseline từ chối, dùng V3 khi mọi đoạn V3 cần đều nằm trong top 4, nếu vượt thì giữ từ chối. Bản `route` cho phép vượt bốn đoạn nên chỉ dùng để kiểm tra. Không dùng nhãn để chọn nhánh cho từng câu.
+
+| Cấu hình trên 200 câu | Đúng | EM | F1 | Từ chối |
+| --- | ---: | ---: | ---: | ---: |
+| V3 gốc | 86 | 43% | 45,89% | 35 |
+| V3 ưu tiên tiêu đề cho mọi câu | 86 | 43% | 47,11% | 34 |
+| V3 ưu tiên có điều kiện | 92 | 46% | 48,89% | 30 |
+| Baseline ưu tiên có điều kiện | 87 | 43,5% | 46,22% | 46 |
+| Baseline rồi V3, BM25 gốc, tối đa 4 đoạn | 90 | 45% | 48,39% | 31 |
+| Baseline rồi V3, ưu tiên có điều kiện, tối đa 4 đoạn | 99 | 49,5% | 52,89% | 22 |
+
+Trong 46 lần baseline có điều kiện từ chối, V3 giúp trả lời đúng 12 câu (11 nhãn “đúng”), sai 12 và còn từ chối 22. So với V3 gốc, phương án cuối sửa đúng 30 câu và làm sai 17 câu. Chênh lệch EM +6,5 điểm phần trăm có khoảng bootstrap 95% từ 0 đến +13,5. Mẫu đã dùng chọn quy tắc và lệch nhãn nên kết quả chỉ có giá trị thăm dò. Ước tính 3,09 giây/câu bằng cách cộng thời gian baseline và toàn bộ V3 khi từ chối, kể cả trường hợp sẽ dừng sớm. Chưa đo tốc độ trực tiếp của luồng này.
+
+**Kiểm tra riêng truy xuất trên [703 câu validation còn lại](../benchmark/results/title_retrieval703.json).** Loại 100 và 200 ID trước. Trong 703 câu có 150 câu kết thúc bằng “phải không”. Ưu tiên có điều kiện giúp lấy đủ tiêu đề chuẩn ở top 2 từ 447 lên 482 câu, top 4 từ 568 lên 588 (thêm 22, mất 2). Cả 20 câu tăng ròng ở top 4 thuộc nhóm cần hai tiêu đề, từ 211 lên 231/326. Nhóm cần một tiêu đề giữ nguyên 357/377. Chưa đo EM/F1 trên 703 câu này.
+
+Chạy lại bằng `py -B -X utf8 benchmark/score_title.py` và `py -B -X utf8 benchmark/check_title_retrieval.py`. Lệnh thứ hai cần DuckDB, NumPy và rank-bm25 0.2.2.
+
+### 17/12 · Khóa cấu hình và chạy final test
+
+**Quyết định trước khi suy luận.** Chạy thẳng trên [1.003 câu test VIMQA](../data/VIMQA/test.parquet) sau khi lưu cấu hình vào Git. Bỏ bước chạy Qwen trên toàn bộ validation. Điểm phát triển chỉ dựa trên hai mẫu 100 và 200 câu. Phần 703 câu còn lại mới kiểm tra truy xuất. Không dùng kết quả test để điều chỉnh phương pháp, chọn biến thể hay loại ID.
+
+**Cấu hình khóa.** Dùng [mã tạo và chấm notebook](../benchmark/full.py) với `--v3 --with-hybrid`, tắt cache. Giữ BM25, Qwen2.5-3B-Instruct, phiên bản, prompt, FP16 greedy và giới hạn token ở mục 4. Giữ nguyên 10 đoạn ứng viên mỗi câu. Mỗi hệ dùng tối đa bốn đoạn cho đáp án. Mã SHA-256 của JSON đầu vào đã loại nhãn là `8c281892c817950e29e63585abafa26fce2c0ff223fb06e73bd748a7644320a8`.
+
+| Mốc | Công việc và điều kiện hoàn tất |
 | --- | --- |
-| 18/12 | Rà kết quả 200 câu. Ghép notebook chung, mở rộng mã chấm theo từng tập, thử khôi phục ZIP và kiểm tra trường hợp có một hoặc hai tiêu đề chuẩn trên train. |
-| 19–20/12 | Chạy 4 cấu hình trên toàn bộ [1.003 câu validation](../data/VIMQA/validation.parquet) để chọn và khóa cấu hình. Mẫu 100 và 200 câu trước đều thuộc tập này. Không cộng thêm hoặc trộn dự đoán từ cấu hình cũ. |
-| 21–22/12 | Giữ nguyên cấu hình và chạy 4 hệ trên toàn bộ [1.003 câu test](../data/VIMQA/test.parquet). Đây là bảng kết quả chính. Không chỉnh phương pháp theo điểm test. |
+| 17/12 | Chốt mã và kế hoạch trước khi chạy. Tạo notebook Kaggle riêng tư, chỉ nhúng ID, câu hỏi và đoạn ứng viên. Giữ nhãn trên máy. |
+| 17–18/12 | Chạy T4 miễn phí theo thứ tự Parquet, 10 lô 100 và một lô 3. Ghi ZIP sau mỗi ID. Nếu gián đoạn, dùng lại ZIP cùng cấu hình và chỉ tiếp tục phần thiếu trong hạn mức. |
+| 18–19/12 | Tải đủ 11 ZIP, đối chiếu mã băm đầu vào, cấu hình, ID, nhánh từ chối và thứ tự đoạn rồi chấm ở máy. Không báo điểm toàn tập nếu thiếu ID. |
+| 20–22/12 | So sánh theo cặp, đọc ca lỗi và khóa bảng kết quả cho báo cáo. Không chỉnh phương pháp theo điểm test. |
 
-**Quy mô dự kiến.** Hai tập có tổng cộng 2.006 dòng, tương ứng 8.024 dự đoán cho 4 cấu hình. Ước tính 6 giờ suy luận với tốc độ cũ, tùy GPU được cấp. Chia từng tập thành 10 lô 100 và một lô 3 theo thứ tự cố định. Nếu bị ngắt, tiếp tục từ ID còn thiếu. Không báo cáo kết quả toàn tập khi chưa chạy đủ.
+Từ gốc repo, dùng Python có DuckDB. Lệnh đầu chỉ tạo notebook trên máy. Chạy lệnh sau cùng khi đã có đủ ZIP trong thư mục kết quả.
 
-**Cách chấm toàn tập cần triển khai trước khi chạy.** Dùng số tiêu đề chuẩn thực tế của mỗi ID làm mẫu số recall. Tính tỷ lệ lấy đủ mọi tiêu đề, tách kết quả theo một và hai tiêu đề chuẩn. Validation có 377 và 626 câu tương ứng, test có 385 và 618 câu. Báo cáo thêm trên 617 câu test có hai tiêu đề và không trùng văn bản chuẩn hóa với train hoặc validation. Giữ nguyên bảng test đầy đủ và nêu hạn chế trùng câu hỏi giữa các tập.
+```powershell
+py -B -X utf8 benchmark/full.py build test "$env:TEMP/lm06-final-17dec" --owner megumi911 --v3 --with-hybrid
+py -B -X utf8 benchmark/full.py score test "$env:TEMP/lm06-final-results-17dec"
+```
 
-### Bốn cấu hình chung
+**Cách chấm.** Bảng chính bao gồm đủ 1.003 ID. Tính recall theo số tiêu đề chuẩn của từng câu. Tách 385 câu có một tiêu đề, 618 câu có hai tiêu đề và nhóm 617 câu có hai tiêu đề không trùng câu hỏi chuẩn hóa với train hoặc validation. Tách nhãn “đúng”, “không” và nhóm còn lại để thấy ảnh hưởng của lệch nhãn. Giữ quy tắc F1 và EM ở mục 4.
+
+### Bảy cấu hình trên cùng tập test
 
 | Cấu hình | Cách tạo dự đoán cho từng ID | Câu hỏi cần trả lời |
 | --- | --- | --- |
@@ -82,6 +137,11 @@ Lưu sau mỗi ID. Các mốc 3, 100 và 200 là lũy kế. Nếu hết hạn m�
 | V1 | Truy xuất 2 đoạn, tối đa 2 đoạn mới, trả lời từ bộ ba như đợt trước | Kết quả cũ có lặp lại trên mẫu mới? |
 | Văn bản cùng đoạn | Dùng đúng các đoạn V1 đã lấy, đúng thứ tự, với prompt baseline | Khi giữ nguyên truy xuất, đọc văn bản có tốt hơn dùng bộ ba? |
 | V2 | Nếu đáp án V1 sau chuẩn hóa là “không đủ thông tin”, dùng đáp án văn bản cùng đoạn. Các trường hợp khác giữ đáp án V1 | Việc dùng bộ ba trước rồi mới đọc lại văn bản có đáng chi phí? |
+| V3 | Nếu V1 từ chối, đọc câu nguồn đã chọn rồi dùng V2 khi thiếu câu hoặc vẫn từ chối | Thu hẹp ngữ cảnh có cải thiện V2? |
+| Baseline có điều kiện | Ưu tiên tiêu đề ở câu kết thúc bằng “phải không” theo quy tắc ngày 17/12 | Riêng thay đổi truy xuất giúp được bao nhiêu? |
+| Hybrid | Giữ đáp án baseline có điều kiện. Nếu từ chối, dùng V3 tương ứng khi các đoạn V3 lấy đều thuộc top 4, nếu vượt thì giữ từ chối | Lợi ích so với baseline cùng truy xuất, baseline gốc và V3 gốc là bao nhiêu? |
+
+**Phân tích bổ sung.** Hybrid dùng lại kết quả khi top 4 không đổi. Khi thứ tự đổi, chạy lại baseline có điều kiện và chỉ gọi V3 tương ứng nếu baseline đó từ chối. Mã chấm ghép các nhánh và loại đáp án vượt ngân sách. Thời gian Hybrid là ước tính, tính cả V3 khi nhánh bị loại. Báo cáo cả ba so sánh Hybrid bằng bootstrap ghép cặp. Giữ phân tích V2 đã định trước.
 
 **Tiết kiệm GPU.** V2 ghép từ hai đầu ra đã có, không gọi Qwen thêm. Chỉ tái sử dụng đáp án baseline khi toàn bộ prompt trùng khớp. Ghi thời gian riêng từng bước. Chi phí ước tính của V2 bằng thời gian V1 cộng thời gian đọc văn bản ở các câu từ chối. Tách số này khỏi thời gian chạy cả notebook.
 

@@ -2,6 +2,7 @@
 import argparse
 import json
 import math
+from random import Random
 from pathlib import Path
 from statistics import mean
 import sys
@@ -22,7 +23,15 @@ def require(ok, label):
         raise ValueError(label)
 
 
-def check(paths):
+def paired(rows, ids, other):
+    delta = [rows["v2"][i]["em"] - rows[other][i]["em"] for i in ids]
+    rng = Random(42)
+    samples = sorted(sum(rng.choices(delta, k=len(ids))) / len(ids) for _ in range(10000))
+    return dict(v2_only=delta.count(1), other_only=delta.count(-1),
+                em_delta=mean(delta), ci95=[samples[249], samples[9749]])
+
+
+def check(paths, report=None):
     manifest=load("manifest")
     ids=manifest["ids"]
     require(len(ids)==len(set(ids))==200 and score.sha("\n".join(ids))==manifest["ids_sha256"],"Sai danh sách ID")
@@ -81,11 +90,24 @@ def check(paths):
                 require(row["fallback"]==fallback and v2["prediction"]==(ctrl if fallback else v1)["prediction"]
                         and math.isclose(v2["elapsed_seconds"],v1["elapsed_seconds"]+
                                          (ctrl["elapsed_seconds"] if fallback else 0)),uid)
-    summary = {}
-    for key, data in predictions.items():
-        cases = score.evaluate(data, refs)
-        summary[key] = {metric: mean(c[metric] for c in cases.values())
-                        for metric in ("em", "f1", "both", "abstain", "seconds")}
+    rows = {key: score.evaluate(data, refs) for key, data in predictions.items()}
+    def summarize(group):
+        return {key: {m: mean(cases[i][m] for i in group)
+                      for m in ("em", "f1", "both", "abstain", "seconds")}
+                for key, cases in rows.items()}
+    summary = summarize(ids)
+    if report:
+        binary = {i for i in ids if score.normalize(refs[i]["answer"]) in score.BINARY}
+        result = dict(n=len(ids), n_binary=len(binary), all=summary,
+                      binary=summarize(binary), other=summarize(set(ids)-binary),
+                      v2_vs={k: paired(rows, ids, k) for k in ("baseline", "control")},
+                      cases=[dict(id=i, gold=refs[i]["answer"],
+                                  **{k:v[i] for k,v in rows.items()}) for i in ids])
+        if report.exists():
+            require(json.loads(report.read_bytes()) == result, "Kết quả khác tệp đã lưu")
+        else:
+            with report.open("x", encoding="utf8") as f:
+                json.dump(result, f, ensure_ascii=False, indent=2)
     return summary
 
 
@@ -93,5 +115,6 @@ if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("tv2",type=Path)
     parser.add_argument("tv3",type=Path)
+    parser.add_argument("--report", type=Path)
     args=parser.parse_args()
-    print(json.dumps(check([args.tv2,args.tv3]),indent=2))
+    print(json.dumps(check([args.tv2,args.tv3],args.report),indent=2))

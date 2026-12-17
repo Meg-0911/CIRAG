@@ -24,6 +24,17 @@ Dùng [TV3_validation200.ipynb](TV3_validation200.ipynb). Chịu trách nhiệm 
 2. Chạy đến ô `run(3, ...)` rồi kiểm tra. Chạy `run(100, ...)` rồi dùng ô tải ZIP để lưu bản dự phòng. Chạy `run(200, ...)` và dùng lại ô tải ZIP. Giao bản đủ 200 câu với tên gốc. Mỗi ZIP chứa `config.json` và `rows.json`.
 3. Nếu mất phiên, đưa đúng ZIP cũ vào thư mục hiện tại của Colab hoặc đính kèm làm Kaggle Input riêng tư rồi chạy lại. Cần cùng cấu hình. Nếu hết hạn mức, dừng và giao phần đã chạy kèm ID cuối, không điền kết quả giả. Không gửi token, trọng số hoặc log cài đặt.
 
+## Chấm lại kết quả đã nhận ngày 17/12
+
+Từ gốc repo, lệnh sau kiểm tra hai ZIP và đối chiếu điểm với tệp đã lưu.
+
+```powershell
+$dir = "benchmark/results/validation200"
+py -B benchmark/confirm/check_validation200.py "$dir/TV2_validation200.zip" "$dir/TV3_validation200.zip" --report "$dir/scores.json"
+```
+
+Hai ZIP được đóng gói lại từ các tệp JSON đã giải nén. Nội dung từng tệp đã được so theo byte. Mã SHA-256 trong manifest gốc TV2 áp dụng cho ZIP trước khi giải nén. [Tệp ghi nhận bàn giao](../results/validation200/submission_notes.zip) chứa manifest gốc, ghi chú, audit và hai notebook đã chạy.
+
 ## Trưởng nhóm · Nghiệm thu trên máy
 
 Đặt hai ZIP trong cùng một thư mục ngoài repo. Mở PowerShell tại gốc repo, thay đường dẫn bên dưới bằng nơi nhận tệp. Dùng Python 3.10 trở lên, không cần GPU hay cài thư viện chấm.
