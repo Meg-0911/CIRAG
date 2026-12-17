@@ -120,10 +120,22 @@ Chạy lại bằng `py -B -X utf8 benchmark/score_title.py` và `py -B -X utf8 
 | 18–19/12 | Tải đủ 11 ZIP, đối chiếu mã băm đầu vào, cấu hình, ID, nhánh từ chối và thứ tự đoạn rồi chấm ở máy. Không báo điểm toàn tập nếu thiếu ID. |
 | 20–22/12 | So sánh theo cặp, đọc ca lỗi và khóa bảng kết quả cho báo cáo. Không chỉnh phương pháp theo điểm test. |
 
-Từ gốc repo, dùng Python có DuckDB. Lệnh đầu chỉ tạo notebook trên máy. Chạy lệnh sau cùng khi đã có đủ ZIP trong thư mục kết quả.
+**Cách chia phiên trên Kaggle.** Lần gửi cả 11 lô trong một notebook bị từ chối với HTTP 400. Chia thành bốn notebook riêng tư, tối đa hai phiên đồng thời. Các phần ghép lại trùng mã băm đầu vào đã khóa ở commit `5574e93`. Mỗi phần 300 câu đặt trần 105 phút, phần cuối 103 câu đặt trần 45 phút. Tổng trần là 6 giờ GPU. Không thay đổi cấu hình suy luận.
+
+| Lô | Số câu | Notebook riêng tư |
+| --- | ---: | --- |
+| 01–03 | 300 | [Phần 1](https://www.kaggle.com/code/megumi911/lm06-full-test-01-03-hybrid) |
+| 04–06 | 300 | [Phần 2](https://www.kaggle.com/code/megumi911/lm06-full-test-04-06-hybrid) |
+| 07–09 | 300 | [Phần 3](https://www.kaggle.com/code/megumi911/lm06-full-test-07-09-hybrid) |
+| 10–11 | 103 | [Phần 4](https://www.kaggle.com/code/megumi911/lm06-full-test-10-11-hybrid) |
+
+Từ gốc repo, dùng Python có DuckDB. Vòng lặp chỉ tạo notebook trên máy. Tải các tệp `lm06_test_01.zip` đến `lm06_test_11.zip` về cùng thư mục trước khi chạy lệnh chấm.
 
 ```powershell
-py -B -X utf8 benchmark/full.py build test "$env:TEMP/lm06-final-17dec" --owner megumi911 --v3 --with-hybrid
+foreach ($first in 1,4,7,10) {
+    $last = [Math]::Min(11, $first + 2)
+    py -B -X utf8 benchmark/full.py build test "$env:TEMP/lm06-final-17dec-$first" --first $first --last $last --owner megumi911 --v3 --with-hybrid
+}
 py -B -X utf8 benchmark/full.py score test "$env:TEMP/lm06-final-results-17dec"
 ```
 
