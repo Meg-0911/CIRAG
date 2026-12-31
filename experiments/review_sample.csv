@@ -1,0 +1,31 @@
+﻿id,question,reference,prediction,label_1,label_2
+3dcb653c-b2ac-4e2e-9e9e-b444439157aa,Quốc gia có Mirai Sentai Timeranger giáp với bán đảo Triều Tiên ở phía tây phải không?,đúng,không,binary,binary
+0e979a1e-a012-4175-b233-dec31b9c66dc,Ai là cha đẻ của trí tuệ nhân tạo,Allen Newell và Herbert Simon,Alan Turing,entity,entity
+8d333605-10c0-4915-b1a9-fdb161ffdb94,nghệ sĩ Duy Khánh nổi danh từ năm nào,thập niên 1960,1960,scope,scope
+821ad63a-b108-4f69-a14b-a4653adbd17b,Thành phố của Bolton Wanderers là trụ sở của hai câu lạc bộ nào?,Manchester United F.C. và Manchester City F.C.,Bolton,type,type
+72e21914-d811-4916-8600-e0dea57267dc,hải cẩu lặn sâu bao nhiêu m,hơn 1.000 met,1.000 mét,scope,scope
+4b69d238-47f5-4b58-9486-ef56dde31d94,Ban nhạc có Jessica Jung là cựu thành viên khởi đầu có mấy thành viên?,9,8,value,value
+3a319e68-25b9-4ad9-8b8e-b51f4490fbce,Tiền nhiệm tổng thống trước thời ông Andrew Johnson sinh năm bao nhiêu ?,1809,1801,value,value
+31d9aa9e-9c22-43a1-8dbf-721a0042b13f,Alan Shearer nhỏ tuổi hơn Audrey Hepburn phải không?,đúng,không,binary,binary
+dc046cdc-5fa2-4ba3-b720-8e4d754103ed,dota là gì,là một tổng ở tỉnh San José thuộc Costa Rica,dota là một trò chơi,type,entity
+10cd68c6-36f8-495c-a8d4-a471d95569c0,Lê Đức Anh sinh năm bao nhiêu,1 tháng 12 năm 1920,1920,compatible,scope
+10a58d60-0a62-4c67-8ef9-7adf710fd33a,Cu rốc là gì,chim gõ mõ,Họ chim,scope,scope
+35fb8378-66c3-463f-b615-93133d75275e,Giải bóng đá đội bóng Huddersfield Town A.F.C. thi đấu ở mùa giải 2019-20 thường được gọi ngắn gọn là gì?,Championship hoặc Sky Bet Championship,Championship,one_option,one_option
+70c7308b-3baa-4e6f-8afd-74e25a862c79,Anh trai của Joaquin Phoenix sinh năm nào?,1993,1974,value,value
+76685039-f5c9-4ec0-8d01-e703ab1e05ea,Trần Đại Quang từng là chức vụ gì trong Đảng Cộng sản Việt Nam,"Uỷ viên Bộ Chính trị Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam khoá XII , Trưởng Ban Chỉ đạo cải cách Tư pháp Trung ương Đảng Cộng sản Việt Nam , từng là Bí thư Đảng uỷ Công an Trung ương và Trưởng Ban Chỉ đạo Tây Nguyên từ 2011 đến 2016",Bí thư Đảng uỷ Công an Trung ương và Trưởng Ban Chỉ đạo Tây Nguyên,scope,scope
+0fb3436d-8c7b-45ad-a008-2a2f1a6bcbf4,Cơ quan đã tổ chức cuộc thi Blue Stars/FIFA Youth Cup năm 1991 có tên tiếng Anh là gì?,International Federation of Association Football,FIFA,scope,compatible
+64fc781f-62ab-4feb-adb7-b8801a85b89d,Thủ đô của ai cập là gì,Cairo,Hà Nội,entity,entity
+d6d75c65-a911-403f-a16f-6ba6c98608eb,Nhà máy thuỷ điện Hoà Bình được xây dựng ở đâu,tại hồ Hoà Bình,tỉnh Hòa Bình,scope,scope
+71310898-5f26-4f46-9ccf-065f9ec56ca4,Yoona là ai,nữ ca sĩ và diễn viên người Hàn Quốc,"Yoona là một nữ ca sĩ và diễn viên người Hàn Quốc, thành viên của nhóm nhạc nữ Girls' Generation.",compatible,compatible
+e7990dc6-5809-40d6-9161-a1697d57c72e,Ánh sáng trắng là gì,"là hỗn hợp của tất cả ánh sáng đơn sắc,","Ánh sáng trắng là hỗn hợp của tất cả ánh sáng đơn sắc, trong đó có bảy màu cơ bản: đỏ, cam, vàng, lục, lam, chàm, tím.",compatible,compatible
+8fb88688-534c-4020-98f7-18f0e74fa45d,Đất nước của Johann Heinrich Lambert gồm bao nhiêu bang?,26 bang,không,type,type
+03c92043-ac65-430c-b381-64376057b3ee,"Nhóm nhạc có ca khúc ""Come Together"" có biệt danh là ""Fab Four"" phải không?",đúng,không,binary,binary
+537d206c-ac79-4493-9c57-a7c9b3348749,Triều Tiên có biên giới giáp với các nước nào,"Hàn Quốc, Trung Quốc, và Nga.",Ba nước,type,type
+b1730c29-8e47-4526-b7e3-ba1a496188ea,Nhóm nhạc của Kwon Yuri lúc bắt đầu có 9 thành viên phải không?,đúng,không,binary,binary
+50dbf343-069c-4aa4-af36-6f270a2675e3,Loài động vật nào đã làm nên sự đặc biệt của đảo Christmas ở Australia,"Cua đỏ đảo Christmas (""Gecarcoidea natalis"")",Cua đỏ đảo Giáng Sinh,compatible,compatible
+6fc6a317-7c1e-47d6-81cb-c86fc53da35e,người nào là giám đốc công an hiện tại của thành phố Hà Nội,Đoàn Duy Khương,Thiếu tướng Lê Đông Phong,entity,entity
+af6d4784-1a45-471c-8c97-0dcf15c451fc,Nghệ sĩ có album Mi Reflejo là chủ nhân của mấy giải Grammy Latin?,một,1,compatible,compatible
+34e2abba-fc41-4b09-b130-352ff32fac11,Facebook Messenger phát hành lần đầu khi nào,ngày 9 tháng 8 năm 2011,9 tháng 8 năm 2011,compatible,compatible
+c26c2335-cd5d-4d74-9105-0ddbc6936bef,Ảnh gif có từ bao giờ,năm 1987,1987,compatible,compatible
+388ee7a6-4f14-4efd-8ec9-34f21db46aa2,Giải thưởng Baruj Benacerraf đoạt được năm 1980 là một trong bao nhiêu Giải Nobel?,năm,1,value,value
+b961bd80-56ee-4463-a621-014592164719,Người có vợ đầu tiên là Jane Wyman đã giữ chức thống đốc của California từ năm 1967 phải không?,đúng,không,binary,binary

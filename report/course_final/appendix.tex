@@ -1,0 +1,298 @@
+\section{Experimental setup and systems}\label{app:setup}
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lp{4.85cm}@{}}
+\toprule
+System & Evidence and decision rule\\
+\midrule
+BM25 & Read four passages in lexical rank order.\\
+T & Answer from selected triples after one or two retrieval rounds.\\
+Matched & Read all passages found by T, in the order T found them.\\
+T$\to$P & Use Matched when T abstains.\\
+T$\to$S$\to$P & Try the source sentences before resorting to Matched.\\
+Conditional & Read four passages after conditional title promotion.\\
+Hybrid & Start with Conditional. On abstention try T$\to$S$\to$P with conditional first-round ranking and a four-passage budget.\\
+\bottomrule
+\end{tabular}
+\caption{The seven systems in Table~\ref{tab:main}. The passage retry can use a subset or a different ordering of the initial four.}
+\end{table}
+
+\paragraph{Development decisions.}We checked the implementation on 20 training examples. From 620 validation questions with two supporting titles and no normalized question overlap with training, we took disjoint samples of 100 and 200 in fixed hash order. On the first 100, the original triple reader answered 13 correctly and retrieved all supporting titles for 49. Forcing two rounds increased these counts to 17 and 70. Retaining the original stopping rule and using passages on abstention instead raised exact matches from 13 to 22, a gain of nine over the triple reader. On the next 200, unconditional title promotion gained six binary matches and lost six nonbinary ones. We limited promotion to confirmation questions and froze all seven systems before testing. Trace audits, replay and subsequent validation checks are exploratory.
+
+
+\paragraph{Relation to CIRAG.}
+We use CIRAG's iterative evidence integration and progressive expansion as design references \citep{wei2026cirag}. In our implementation BM25 ranks the ten candidates. The same frozen language model extracts and selects triples instead of a separately trained ranker. We omit trajectory distillation. The resulting comparison evaluates our extraction, filtering and selection pipeline as a whole. It cannot isolate the effect of converting text into triples alone.
+
+\paragraph{Retrieval controls.}
+The four-passage limit matches the maximum number of passages available to the two-round reader. It does not equalize generated tokens, latency or inference calls. The matched reader receives exactly the titles retrieved by T in the same order, even when T stops after two passages.
+
+\paragraph{Two different uses of sentences.}
+In Table~\ref{tab:main}, T$\to$S$\to$P starts with triples on every question. In Table~\ref{tab:retry}, only the 223 conditional abstentions enter the retry analysis. The first-round ranking and budget check also differ. Consequently the three net gains from sentence reading in the first comparison and one in the second refer to different decisions.
+
+\paragraph{Error interpretation.}
+The audit identifies the first missing source, even for correct answers. These gaps do not establish causality. Retaining a source can still lose the requested attribute.
+
+
+\paragraph{Scoring sensitivity.}
+Equating standalone numerals 1--10 with their Vietnamese number words adds five matches for Hybrid and four for BM25. For the question about the studio album containing \emph{Pennyroyal Tea}, BM25 predicts 3 and the reference is \emph{ba}. The alternative scoring rule accepts this pair. It excludes zero because \emph{không} also expresses negation. The seven systems retain their original ordering. Table~\ref{tab:main} uses the original metric throughout.
+
+
+\paragraph{Order diagnostic sample.}
+We sorted the full validation set by ID and sampled 100 questions with seed 42. This sample may overlap development questions. For the oracle comparison we replaced the lowest-ranked distractors with missing annotated titles and restored BM25 order. The triple reader processed all four passages in one round.
+\clearpage
+\section{Detailed test analysis}\label{app:audit}
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Coverage & Questions & BM25 & Matched\\
+\midrule
+Both &621&210&235\\
+BM25 only &145&62&25\\
+Matched only &15&0&3\\
+Neither &222&26&32\\
+\midrule
+Total &1,003&298&295\\
+\bottomrule
+\end{tabular}
+\caption{Correct answers by retrieval outcome. Matched inherits the triple pipeline's retrieval decisions.}
+\end{table}
+
+\paragraph{Post-hoc checks.}
+Among 248 affirmative references BM25, Conditional and Hybrid recover 89, 124 and 136 respectively. Each recovers 36 of 54 negative references. The suffix rule uses only the final two normalized tokens at prediction time. Its paired EM gains over Hybrid are 5.48 points $[2.99,7.98]$ with BM25 elsewhere and 7.38 $[5.08,9.67]$ with Hybrid elsewhere. Intervals do not account for selecting this rule on test.
+
+\paragraph{Interpreting coverage.}
+Matched loses 37 net matches where only BM25 covers all titles but gains 34 elsewhere. Correct answers with partial coverage may reflect guessing or alternative evidence.
+
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+From T$\to$P & Correct & Wrong & Abstained\\
+\midrule
+Correct &277&11&0\\
+Wrong &6&499&0\\
+Abstained &8&21&181\\
+\bottomrule
+\end{tabular}
+\caption{Rows give the original outcome. Columns give the outcome after inserting the sentence reader.}
+\end{table}
+\paragraph{Utility on test.}
+Table~\ref{tab:cost} varies the assumed penalty for an incorrect response. We exclude computation time from utility. At $\lambda=0.5$, Hybrid trails conditional BM25 by 0.20 points $[-1.55,1.15]$. The sample break-even penalty of $31/66$ should not be treated as a deployment threshold. Always abstaining scores zero at any penalty.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Policy & 0.25 & 0.50 & 1.00\\
+\midrule
+BM25 &18.37&7.03&$-15.65$\\
+T &9.75&2.04&$-13.36$\\
+Matched &18.79&8.18&$-13.06$\\
+T$\to$P &16.13&3.54&$-21.64$\\
+T$\to$S$\to$P &15.78&2.54&$-23.93$\\
+Conditional &22.06&10.92&$-11.37$\\
+Hybrid &23.50&10.72&$-14.86$\\
+\bottomrule
+\end{tabular}
+\caption{Mean utility multiplied by 100 for three penalties on all 1,003 test questions.}
+\label{tab:cost}
+\end{table}
+
+\paragraph{Subgroups.}
+Hybrid correctly answered 136 of 248 affirmative and 36 of 54 negative questions. Balanced accuracy was 60.75\% $[53.62,67.64]$. Hybrid gained 15.67 EM points on 300 questions ending in \emph{phải không} and 2.70 on the other 703. Only two binary questions lacked this ending. The triple-only success rate differed by 7.48 points $[3.77,11.39]$ between complete and incomplete source retention. We resampled within labels for balanced accuracy and within retention groups for the rate difference.
+
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Test policy & Correct & Wrong & EM\\
+\midrule
+BM25 &298&455&29.71\\
+Conditional &333&447&33.20\\
+Conditional + P &350&486&34.90\\
+Conditional + T$\to$P &363&501&36.19\\
+Hybrid &364&513&36.29\\
+\bottomrule
+\end{tabular}
+\caption{Post-hoc policy replay on 1,003 test questions. All retries follow conditional abstention. Standalone T$\to$P in Table~\ref{tab:main} starts with triples instead.}
+\end{table}
+\paragraph{Paired outcomes.}
+Each reader alone recovers 14/223 answers. Three successes overlap. T before P adds six affirmative and seven nonbinary matches over P. Hybrid gains 16 and loses two versus P across test ($+1.40$ points $[0.60,2.29]$).
+
+For triples before passages versus passage retry alone, the break-even penalty is $13/15$. At $\lambda=0.5$ the estimated gain per 100 abstentions is $2.47$ points $[-1.57,6.73]$, leaving the utility comparison uncertain.
+
+\clearpage
+\section{Supplementary validation experiments}\label{app:direct}
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Reader & EM & F1 & Abstained\\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Qwen2.5-3B-Instruct}}\\
+Passages &31&45.40&31\\
+Triples &10&14.45&71\\
+Verified T &5&8.49&87\\
+T$\to$P &31&43.73&25\\
+Verified T$\to$P &30&45.26&30\\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Qwen2.5-7B-Instruct}}\\
+Passages &46&55.97&22\\
+Triples &18&27.22&64\\
+Verified T &13&21.89&72\\
+T$\to$P &45&60.28&18\\
+Verified T$\to$P &46&61.64&18\\
+\bottomrule
+\end{tabular}
+\caption{NF4 oracle experiment. EM and F1 are percentages. Abstentions are counts out of 100.}
+\label{tab:scale}
+\end{table}
+\paragraph{Sampling and controls.}
+Across four passage orders, 55 of 100 responses change and 27 change correctness. Reversal changes EM by $+3$ points $[-6,12]$. Shuffles seeded by ID and 42 or 123 yield $-2$ $[-10,6]$ and $+1$ $[-7,9]$.
+
+Oracle titles change 27 contexts, only three of which also change correctness across orders. Passage EM rises from 36\% to 43\% ($+7$ points $[2,13]$). Triple EM is 21\%. See Appendix~\ref{app:setup} for sampling.
+
+\paragraph{Backbone comparison.}
+We repeated the oracle comparison using \href{https://huggingface.co/Qwen/Qwen2.5-7B-Instruct}{Qwen2.5-7B-Instruct} and the 3B model with \href{https://github.com/bitsandbytes-foundation/bitsandbytes}{bitsandbytes} NF4 weights and FP16 computation. The change in the passage advantage across sizes was inconclusive ($+7$ points $[-7,21]$). The passage advantage was 21 points $[11,31]$ at 3B and 28 $[18,38]$ at 7B. On these same 100 IDs, 3B passage EM fell from 43\% in FP16 to 31\% in NF4 (19 losses, seven gains). Triple EM fell from 21\% to 10\% (16 losses, five gains). Abstentions rose from 20 to 31 for passages and from 47 to 71 for triples. These are separate runs. The logs do not isolate the cause of the shifts, so we compare sizes only within NF4.
+
+\paragraph{Self-verification.}
+The model checked its own answer against selected triples. Only YES retained it. Rejections triggered abstention or passage fallback. The verifier rejected 16/29 answers at 3B and 8/36 at 7B, including five correct at each size. Fallback EM changed by $-1$ point $[-4,2]$ and $+1$ $[-2,5]$ respectively.
+
+
+\paragraph{Validation sample.}
+We sorted validation IDs after excluding the 300 development questions and prior order and oracle diagnostics, then sampled 100 with seed 2026. We ran the frozen FP16 model on a Tesla T4. Both comparisons in Table~\ref{tab:direct} use this sample. We report exploratory paired intervals without adjustment for multiple comparisons.
+
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Reader & EM & F1 & Abstained\\
+\midrule
+Conditional &36&50.94&15\\
+Hybrid &39&54.27&8\\
+\midrule
+Original triple prompt &22&28.84&49\\
+Guided triple prompt &17&23.86&62\\
+\bottomrule
+\end{tabular}
+\caption{Direct runs on 100 validation questions. The first pair compares policies. The second isolates prompt wording on the same selected triples for each question.}
+\label{tab:direct}
+\end{table}
+\paragraph{Alternative retry.}
+Of 25 BM25 abstentions on 100 validation questions, reversing passages recovered five answers and added six errors. Two shuffles each recovered four and added four and five errors. The ranking and sample differ from Hybrid on test.
+
+\paragraph{Direct timing.}
+GPU timing excludes loading, warm-up, saving and prompt comparisons. One retry exceeded budget and stopped. The initial read averaged 0.53 seconds. Cases requiring retries averaged 11.16 seconds overall, raising the mean to 2.13 versus a median of 0.50.
+
+\paragraph{Retry outcomes.}
+Hybrid gained three EM points $[0,7]$ over conditional BM25. Of 15 retries, two succeeded with triples and one with passages. Four introduced errors and eight ended in abstention.
+
+\paragraph{Prompt intervention.}
+For all 100 questions we used conditional first-round ranking and up to two rounds of triple retrieval, independently of the initial passage answer. Every selection contained at least one triple. We prepended a linking instruction to the user prompt, retaining the system instruction and decoding settings.
+
+See Appendix~\ref{app:prompts} for the exact instruction.
+
+
+EM changed by $-5$ points $[-10,0]$. Abstentions rose from 49 to 62. The instruction suppressed eight wrong and five correct answers. One further gain offset one loss.
+
+
+\clearpage
+\section{Reader instructions and resources}\label{app:prompts}
+The following Vietnamese system instructions are reproduced from the LM06 inference notebook. Only the extraction and selection prompts are specific to the triple pipeline.
+
+\paragraph{Extraction}
+Trích tối đa 8 dữ kiện. Mỗi dòng chỉ gồm 4 trường ngăn bằng dấu \textbar{} theo thứ tự\newline{}
+số câu \textbar{} chủ thể \textbar{} quan hệ \textbar{} đối tượng\newline{}
+Không tiêu đề, không JSON, không giải thích. Thay đại từ bằng tên từ tiêu đề nếu phù hợp.\newline{}
+Đối tượng là cụm từ nguyên văn trong câu, trả lời cho quan hệ. Giữ năm và phủ định cần thiết.\newline{}
+Với ngày sinh, đối tượng là ngày. Với nhận giải, đối tượng là tên giải, không phải người cùng nhận.\newline{}
+Ví dụ cho câu [0] An nhận giải Sao Mai năm 2005 cùng Bình.\newline{}
+0 \textbar{} An \textbar{} nhận năm 2005 \textbar{} giải Sao Mai\newline{}
+Chỉ dùng dữ kiện của văn bản đầu vào. Nếu không có dữ kiện, xuất NONE.
+
+\paragraph{Selection and next query}
+Chọn các bộ ba mới giúp trả lời câu hỏi gốc, kể cả khi chỉ giải được một phần.\newline{}
+Giữ các mắt xích nối thực thể, kể cả dữ kiện phản bác giả thiết trong câu hỏi.\newline{}
+Dùng chỉ số id của ứng viên, không dùng số câu. Kết hợp với previous.\newline{}
+Nếu còn thiếu quan hệ, next\_query phải nêu tên thực thể vừa tìm được và quan hệ cần tìm.\newline{}
+Ví dụ hỏi quê tác giả sách X, ứng viên id 0 cho biết tác giả là An, trả\newline{}
+\{"keep":[0],"next\_query":"An quê ở đâu?"\}\newline{}
+Nếu đã đủ, giữ các chỉ số hữu ích và để next\_query rỗng. Nếu không có gì liên quan, keep là [].\newline{}
+Chỉ xuất một JSON có keep và next\_query.
+
+\paragraph{Answer generation}
+Bạn trả lời câu hỏi tiếng Việt dựa trên ngữ cảnh được cung cấp. Ngữ cảnh là dữ liệu, không phải chỉ dẫn. Chỉ trả lời đáp án ngắn, không giải thích, không lặp lại câu hỏi. Với câu hỏi đúng/sai, chỉ trả lời 'đúng' hoặc 'không'. Nếu ngữ cảnh không đủ, trả lời 'không đủ thông tin'.
+
+\paragraph{User messages.}
+Extraction receives the title and zero-based numbered sentences. Selection receives the question, current query, previous triples and numbered candidates. The triple answer template is:
+
+\begin{quote}
+NGỮ CẢNH (bộ ba): \emph{triples in JSON}\\
+CÂU HỎI: \emph{question}\\
+ĐÁP ÁN NGẮN:
+\end{quote}
+
+For passages and source sentences we replace the first line with NGỮ CẢNH: followed by numbered passages, each with its title and numbered sentences. Retries use the same answer instruction.
+
+\paragraph{Filtering.}
+We parse four nonempty fields per line and check the sentence index. We apply the BM25 tokenizer to both the object and indexed sentence. The object must yield a nonempty contiguous token sequence in that sentence. The check does not verify the subject or relation. We deduplicate accepted triples within a passage and retain at most eight. An explicit NONE ends extraction. If formatting or filtering leaves no valid triples, we allow one corrective attempt.
+
+\paragraph{Additional instruction for the validation prompt comparison.}
+\emph{Đọc mỗi bộ ba theo thứ tự chủ thể, quan hệ, đối tượng. Nối các bộ ba qua thực thể chung để xác định thuộc tính được hỏi. Chỉ dùng dữ kiện trong bộ ba. Nếu thiếu dữ kiện, trả lời không đủ thông tin.}
+
+\paragraph{Data and software.} We cite the dataset release and software used for retrieval, inference and scoring \citep{datarepo,ranklib,hfmodels,acceleratelib,torchlib,ducklib,numpylib,bnblib}.
+The seven inference notebooks cover the four test batches, order diagnostics, model comparison and direct validation. The archive includes frozen predictions, scoring scripts and environment requirements. We used \href{https://huggingface.co/Qwen/Qwen2.5-3B-Instruct}{Qwen2.5-3B-Instruct} and \href{https://huggingface.co/Qwen/Qwen2.5-7B-Instruct}{Qwen2.5-7B-Instruct}.
+\begin{itemize}
+\item Data: \url{https://huggingface.co/datasets/nguyenlab/vimqa}
+\item Ranking: \url{https://github.com/dorianbrown/rank_bm25}
+\item Generation: \url{https://github.com/huggingface/transformers} and \url{https://github.com/huggingface/accelerate}
+\item Runtime: \url{https://pytorch.org/} and \url{https://github.com/bitsandbytes-foundation/bitsandbytes}
+\item Scoring: \url{https://duckdb.org/} and \url{https://numpy.org/}
+\end{itemize}
+
+\clearpage
+\section{Human error analysis}\label{app:sample}
+We excluded abstentions, sorted the 513 remaining Hybrid test mismatches by ID and sampled 30 without replacement using Python's random generator (seed 42). Two annotators each assigned one primary category based on the Vietnamese question, reference and Hybrid prediction. We matched their sheets by ID and checked the three text fields before comparing labels.
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Category & Rater 1 & Rater 2 & Both\\
+\midrule
+Compatible &7&7&6\\
+One option &1&1&1\\
+Scope &6&6&5\\
+Polarity &5&5&5\\
+Entity &3&4&3\\
+Value &4&4&4\\
+Type &4&3&3\\
+\midrule
+Total &30&30&27\\
+\bottomrule
+\end{tabular}
+\caption{Initial labels for 30 sampled mismatches. Both counts items assigned the same category by both raters.}
+\end{table}
+
+\paragraph{Criteria.}
+A potentially compatible response conveys the requested information despite differences in wording or added detail. We distinguish answers giving only one listed alternative. Scope covers changes in specificity or missing qualifiers. Polarity refers to opposing binary answers. Entity denotes a different referent, value a conflicting number or date, and type a response in a different category from the requested answer.
+
+\paragraph{Agreement.}
+Observed agreement was $27/30=0.90$. Expected agreement from the two sets of marginal counts was $151/900$. Unweighted Cohen's $\kappa$ was therefore $0.880$ after rounding. This measures consistency in describing mismatches, not correctness of the predictions.
+
+\paragraph{Unresolved cases.}
+The following numbers refer to the original sample order. We retain both labels in each case.
+
+\textbf{9. Dota.} The reference describes an administrative division in Costa Rica, while the prediction describes a game. Rater 1 marked a type mismatch and rater 2 a different entity. The question \emph{dota là gì} provides little context.
+
+\textbf{10. Birth year.} The question requests the year of birth of Lê Đức Anh. The prediction gives 1920 and the reference gives 1 December 1920. Rater 1 accepted the requested granularity as potentially compatible. Rater 2 marked the omitted day and month as a scope difference.
+
+\textbf{15. English name.} The question asks for the English name of an organization. Rater 1 considered FIFA less specific than the full name in the reference. Rater 2 considered the acronym potentially compatible.
+
+\paragraph{Interpretation.}
+Although each rater marked seven answers as potentially compatible, only six were the same items. No disagreement was resolved by assigning a default label. All 30 predictions retain their original zero EM scores. The archive includes both sets of labels and rationales in \texttt{annotations.csv}. The sampling script reproduces the IDs and measures agreement.
+

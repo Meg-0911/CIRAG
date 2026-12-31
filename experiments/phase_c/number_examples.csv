@@ -1,0 +1,30 @@
+﻿method,id,question,gold,prediction
+baseline,83584efe-4ff3-40d6-95bc-aebe2fcac306,Album có bài hát Pennyroyal Tea là album phòng thu thứ mấy của nhóm nhạc rock người Mỹ Nirvana?,ba,3
+baseline,af6d4784-1a45-471c-8c97-0dcf15c451fc,Nghệ sĩ có album Mi Reflejo là chủ nhân của mấy giải Grammy Latin?,một,1
+baseline,38865c02-4b1d-4eb3-99a8-87ae3a5a0138,Đất nước có sân vận động bóng đá Hampden Park được phân mấy ghế trong Nghị viện Châu Âu?,sáu,6
+baseline,f8ad2794-e888-41b5-8a10-ca49ed1b2508,Sân nhà của Real Madrid C.F. là sân vận động lớn thứ mấy ở Tây Ban Nha?,hai,2
+v1,0bfb17fe-c04e-4dd6-a7fa-60e5c72b124a,Đạo diễn phim A.I. – Trí tuệ nhân tạo nhận được mấy giải danh dự của Trung tâm Kennedy?,một,1
+v1,39a21266-fe37-483f-ab0e-020c38fb51a3,Giải thưởng mà Cao Hành Kiện là công dân Pháp thứ 13 được trao là một trong mấy giải thưởng của nhóm giải Nobel?,sáu,6
+control,83584efe-4ff3-40d6-95bc-aebe2fcac306,Album có bài hát Pennyroyal Tea là album phòng thu thứ mấy của nhóm nhạc rock người Mỹ Nirvana?,ba,3
+control,af6d4784-1a45-471c-8c97-0dcf15c451fc,Nghệ sĩ có album Mi Reflejo là chủ nhân của mấy giải Grammy Latin?,một,1
+control,07761092-78e4-4e9b-8496-cf7a56894afc,Đội tuyển thành công nhất European Champion Clubs' Cup cũng từng giành được bao nhiêu chức vô địch thế giới cấp câu lạc bộ ?,bảy,7
+control,38865c02-4b1d-4eb3-99a8-87ae3a5a0138,Đất nước có sân vận động bóng đá Hampden Park được phân mấy ghế trong Nghị viện Châu Âu?,sáu,6
+v2,83584efe-4ff3-40d6-95bc-aebe2fcac306,Album có bài hát Pennyroyal Tea là album phòng thu thứ mấy của nhóm nhạc rock người Mỹ Nirvana?,ba,3
+v2,af6d4784-1a45-471c-8c97-0dcf15c451fc,Nghệ sĩ có album Mi Reflejo là chủ nhân của mấy giải Grammy Latin?,một,1
+v2,0bfb17fe-c04e-4dd6-a7fa-60e5c72b124a,Đạo diễn phim A.I. – Trí tuệ nhân tạo nhận được mấy giải danh dự của Trung tâm Kennedy?,một,1
+v2,39a21266-fe37-483f-ab0e-020c38fb51a3,Giải thưởng mà Cao Hành Kiện là công dân Pháp thứ 13 được trao là một trong mấy giải thưởng của nhóm giải Nobel?,sáu,6
+v2,38865c02-4b1d-4eb3-99a8-87ae3a5a0138,Đất nước có sân vận động bóng đá Hampden Park được phân mấy ghế trong Nghị viện Châu Âu?,sáu,6
+v3,83584efe-4ff3-40d6-95bc-aebe2fcac306,Album có bài hát Pennyroyal Tea là album phòng thu thứ mấy của nhóm nhạc rock người Mỹ Nirvana?,ba,3
+v3,af6d4784-1a45-471c-8c97-0dcf15c451fc,Nghệ sĩ có album Mi Reflejo là chủ nhân của mấy giải Grammy Latin?,một,1
+v3,0bfb17fe-c04e-4dd6-a7fa-60e5c72b124a,Đạo diễn phim A.I. – Trí tuệ nhân tạo nhận được mấy giải danh dự của Trung tâm Kennedy?,một,1
+v3,39a21266-fe37-483f-ab0e-020c38fb51a3,Giải thưởng mà Cao Hành Kiện là công dân Pháp thứ 13 được trao là một trong mấy giải thưởng của nhóm giải Nobel?,sáu,6
+v3,38865c02-4b1d-4eb3-99a8-87ae3a5a0138,Đất nước có sân vận động bóng đá Hampden Park được phân mấy ghế trong Nghị viện Châu Âu?,sáu,6
+conditional_baseline,83584efe-4ff3-40d6-95bc-aebe2fcac306,Album có bài hát Pennyroyal Tea là album phòng thu thứ mấy của nhóm nhạc rock người Mỹ Nirvana?,ba,3
+conditional_baseline,af6d4784-1a45-471c-8c97-0dcf15c451fc,Nghệ sĩ có album Mi Reflejo là chủ nhân của mấy giải Grammy Latin?,một,1
+conditional_baseline,38865c02-4b1d-4eb3-99a8-87ae3a5a0138,Đất nước có sân vận động bóng đá Hampden Park được phân mấy ghế trong Nghị viện Châu Âu?,sáu,6
+conditional_baseline,f8ad2794-e888-41b5-8a10-ca49ed1b2508,Sân nhà của Real Madrid C.F. là sân vận động lớn thứ mấy ở Tây Ban Nha?,hai,2
+hybrid,83584efe-4ff3-40d6-95bc-aebe2fcac306,Album có bài hát Pennyroyal Tea là album phòng thu thứ mấy của nhóm nhạc rock người Mỹ Nirvana?,ba,3
+hybrid,af6d4784-1a45-471c-8c97-0dcf15c451fc,Nghệ sĩ có album Mi Reflejo là chủ nhân của mấy giải Grammy Latin?,một,1
+hybrid,0bfb17fe-c04e-4dd6-a7fa-60e5c72b124a,Đạo diễn phim A.I. – Trí tuệ nhân tạo nhận được mấy giải danh dự của Trung tâm Kennedy?,một,1
+hybrid,38865c02-4b1d-4eb3-99a8-87ae3a5a0138,Đất nước có sân vận động bóng đá Hampden Park được phân mấy ghế trong Nghị viện Châu Âu?,sáu,6
+hybrid,f8ad2794-e888-41b5-8a10-ca49ed1b2508,Sân nhà của Real Madrid C.F. là sân vận động lớn thứ mấy ở Tây Ban Nha?,hai,2

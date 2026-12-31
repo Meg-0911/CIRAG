@@ -1,0 +1,59 @@
+{
+  "original": {
+    "em": 36,
+    "f1": 45.107,
+    "abstain": 25,
+    "reference": "original",
+    "wins": 0,
+    "losses": 0,
+    "changed": 0
+  },
+  "reverse": {
+    "em": 39,
+    "f1": 50.224,
+    "abstain": 26,
+    "reference": "original",
+    "wins": 11,
+    "losses": 8,
+    "changed": 43
+  },
+  "random42": {
+    "em": 34,
+    "f1": 43.061,
+    "abstain": 25,
+    "reference": "original",
+    "wins": 7,
+    "losses": 9,
+    "changed": 30
+  },
+  "random123": {
+    "em": 37,
+    "f1": 48.366,
+    "abstain": 25,
+    "reference": "original",
+    "wins": 9,
+    "losses": 8,
+    "changed": 38
+  },
+  "oracle_text": {
+    "em": 43,
+    "f1": 53.876,
+    "abstain": 20,
+    "reference": "original",
+    "wins": 8,
+    "losses": 1,
+    "changed": 16
+  },
+  "oracle_triple": {
+    "em": 21,
+    "f1": 27.613,
+    "abstain": 47,
+    "reference": "oracle_text",
+    "wins": 5,
+    "losses": 27,
+    "changed": 62
+  },
+  "any_order_change": 55,
+  "any_em_change": 27,
+  "oracle_replaced": 27
+}

@@ -1,0 +1,137 @@
+{
+  "B1": {
+    "text": {
+      "em": 46,
+      "f1": 55.967,
+      "abstain": 22
+    },
+    "triple": {
+      "em": 18,
+      "f1": 27.223,
+      "abstain": 64
+    },
+    "verified": {
+      "em": 13,
+      "f1": 21.889,
+      "abstain": 72
+    },
+    "ordinary_fallback": {
+      "em": 45,
+      "f1": 60.283,
+      "abstain": 18
+    },
+    "verified_fallback": {
+      "em": 46,
+      "f1": 61.639,
+      "abstain": 18
+    },
+    "details": {
+      "verdict": {
+        "SKIP": 64,
+        "NO": 8,
+        "YES": 28
+      },
+      "empty": 11,
+      "rejected_correct": 5,
+      "text_minus_triple": [
+        28.0,
+        18.0,
+        38.0
+      ],
+      "verification_delta": [
+        1.0,
+        -2.0,
+        5.0
+      ],
+      "verified_vs_text": [
+        0.0,
+        -5.0,
+        5.0
+      ]
+    }
+  },
+  "B2": {
+    "text": {
+      "em": 31,
+      "f1": 45.395,
+      "abstain": 31
+    },
+    "triple": {
+      "em": 10,
+      "f1": 14.45,
+      "abstain": 71
+    },
+    "verified": {
+      "em": 5,
+      "f1": 8.493,
+      "abstain": 87
+    },
+    "ordinary_fallback": {
+      "em": 31,
+      "f1": 43.73,
+      "abstain": 25
+    },
+    "verified_fallback": {
+      "em": 30,
+      "f1": 45.258,
+      "abstain": 30
+    },
+    "details": {
+      "verdict": {
+        "SKIP": 71,
+        "YES": 13,
+        "NO": 16
+      },
+      "empty": 5,
+      "rejected_correct": 5,
+      "text_minus_triple": [
+        21.0,
+        11.0,
+        31.0
+      ],
+      "verification_delta": [
+        -1.0,
+        -4.0,
+        2.0
+      ],
+      "verified_vs_text": [
+        -1.0,
+        -5.0,
+        3.0
+      ]
+    }
+  },
+  "7B_minus_3B": {
+    "text": [
+      15.0,
+      6.0,
+      24.0
+    ],
+    "triple": [
+      8.0,
+      -1.0,
+      17.0
+    ],
+    "verified": [
+      8.0,
+      0.0,
+      16.0
+    ],
+    "ordinary_fallback": [
+      14.0,
+      3.0,
+      25.0
+    ],
+    "verified_fallback": [
+      16.0,
+      5.0,
+      27.0
+    ],
+    "gap": [
+      7.0,
+      -7.0,
+      21.0
+    ]
+  },
+  "units": "Percent. Contrast arrays: delta EM in points, 95% paired bootstrap lower and upper, 10000 resamples, seed 42."
+}

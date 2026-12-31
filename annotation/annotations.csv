@@ -1,0 +1,31 @@
+﻿id,label_1,label_2,reason_1,reason_2,note_1,note_2
+3dcb653c-b2ac-4e2e-9e9e-b444439157aa,binary,binary,"Chuẩn khẳng định “đúng”, dự đoán phủ định “không”.",Đúng/không trái cực tính,,
+0e979a1e-a012-4175-b233-dec31b9c66dc,entity,entity,Alan Turing khác cả Allen Newell và Herbert Simon.,Nêu người khác với hai người trong đáp án chuẩn,,
+8d333605-10c0-4915-b1a9-fdb161ffdb94,scope,scope,Dự đoán thu hẹp cả thập niên 1960 thành riêng năm 1960.,"""Thập niên 1960"" (khoảng thời gian) thành năm 1960",,
+821ad63a-b108-4f69-a14b-a4653adbd17b,type,type,"Câu hỏi cần tên hai câu lạc bộ, dự đoán chỉ nêu địa danh Bolton.","Hỏi tên hai câu lạc bộ, dự đoán đưa một địa danh",,"""Bolton"" có thể được hiểu là tên câu lạc bộ (entity)"
+72e21914-d811-4916-8600-e0dea57267dc,scope,scope,"Dự đoán bỏ từ “hơn”, chuyển ngưỡng trên 1.000 mét thành đúng 1.000 mét.","Thiếu điều kiện ""hơn""",,
+4b69d238-47f5-4b58-9486-ef56dde31d94,value,value,Số thành viên ban đầu là 9 theo đáp án và 8 theo dự đoán.,8 thay vì 9,,
+3a319e68-25b9-4ad9-8b8e-b51f4490fbce,value,value,"Năm sinh dự đoán là 1801, đáp án ghi 1809.",1801 thay vì 1809,,
+31d9aa9e-9c22-43a1-8dbf-721a0042b13f,binary,binary,“Không” phủ định nhận định mà đáp án xác nhận là “đúng”.,Đúng/không trái cực tính,,
+dc046cdc-5fa2-4ba3-b720-8e4d754103ed,type,entity,"Đáp án mô tả một đơn vị hành chính, dự đoán mô tả một trò chơi.","Trò chơi thay vì đơn vị hành chính, khác đối tượng",Câu hỏi không nêu ngữ cảnh của từ “dota”.,Hai đối tượng khác cả loại; không nhãn nào khớp hẳn
+10cd68c6-36f8-495c-a8d4-a471d95569c0,compatible,scope,Câu hỏi chỉ hỏi năm. Năm 1920 khớp với ngày sinh trong đáp án.,"Chỉ có năm, thiếu ngày và tháng",Kiểm tra việc chấp nhận chỉ ghi năm.,
+10a58d60-0a62-4c67-8ef9-7adf710fd33a,scope,scope,"“Họ chim” chỉ nêu nhóm chung, thiếu tên “chim gõ mõ”.","""Họ chim"" khái quát hơn ""chim gõ mõ""",,Cũng có thể xem là entity
+35fb8378-66c3-463f-b615-93133d75275e,one_option,one_option,“Championship” khớp phương án đầu trong hai tên nối bằng “hoặc”.,"Khớp một trong hai phương án nối bằng ""hoặc""",,
+70c7308b-3baa-4e6f-8afd-74e25a862c79,value,value,"Dự đoán ghi năm sinh 1974, đáp án ghi 1993.",1974 thay vì 1993,,
+76685039-f5c9-4ec0-8d01-e703ab1e05ea,scope,scope,"Dự đoán nêu hai chức vụ cuối, bỏ hai chức vụ đầu và giai đoạn 2011–2016.",Chỉ nêu một phần các chức vụ,,
+0fb3436d-8c7b-45ad-a008-2a2f1a6bcbf4,scope,compatible,"Dự đoán chỉ ghi “FIFA”, thiếu tên tiếng Anh đầy đủ trong đáp án.",FIFA là dạng viết tắt của tên trong đáp án chuẩn,Chưa rõ có chấp nhận tên viết tắt hay không.,Câu hỏi hỏi tên tiếng Anh; có thể xem là scope nếu đòi tên đầy đủ
+64fc781f-62ab-4feb-adb7-b8801a85b89d,entity,entity,Hai tên thủ đô khác nhau là Cairo và Hà Nội.,Nêu thành phố khác,,
+d6d75c65-a911-403f-a16f-6ba6c98608eb,scope,scope,"Dự đoán nêu cấp tỉnh, thiếu vị trí cụ thể là hồ Hoà Bình.","Tỉnh rộng hơn vị trí ""tại hồ""",Hồ và tỉnh cùng tên nhưng chỉ hai địa điểm khác nhau.,
+71310898-5f26-4f46-9ccf-065f9ec56ca4,compatible,compatible,"Dự đoán giữ đủ nghề nghiệp và quốc tịch, thêm tên nhóm nhạc.","Cùng ý, thêm chi tiết về nhóm nhạc",Cần kiểm tra chi tiết về nhóm nhạc.,
+e7990dc6-5809-40d6-9161-a1697d57c72e,compatible,compatible,Dự đoán giữ nguyên định nghĩa và bổ sung danh sách bảy màu.,"Cùng ý, thêm chi tiết về bảy màu",Cần kiểm tra phần liệt kê màu.,
+8fb88688-534c-4020-98f7-18f0e74fa45d,type,type,"Câu hỏi cần số bang, dự đoán trả lời “không”.","Hỏi số lượng, dự đoán trả lời ""không""",,"""không"" có thể hiểu là số 0 (value)"
+03c92043-ac65-430c-b381-64376057b3ee,binary,binary,"Đáp án xác nhận biệt danh, dự đoán phủ định.",Đúng/không trái cực tính,,
+537d206c-ac79-4493-9c57-a7c9b3348749,type,type,"“Ba nước” cho biết số lượng, câu hỏi yêu cầu tên các nước.","Hỏi tên các nước, dự đoán chỉ cho số lượng",,
+b1730c29-8e47-4526-b7e3-ba1a496188ea,binary,binary,"Đáp án xác nhận nhóm có 9 thành viên ban đầu, dự đoán phủ định.",Đúng/không trái cực tính,,
+50dbf343-069c-4aa4-af36-6f270a2675e3,compatible,compatible,Cả hai đều nêu cua đỏ. Dự đoán dùng “Giáng Sinh” thay “Christmas” và bỏ tên khoa học.,"Cùng tên gọi, khác cách viết Christmas/Giáng Sinh, bỏ tên khoa học",Kiểm tra hai cách gọi đảo có cùng chỉ một loài cua đỏ hay không.,
+6fc6a317-7c1e-47d6-81cb-c86fc53da35e,entity,entity,"Dự đoán nêu Lê Đông Phong, đáp án nêu Đoàn Duy Khương.",Nêu người khác,,
+af6d4784-1a45-471c-8c97-0dcf15c451fc,compatible,compatible,“Một” và “1” biểu thị cùng số giải.,"""một"" và ""1"" cùng giá trị",Kiểm tra quy đổi chữ số và số viết bằng chữ.,
+34e2abba-fc41-4b09-b130-352ff32fac11,compatible,compatible,"Ngày, tháng và năm trùng nhau. Dự đoán chỉ bỏ từ “ngày”.","Cùng ngày, chỉ bỏ chữ ""ngày""",Kiểm tra cách chuẩn hóa ngày tháng.,
+c26c2335-cd5d-4d74-9105-0ddbc6936bef,compatible,compatible,"Cả hai ghi 1987, dự đoán lược từ “năm”.","Cùng năm, chỉ bỏ chữ ""năm""",Kiểm tra cách ghi năm bằng số.,
+388ee7a6-4f14-4efd-8ec9-34f21db46aa2,value,value,"Trong câu hỏi “bao nhiêu”, đáp án “năm” biểu thị 5, dự đoán ghi 1.","""1"" khác ""năm"" (hiểu là số 5)",,"""năm"" có thể bị đọc là ""year"""
+b961bd80-56ee-4463-a621-014592164719,binary,binary,"Đáp án xác nhận mốc 1967 trong câu hỏi, dự đoán phủ định.",Đúng/không trái cực tính,,

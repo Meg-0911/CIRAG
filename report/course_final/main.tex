@@ -1,0 +1,292 @@
+\documentclass[11pt]{article}
+\usepackage[final]{acl}
+\usepackage{microtype}
+\usepackage[english,bidi=default]{babel}
+\babelfont{rm}[Path=./,Extension=.otf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]{TeXGyreTermesX}
+\usepackage{booktabs,tikz}
+\definecolor{ink}{HTML}{19384B}
+\definecolor{tealqa}{HTML}{006E68}
+
+\title{Triples and Passages for Vietnamese Multi-Hop Question Answering}
+\author{Đào Thị Quỳnh Anh \quad Nguyễn Hà Minh Hiền \quad Đoàn Hàm Triêm\\
+  Team LM06, University of Science, VNU-HCM\\
+  \texttt{\{24120018,24120046,24120473\}@student.hcmus.edu.vn}}
+\begin{document}
+\maketitle
+\begin{abstract}
+Vietnamese multi-hop question answering requires combining facts across passages. We evaluate seven systems on 1,003 VIMQA test questions with frozen Qwen2.5-3B-Instruct. Reading the same retrieved passages yields 29.41\% exact match versus 17.45\% with our triple extraction and selection pipeline. Hybrid improves over the BM25 reader from 29.71\% to 36.29\%. Promoting titles mentioned in confirmation questions adds 35 net matches. Retrying after abstention adds 31 correct answers and 66 errors. A post-hoc rule that predicts yes for a common question ending raises the BM25 reader to 41.77\%, illustrating how label imbalance can reward shortcuts.
+\end{abstract}
+
+\section{Introduction}
+
+A list of award winners can help identify a recipient while omitting how many awards each person won. In multi-hop question answering, such omissions can affect both the next search and the final answer.
+
+On VIMQA \citep{le2022vimqa}, we compare readers on identical retrieved passages and trace where triples lose evidence. We then separate ranking gains from retry gains and measure the cost of additional answers. Finally, we test whether label imbalance rewards a simple prediction rule.
+
+\section{Task and Example}
+
+Given a Vietnamese question (Figure~\ref{fig:task}) and ten titled passages, the system returns a short answer, a binary response or an abstention. We cap evidence at four passages to match two rounds of two passages each. This controls the reading budget but leaves open whether reading all ten would help. Test inference uses no gold labels or external search.
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[box/.style={rounded corners=2pt,draw=ink,fill=tealqa!6,text width=7.05cm,align=left,inner sep=4pt},a/.style={->,>=stealth,thick,draw=ink}]
+\node[box] (q) {Diễn viên đóng cặp với Clark Gable trong bộ phim Cuốn theo chiều gió giành được mấy giải Oscar?};
+\node[box,below=5mm] (e) at (q.south) {\textbf{Clark Gable}\quad Đóng cặp cùng Vivien Leigh.};
+\node[box,below=5mm] (f) at (e.south) {\textbf{Vivien Leigh}\quad Bà đã giành được 2 giải Oscar.};
+\node[below=4mm,tealqa] (a) at (f.south) {\textbf{Đáp án: 2}};
+\draw[a](q)--(e);\draw[a](e)--(f);\draw[a](f)--(a);
+\end{tikzpicture}
+\caption{Original VIMQA question with condensed evidence. How many Oscars did Clark Gable's co-star in \emph{Gone with the Wind} win? Vivien Leigh won two.}\label{fig:task}
+\end{figure}
+
+\section{Related Work}
+
+BM25 \citep{bm25} ranks passages by lexical overlap. Iterative retrieval can use intermediate answers to find evidence absent from the original query \citep{trivedi-etal-2023-interleaving}.
+
+CIRAG \citep{wei2026cirag} integrates triples across rounds and expands context to sentences and documents. We retain these steps but use BM25 and a frozen model to study evidence selection without training a ranker. Because position affects reading \citep{liu-etal-2024-lost}, we also control passage order.
+
+\section{Method}
+
+We denote triples, source sentences, and passages by T, S, and P, respectively. An arrow ($\to$) indicates that the reader proceeds to the next evidence representation only if it abstains.
+
+\paragraph{Passage baseline.}
+BM25 ranks each title with its passage, breaking ties by input order. We lowercase NFC text and tokenize contiguous Unicode letters and digits, preserving accents. Thus \emph{Việt Nam} gives two tokens. We use no Vietnamese word segmenter. The BM25 reader answers from the top four.
+
+\begin{figure}[t]
+\centering
+\input{pipeline_review}
+\caption{Hybrid stops at the first answer. A retry outside the initial four passages yields an abstention.}
+\label{fig:hybrid}
+\end{figure}
+
+\paragraph{Triple reader (T).}
+To compare evidence formats without additional training, we omit CIRAG's learned triple ranker and trajectory distillation. Each of up to two rounds retrieves two unseen passages. The model extracts up to eight subject--relation--object triples per passage, storing title and sentence index. We require a valid index and a contiguous match for the object's tokens in that sentence. The model selects relevant triples given the question, query and history. It may request another search. If the first round yields neither selections nor a query, we repeat the question. The reader answers from selected triples or abstains if none remain.
+
+\paragraph{Matched passages.}
+We give the passage reader the same passages T retrieved, in the same order.
+
+\paragraph{Expanding the context.}
+T$\to$P reads the matched passages if T returns \emph{không đủ thông tin} (insufficient information). T$\to$S$\to$P first tries the source sentences of selected triples, deduplicated by title and index. If unavailable or insufficient, it proceeds to P.
+
+\paragraph{Conditional ranking.}
+For questions ending in \emph{phải không} (roughly, “is that right?”), we promote titles of at least two tokens appearing verbatim after normalization. We preserve BM25 order within groups. Only the first round changes. Conditional BM25 reads the top four.
+
+\paragraph{Hybrid.}
+Hybrid starts with conditional BM25 (Figure~\ref{fig:hybrid}). If it abstains, T$\to$S$\to$P uses conditional ranking in round one and BM25 thereafter. On test we replay saved predictions, rejecting retries outside the initial four. Accepted retries can change order, subset or representation but cannot add new passages.
+
+\section{Experimental Setup}
+
+\paragraph{Data.}
+The \href{https://huggingface.co/datasets/nguyenlab/vimqa}{VIMQA release} \citep{le2022vimqa} provides Vietnamese questions, ten titled passages per question, short or binary answers and supporting sentence annotations. It contains 8,041 training, 1,003 validation and 1,003 test questions. Of 302 binary test questions, 248 have affirmative and 54 negative answers. References can express numbers in words, so exact match can reject an equivalent numeral.
+
+We selected configurations on disjoint samples of 100 and 200 validation questions and fixed all seven systems before test inference (Appendix~\ref{app:setup}). Subsequent analyses of traces, retry policies and validation subsets are exploratory.
+
+
+
+\paragraph{Implementation.}
+The main experiment uses Qwen2.5-3B-Instruct \citep{qwen} in FP16 with greedy decoding on NVIDIA T4 GPUs. Generation limits are 640, 192 and 96 tokens for extraction, integration and answering. BM25 uses $k_1=1.5$, $b=0.75$ and $\epsilon=0.25$. All main readers share the answer instruction.
+
+\paragraph{Metrics.}
+Exact match (EM) compares NFC strings after lowercasing, replacing punctuation with spaces and collapsing whitespace. Token F1 counts repeated whitespace tokens and equals EM for binary references or abstentions. We report 95\% percentile intervals from 10,000 paired bootstrap samples of question IDs (seed 42).
+
+\begin{table*}[t]
+\centering
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+System & Correct & EM (\%) & F1 (\%) & Covered & Abstained & Seconds \\
+\midrule
+BM25 reader & 298 & 29.71 & 41.64 & 766 & 250 & 0.76 \\
+Triple Reader (T) & 175 & 17.45 & 23.96 & 636 & 519 & 12.50 \\
+Matched Passages & 295 & 29.41 & 40.34 & 636 & 282 & 0.55 \\
+T$\to$P & 288 & 28.71 & 40.44 & 636 & 210 & 12.77 \\
+T$\to$S$\to$P & 291 & 29.01 & 40.67 & 636 & 181 & 12.88 \\
+Conditional BM25 & 333 & 33.20 & 45.13 & 806 & 223 & 0.76 \\
+Hybrid & 364 & 36.29 & 49.34 & 806 & 126 & 3.72 est.\\
+\midrule
+Yes + BM25 (post-hoc) & 419 & 41.77 & 53.71 & --- & --- & ---\\
+Yes + Hybrid (post-hoc) & 438 & 43.67 & 56.72 & --- & --- & --- \\
+\bottomrule
+\end{tabular*}
+\caption{Test results on 1,003 questions. BM25 reads four passages. T reads triples and Matched reads the passages T retrieved. T$\to$P falls back to Matched. T$\to$S$\to$P tries sentences first. Conditional promotes matching titles and Hybrid adds retries. Covered counts complete title retrieval. Matched times reading only. Retry times sum component estimates. The last two rows override predictions on \emph{phải không} questions after test inspection.}
+\label{tab:main}
+\end{table*}
+
+\section{Results and Analysis}\label{sec:results}
+
+\subsection{Which representation works better?}
+With retrieval and order fixed, Matched achieves 29.41\% EM versus 17.45\% for T (Table~\ref{tab:main}), a gain of 11.96 points $[9.07,14.86]$. Matched resolves 113 of T's 519 abstentions correctly. On the other 484 questions, Matched alone succeeds on 62 and T alone on 55.
+\begin{table}[t]
+\centering
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+First gap & Total & T only & Matched only\\
+\midrule
+Retrieval & 367 & 9 & 25\\
+Extraction & 137 & 2 & 38\\
+Selection & 201 & 12 & 67\\
+No gap & 298 & 32 & 45\\
+\bottomrule
+\end{tabular}
+\caption{Post-hoc trace audit. The last two columns count questions only one reader answers correctly.}
+\label{tab:gaps}
+\end{table}
+Table~\ref{tab:gaps} identifies the first stage missing an annotated title or sentence. T alone succeeds on 32/298 questions retaining every source, versus 23/705 otherwise. This association may reflect question difficulty.
+
+Only 18 of T's 519 abstentions followed an empty selection. In 96 cases, T cited all annotated sentences yet still abstained. Our span check does not ensure that a triple preserves the requested attribute.
+
+\paragraph{Coverage.}
+Matched covers 130 fewer questions but loses only three net matches to the BM25 reader (Appendix~\ref{app:audit}).
+
+\paragraph{Evidence expansion.}
+T$\to$P converts 113 abstentions to correct answers and 196 to errors. Its EM difference from the BM25 reader is inconclusive ($-1.00$ points $[-3.69,1.79]$). Adding S yields three net matches and 26 more errors.
+
+On 100 validation questions with oracle titles and NF4 weights, passages led triples by 21 points at 3B and 28 at 7B. The difference between gaps was inconclusive (Appendix~\ref{app:direct}).
+
+\subsection{Where do the gains come from?}
+Hybrid gains 70 matches and loses four versus the BM25 reader ($+6.58$ points $[4.99,8.28]$). Title ranking accounts for just over half the net gain, entirely on affirmative answers (Table~\ref{tab:labels}).
+
+Of 31 additional matches from retries, 12 occur on confirmation questions and 19 on nonbinary questions. On the latter, EM rises from 24.68\% to 27.39\%.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Policy & Correct & Incorrect & Abstained\\
+\midrule
+None & 0 & 0 & 223\\
+Passages & 17 & 39 & 167\\
+Triples & 17 & 27 & 179\\
+T $\to$ P & 30 & 54 & 139\\
+T $\to$ S $\to$ P & 31 & 66 & 126\\
+
+
+
+
+
+
+
+\bottomrule
+\end{tabular}
+\caption{Replayed retries on 223 conditional abstentions. Each policy stops at its first answer.}
+\label{tab:retry}
+\end{table}
+\begin{table}[t]
+\centering
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Component & Yes & No & Other & Total\\
+\midrule
+Title promotion &35&0&0&35\\
+Retry &12&0&19&31\\
+\midrule
+Net gain &47&0&19&66\\
+\bottomrule
+\end{tabular}
+\caption{Net additional matches by reference label. Other comprises 701 nonbinary questions.}
+\label{tab:labels}
+\end{table}
+
+\begin{table*}[t]
+\centering
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}p{0.16\textwidth}p{0.43\textwidth}p{0.33\textwidth}@{}}
+\toprule
+Case & Observed behaviour & Implication\\
+\midrule
+Rabies vaccine & Matched wrongly chooses Albert Sabin. T retains the link to Louis Pasteur and answers correctly. & A focused triple can help the reader ignore a distractor.\\
+Clark Gable & \textbf{Hỏi:} Diễn viên đóng cặp với Clark Gable trong bộ phim Cuốn theo chiều gió giành được mấy giải Oscar? \textbf{Bằng chứng:} “đóng cặp cùng Vivien Leigh” và “Bà đã giành được 2 giải Oscar”. & \textbf{T:} Không đủ thông tin.\newline \textbf{Matched:} 2. \textbf{Đáp án chuẩn:} 2.\newline T retains the award but loses the count.\\
+De Kuip & The first reader answers Asia. The passages place the stadium in the Netherlands, in Europe, the correct answer. & An incorrect answer prevents an abstention-triggered retry.\\
+\emph{Pennyroyal Tea} & BM25 predicts 3 for the studio album number. The reference is \emph{ba} (three). & Exact match can reject equivalent answers.\\
+\bottomrule
+\end{tabular*}
+\caption{Four illustrative test cases. They show possible failure modes rather than their frequencies.}
+\label{tab:cases}
+\end{table*}
+The budget blocks 21 of 223 retries (Table~\ref{tab:retry}). T and P each recover 17 answers with three in common. Compared with P alone, trying T first gains 14 matches and loses one ($+5.83$ points $[2.69,9.42]$), adding 15 errors.
+
+The P retry still reads passages chosen through triple-guided retrieval. On a separate validation sample, reversing BM25 passages alone resolved five of 25 abstentions correctly and introduced six errors (Appendix~\ref{app:direct}).
+
+
+\subsection{What do retries cost?}
+Relative to conditional BM25, Hybrid answers 97 more questions. Accuracy among answered questions falls from 42.69\% to 41.51\% and estimated time rises from 0.76 to 3.72 seconds. Assigning $+1$ to correct answers, zero to abstentions and $-\lambda$ to errors gives a mean gain of $(31-66\lambda)/1{,}003$. On this sample, Hybrid loses its advantage above $\lambda=0.47$ (Appendix~\ref{app:audit}).
+At $\lambda=0.5$, Hybrid trails conditional BM25 by 0.20 utility points per 100 questions $[-1.55,1.15]$.
+
+\paragraph{Direct timing.}
+On 100 validation questions, running Hybrid end to end raised EM from 36\% to 39\% and mean latency from 0.53 to 2.13 seconds relative to conditional BM25. These measurements are separate from test estimates.
+\paragraph{Label imbalance.}
+Binary questions make up 54\% of the 200 development cases versus 30\% of test.
+
+On 302 binary questions, always answering yes beats Hybrid in accuracy (82.12\% versus 56.95\%) but trails in balanced accuracy (50\% versus 60.75\%). Of 300 questions ending in \emph{phải không}, 246 have affirmative answers. Predicting yes on this suffix and using BM25 elsewhere beats Hybrid by 5.48 points across test. We derived this rule after inspecting test labels. Its success reflects a label prior and need not transfer.
+
+
+
+
+
+
+
+
+
+
+
+
+\paragraph{What the cases show.}
+Table~\ref{tab:cases} illustrates how triples can focus attention while losing attributes. The first answer also determines whether further evidence is read. Retrying only on abstention leaves a wrong first answer untouched.
+\paragraph{Sample of mismatches.}
+Two annotators agreed on 27 of 30 sampled Hybrid non-matches (90\%, Cohen's $\kappa=0.880$). Both flagged six responses as potentially compatible, suggesting that EM may understate answer quality. Five reversed the reference polarity and five differed in scope. Three cases remain unresolved. Scores are unchanged (Appendix~\ref{app:sample}).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\section{Conclusion and Future Work}
+
+On 1,003 test questions, matched passages outperform our triple pipeline (29.41\% versus 17.45\% EM). Hybrid improves over the BM25 reader (36.29\% versus 29.71\%). Title ranking accounts for 35 of 66 net gains, all on affirmative answers. Retries add 31 correct answers, 66 errors and higher latency.
+
+\paragraph{Limitations.}
+We evaluate one dataset, mainly with a 3B model and lexical retrieval. Triple scores reflect extraction, filtering and selection as well as evidence format. We did not test reading all ten passages. Label imbalance affects gains, EM can reject equivalent answers, and Hybrid test timing comes from replay.
+
+Future work should check whether extraction retains counts, compare retries with reordered passages on identical inputs and test title matching on other Vietnamese question forms.
+
+\section{Proposed Method in Brief}
+
+Hybrid combines conditional title promotion with T$\to$S$\to$P on abstention. Adding S to the T$\to$P retry yields one net match and 12 more errors, offering little support for this stage.
+
+\section{Data, Code and Notebooks}
+
+\input{archive} includes predictions, notebooks and code. Appendix~\ref{app:prompts} lists resources and prompts.
+
+\clearpage
+\bibliography{references_final}
+\clearpage
+\appendix
+\input{appendix}
+\end{document}

@@ -1,0 +1,11 @@
+\begin{tikzpicture}[box/.style={draw=ink,rounded corners=2pt,align=center,inner sep=4pt,fill=tealqa!7},a/.style={->,>=stealth,draw=ink,thick}]
+\node[box] (b) {BM25 + conditional title ranking\\Read the top four passages};
+\node[box,right=4mm] (end) at (b.east) {Answer};
+\draw[a](b)--(end);
+\node[box,below=8mm] (r) at (b.south) {Retrieve and select triples\\Within the initial four?};
+\node[box] (no) at (end |- r) {Stop};
+\draw[a](b)--node[right]{Abstain}(r);
+\draw[a](r)--node[above]{No}(no);
+\node[box,below=8mm] (u) at (r.south) {Triples $\to$ sentences $\to$ passages};
+\draw[a](r)--node[right]{Yes}(u);
+\end{tikzpicture}
